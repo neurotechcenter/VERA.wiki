@@ -20,3 +20,9 @@
 * [Coregistration]()
 * [MoveRASOrigin]()
 * [BuildSkullMask]()
+# Data Types
+* [ElectrodeDefinition]()
+* [ElectrodeLocation]()
+* [Surface]()
+* [Volume]()
+
