@@ -214,7 +214,7 @@ The last step before we can export our results is to reorder our electrodes. We 
 ```
 
 #### 9. Generating an Output File
-The last step in our pipeline will be to create a Matlab .mat file, which we can easily share with others or integrate with existing code. The _MatOutput_ will save a mat file containing the 3D Model, Electrode Locations, and the Grid information. The data structure is based on the one used by [NeuralAct] (https://www.nitrc.org/projects/neuralact/).
+The last step in our pipeline will be to create a Matlab .mat file, which we can easily share with others or integrate with existing code. The _MatOutput_ will save a mat file containing the 3D Model, Electrode Locations, and the Grid information. The data structure is based on the one used by [NeuralAct](https://www.nitrc.org/projects/neuralact/).
 
 Your final Pipeline Definition file should look like this:
 
@@ -343,27 +343,27 @@ Below you can find the final Pipeline with the ElectrodeDefinitionView at the en
 ### 1. Create a new Project
 Now that we are done specifying our pipeline we can start VERA. To start VERA, run the _startup_off.m_. After VERA has started select File->New Project. Create a new folder (the folder name will be the Project Name) select and press open. If more than one Pipeline is available, VERA will ask you which Pipeline you would like to use for this Project. Select the Pipeline we just created.
 
-![Create New Project] (images/tutorial1/initial_screen.png)
+![Create New Project](images/tutorial1/initial_screen.png)
 
 VERA will now create the new Project and initialize the file structure. Since this is the first time you are using VERA you will need to define the dependencies for SPM12, FreeSurfer, and if you are on Windows define the standard path for WSL (this is usually /mnt/). 
 
-![New project started] (images/tutorial1/new_project.png)
+![New project started](images/tutorial1/new_project.png)
 
 ### 1. Configure your Dependencies
 
 To configure your dependencies go to Configuration->Settings and select the folders for Freesurfer and SPM12. If you previously used VERA with other dependencies, they will also show up, as VERA saves dependency paths between sessions. 
 
-![New project started] (images/tutorial1/configured_dependencies.png)
+![New project started](images/tutorial1/configured_dependencies.png)
 
 Now that all dependencies are configured you can configure your components. Go to Configure->Configure All Components. Similarly you can also right-click on a specific component to individually configure components.
 
 As you can see, the icons next to the components have changed, showing their current status. While a red X marks a problem during configuration or an error during execution, a circled yellow checkmark means that this component can be executed. A yellow wrench means that the component can be executed but is missing data, because an upstream component has not been executed. 
 
-![Configured Project] (images/tutorial1/proj_configured.png)
+![Configured Project](images/tutorial1/proj_configured.png)
 
 If you want to get more information about the execution tree, you can open up the Graph view in Configuration->View Pipeline Graph. This shows you each Component and its Data dependencies. 
 
-![Comp Dependenices] (images/tutorial1/comp_dependencies.png)
+![Comp Dependenices](images/tutorial1/comp_dependencies.png)
 
 
 
