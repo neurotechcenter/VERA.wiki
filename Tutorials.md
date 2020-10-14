@@ -256,5 +256,89 @@ Your final Pipeline Definition file should look like this:
 
 Now that we defined our Pipeline, we also want to define Views. By default, VERA will not show you any visual information about your data. For now, we want to view the MRI and CT, the 3D Model, and we want to add a view that allows us to configure the _ElectrodeDefinition_ component.
 
+We can store this information in our PipelineDefinition, this will allow us to port everything to another System without changes.
+
+### 1. 3D Model View
+Similar to adding a Component we can add views with a View element. VERA has a view component called _Model3DView_ that allows us to view a 3D Model together with Electrode Locations. The Name of this view element will show up in VERA, we will rename it to **3D Model View**.
+
+For this purpose we will add the following element to our existing XML (Within the <PipelineDefinition>; the rest of the XML will be omitted for clarity):
+```xml
+.
+.
+.
+<View Type="Model3DView">
+   <Name>"3D Model View"</Name>
+</View>
+</PipelineDefinition>
+```
+### 2. Adding a Viewer for MRI and CT
+We want to be able to View the MRI and CT. This is especially useful to see if the coregistration was successful. For this purpose, the _SliceViewerView_ allows the overlapping of an arbitrary amount of Volumes. To show both, CT and MRI we need to specify a list of Identifiers. The example below shows how to correctly set the ImageIdentifiers property correctly to overlap multiple Volumes. The order of Identifiers will determine their z order, with the Volume specified first being on top.
+
+```xml
+.
+.
+.
+<View Type="SliceViewerView">
+    <Name>"Volume View"</Name>
+    <ImageIdentifiers>["MRI","CT"]</ImageIdentifiers>
+</View>
+</PipelineDefinition>
+```
+
+### 3. Associate a View with the ElectrodeDefinition Component
+Some Views need to be associated with a Component. These views can be used to configure Components. Today we will use the **ElectrodeDefinitionView** to configure the ElectrodeDefinitionConfiguration component. Views that need to be associated with a component require an additional Component attribute. The Component attribute needs to be set to the **Name** of the component it should be associated with. This allows the use of multiple instances of the same components and views.
+
+Below you can find the final Pipeline with the ElectrodeDefinitionView at the end:
+
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="ElectrodeDefinitionConfiguration">
+        <Identifier>"ElectrodeDefinition"</Identifier>
+        <Name>"My Electrode Definition"</Name>
+    </Component>
+
+    <Component Type="FreesurferSurfaceLoader"/>
+
+    <Component Type="MoveRASOrigin"/>
+    
+    <Component Type="Coregistration"/>
+
+    <Component Type="FreesurferElectrodeLocalization"/>
+
+    <Component Type="ReorderElectrodes"/>
+
+    <Component Type="MatOutput"/>
+
+    <View Type="Model3DView">
+        <Name>"3D Model View"</Name>
+    </View>
+
+    <View Type="SliceViewerView">
+        <Name>"Volume View"</Name>
+        <ImageIdentifiers>["MRI","CT"]</ImageIdentifiers>
+    </View>
+
+    <View Type="ElectrodeDefinitionView" Component="My Electrode Definition">
+        <Name>"Electrode Definition"</Name>
+    </View>
+
+</PipelineDefinition>
+```
+
+
+
 
 
