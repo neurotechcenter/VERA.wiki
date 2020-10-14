@@ -4,7 +4,7 @@
 VERA was specifically built to solve this problem. The framework allows other tools to be integrated into existing pipelines without changing the localization pipeline.
 
 # Approach
-VERA projects revolve around Pipeline definition files (.pwf files). These files define the sequence of operations. The pipeline specifies which [Components](https://github.com/neurotechcenter/VERA/wiki/Components) will be executed and in what order. Additionally, VERA will verify that each Component is supplied with the correct data in the correct Data format. 
+VERA projects revolve around [Pipeline definition files (.pwf files)] (https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Definition-File). These files define the sequence of operations. The pipeline specifies which [Components](https://github.com/neurotechcenter/VERA/wiki/Components) will be executed and in what order. Additionally, VERA will verify that each Component is supplied with the correct data in the correct Data format. 
 
 VERA will create a Dependency Graph for each Pipeline, which allows the user to dynamically execute a Component, depending on the available data.
 
