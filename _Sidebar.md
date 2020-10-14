@@ -3,7 +3,7 @@
 * [Architecture](https://github.com/neurotechcenter/VERA/wiki/Architecture)
 * [Project Directory Specifications](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications)
 * [Understanding the Pipeline Definition File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Definition-File)
-* [Creating new Components](https://github.com/neurotechcenter/VERA/wiki/Creating-a-new-Component)
+* [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
 * [Creating new Datatypes](https://github.com/neurotechcenter/VERA/wiki/Creating-your-own-Datatype)
 # Components
 * [AlterElectrodeLabels](https://github.com/neurotechcenter/VERA/wiki/AlterElectrodeLabels)
