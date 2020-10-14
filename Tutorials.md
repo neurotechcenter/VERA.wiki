@@ -1,6 +1,6 @@
 # Tutorial 1 - Manual Electrode Localization using SPM12 and FreeSurfer
 In this tutorial, we will use SPM12 and FreeSurfers 3D reconstruction to manually localize the Electrodes in an ECoG patient.
-For this tutorial we will required the following Information
+For this tutorial, we will require the following information.
 * Information about the implanted Grids (Grid Name, Number of Electrodes, Spacing and Electrode Volume)
 * The MRI used for the Freesurfer reconstruction
 * The Freesurfer segmentation folder
@@ -8,24 +8,192 @@ For this tutorial we will required the following Information
 
 
 ## Dependencies
-In this section we will discuss the Dependencies for the Tutorial Pipeline
+In this section, we will discuss the Dependencies for the Tutorial Pipeline
 ### SPM12 
-In this Tutorial we will use the [Coregistration] (https://github.com/neurotechcenter/VERA/wiki/Coregistration) Component. This Component requires SPM12 to be available on your system. For this purpose please download SPM12 from [here] (https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) and unpack it into an appropriate directory. 
+In this tutorial, we will use the [Coregistration] (https://github.com/neurotechcenter/VERA/wiki/Coregistration) Component. This Component requires SPM12 to be available on your system. For this purpose, please download SPM12 from [here] (https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) and unpack it into an appropriate directory. 
 
 ### FreeSurfer
 We will use the FreeSurfer segmentation to show the electrode locations on a 3D Brain model. If you are using Windows 10, you can use WSL to work with FreeSurfer. We recommend [this script] (https://github.com/neurotechcenter/Freesurfer4Windows) to install FreeSurfer via WSL on Windows 10.  
 
 ## 1. Creating the Pipeline Definition File
-The first step is to create the [Pipeline Definition File] (https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Definition-File). This file will tell VERA what Inputs, Processing Steps and Outputs our pipeline has. The PWF file is a simple xml file. 
+The first step is to create the [Pipeline Definition File] (https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Definition-File). This file will tell VERA what Inputs, Processing Steps, and Outputs our pipeline has. The PWF file is a simple XML file. 
 
-* Create a new Pipeline Definition File in the _PipelineDefinitions_ folder of your VERA directory.    
-VERA is only able to find pwfs stored in this path. Name the file _MySimplePipeline.pwf_. A _SimplePipeline.pwf_ is provided as reference implementation. 
+#### 1. Create a new Pipeline Definition File in the _PipelineDefinitions_ folder of your VERA directory.    
+VERA is only able to find pwfs stored in this path. Name the file _MySimplePipeline.pwf_. A _SimplePipeline.pwf_ is provided as a reference implementation. 
 
-* Open your _MySimplePipeline.pwf_ with any Text editor.    
-Create a simple xml body:
+#### 1. Open your _MySimplePipeline.pwf_ with any Text editor.
 
-    <PipelineDefinition Name="My Simple Pipeline">
+#### 2. Create a simple xml body for your Pipeline:
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
     
-    </PipelineDefinition>
+</PipelineDefinition>
+```
+
+#### 3. Add a FileLoader Component to load the CT and MRI.   
+You can add components to a Pipeline via the _<Component>_ Element. Each Component Element requires a _Type_ attribute specifying the Component you want to add. In addition, you can also change the component properties. You can find more detailed information about this [here] (https://github.com/neurotechcenter/VERA/wiki/Components). We will add two new [FileLoader] (https://github.com/neurotechcenter/VERA/wiki/FileLoader) components, one to load the CT and one to load the MRI. VERA has to distinguish the MRI from the CT, which means we have to give the resulting data unique identifiers. For this purpose, we will set the _Identifier_ to MRI or CT, respectively, and the IdentifierType to [Volume] (https://github.com/neurotechcenter/VERA/wiki/Volume) for both. Additionally, we will also set the component name necessary to differentiate the Components from each other.
+
+The Resulting Pipeline Definition should look like this:
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+    
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+</PipelineDefinition>
+```
+#### 4. Add a Component to load the Freesurfer Segmentation
+In this tutorial, we will use an already existing Freesurfer Segmentation. If you would like to use VERA to run the FreeSurfer segmentation for you, you can use the [FreesurferModelGeneration] (https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration) component instead. For now, we will use the [FreesurferSurfaceLoader] (https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader). By default, the _FreesurferSurfaceLoader_ will create three different [Surfaces] (https://github.com/neurotechcenter/VERA/wiki/Surface). The _Surface_ surface represents the 3D Brain model, while the _L_Sphere_ and _R_Sphere_ are the Spherical coregistrations for each hemisphere. These spheres can be used to project the electrodes onto a standardized 3D model like MNI. Since the default parameters will be sufficient, you just need to add the component to the pipeline.
+
+Your Pipeline Definition file should now look like the one below. At this point, the order of Component elements doesn't matter since all of these components only provide inputs and don't have any data dependencies.
+
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+    
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FreesurferSurfaceLoader"/>
+
+</PipelineDefinition>
+```
+
+#### 5. Coregistration Component
+Next, we want to use SPM12 to Coregister the CT and the MRI. In this step, we ensure that the CT is in the same coordinate system as the MRI and the 3D Model. Before we do the Coregistration, we want to move the CT's RAS origin; if we do not do this, we can run into issues for CTs where (0/0/0) is located outside of the skull. This might cause the Coregistration algorithm to get stuck in a local minimum, leading to a bad coregistration result. We will, therefore, add two additional components, _MoveRASOrigin_ and _Coregistration_. By default, the _MoveRASOrigin_ is configured to accept a Volume with the Identifier _CT_.  Please make sure that you insert the _MoveRASOrigin_ after the CT FileLoader component; Otherwise VERA will generate an error, since the data for _MoveRASOrigin_ isn't available.
+
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+    
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FreesurferSurfaceLoader"/>
+
+    <Component Type="MoveRASOrigin"/>
+    
+    <Component Type="Coregistration"/>
+
+</PipelineDefinition>
+```
+#### 6. Manual Electrode Localization
+In this tutorial we will localize the electrodes manually using FreeView, a Viewer application within FreeSurfer. We just need to add the _FreesurferElectrodeLocalization_ component to our pipeline.
+
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+    <Component Type="FreesurferSurfaceLoader"/>
+
+    <Component Type="MoveRASOrigin"/>
+    
+    <Component Type="Coregistration"/>
+
+    <Component Type="FreesurferElectrodeLocalization"/>
+
+</PipelineDefinition>
+```
+
+#### 7. Reordering Electrodes
+The last step before we can export our results, is to reorder our electrodes. We need to this, because we want to make sure that the list of ECoG electrodes matches the channel number of the recording system. For this purpose we can use the [ReorderElectrodes] (https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes) component.
+
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+    <Component Type="FreesurferSurfaceLoader"/>
+
+    <Component Type="MoveRASOrigin"/>
+    
+    <Component Type="Coregistration"/>
+
+    <Component Type="FreesurferElectrodeLocalization"/>
+
+    <Component Type="ReorderElectrodes"/>
+
+</PipelineDefinition>
+```
+
+#### 7. Generating an Output File
+The last step in our pipeline will be to create a Matlab .mat file, which we can easily share with others or integrate with existing code. The _MatOutput_ will save a mat file containing the 3D Model, Electrode Locations as well as the Grid information. The data structure is based on the one used by [NeuralAct] (https://www.nitrc.org/projects/neuralact/).
+
+Your final Pipeline Definition file should look like this:
+
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+    <Component Type="FreesurferSurfaceLoader"/>
+
+    <Component Type="MoveRASOrigin"/>
+    
+    <Component Type="Coregistration"/>
+
+    <Component Type="FreesurferElectrodeLocalization"/>
+
+    <Component Type="ReorderElectrodes"/>
+
+    <Component Type="MatOutput"/>
+
+</PipelineDefinition>
+```
+
+
 
 
