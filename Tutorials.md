@@ -52,7 +52,37 @@ The Resulting Pipeline Definition should look like this:
 
 </PipelineDefinition>
 ```
-#### 4. Add a Component to load the Freesurfer Segmentation
+#### 4. Add an Electrode Definition
+
+We will use this Component together with a View to define the type of Electrodes implanted in this subject. We will see later how we associate a View to this component so that we can enter the appropriate information. For now, we just add the _ElectrodeDefinitionConfiguration_ Component. For this tutorial we want to assign a different name to the Component and Specify the Identifier of the output data. We will name the Component**My Electrode Definition** and set the Output data identifier to **ElectrodeDefinition**. The output data identifier is actually also the default.
+
+Our Pipeline will look now like this:
+
+```xml
+<PipelineDefinition Name="My Simple Pipeline">
+    
+    <Component Type="FileLoader">
+        <Name>"MRI Loader"</Name>
+        <Identifier>"MRI"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="FileLoader">
+        <Name>"CT Loader"</Name>
+        <Identifier>"CT"</Identifier>
+        <IdentifierType>"Volume"</IdentifierType>
+    </Component>
+
+    <Component Type="ElectrodeDefinitionConfiguration">
+	<Identifier>"ElectrodeDefinition"</Identifier>
+	<Name>"My Electrode Definition"</Name>
+    </Component>
+
+</PipelineDefinition>
+```
+
+
+#### 5. Add a Component to load the Freesurfer Segmentation
 In this tutorial, we will use an already existing Freesurfer Segmentation. If you would like to use VERA to run the FreeSurfer segmentation for you, you can use the [FreesurferModelGeneration] (https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration) component instead. For now, we will use the [FreesurferSurfaceLoader] (https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader). By default, the _FreesurferSurfaceLoader_ will create three different [Surfaces] (https://github.com/neurotechcenter/VERA/wiki/Surface). The _Surface_ surface represents the 3D Brain model, while the _L_Sphere_ and _R_Sphere_ are the Spherical coregistrations for each hemisphere. These spheres can be used to project the electrodes onto a standardized 3D model like MNI. Since the default parameters will be sufficient, you just need to add the component to the pipeline.
 
 Your Pipeline Definition file should now look like the one below. At this point, the order of Component elements doesn't matter since all of these components only provide inputs and don't have any data dependencies.
@@ -72,12 +102,17 @@ Your Pipeline Definition file should now look like the one below. At this point,
         <IdentifierType>"Volume"</IdentifierType>
     </Component>
 
+    <Component Type="ElectrodeDefinitionConfiguration">
+	<Identifier>"ElectrodeDefinition"</Identifier>
+	<Name>"My Electrode Definition"</Name>
+    </Component>
+
     <Component Type="FreesurferSurfaceLoader"/>
 
 </PipelineDefinition>
 ```
 
-#### 5. Coregistration Component
+#### 6. Coregistration Component
 Next, we want to use SPM12 to Coregister the CT and the MRI. In this step, we ensure that the CT is in the same coordinate system as the MRI and the 3D Model. Before we do the Coregistration, we want to move the CT's RAS origin; if we do not do this, we can run into issues for CTs where (0/0/0) is located outside of the skull. This might cause the Coregistration algorithm to get stuck in a local minimum, leading to a bad coregistration result. We will, therefore, add two additional components, _MoveRASOrigin_ and _Coregistration_. By default, the _MoveRASOrigin_ is configured to accept a Volume with the Identifier _CT_.  Please make sure that you insert the _MoveRASOrigin_ after the CT FileLoader component; Otherwise, VERA will generate an error since the data for _MoveRASOrigin_ isn't available.
 
 ```xml
@@ -95,6 +130,11 @@ Next, we want to use SPM12 to Coregister the CT and the MRI. In this step, we en
         <IdentifierType>"Volume"</IdentifierType>
     </Component>
 
+    <Component Type="ElectrodeDefinitionConfiguration">
+	<Identifier>"ElectrodeDefinition"</Identifier>
+	<Name>"My Electrode Definition"</Name>
+    </Component>
+
     <Component Type="FreesurferSurfaceLoader"/>
 
     <Component Type="MoveRASOrigin"/>
@@ -103,7 +143,7 @@ Next, we want to use SPM12 to Coregister the CT and the MRI. In this step, we en
 
 </PipelineDefinition>
 ```
-#### 6. Manual Electrode Localization
+#### 7. Manual Electrode Localization
 In this tutorial, we will localize the electrodes manually using FreeView, a Viewer application within FreeSurfer. We just need to add the _FreesurferElectrodeLocalization_ component to our pipeline.
 
 ```xml
@@ -120,6 +160,12 @@ In this tutorial, we will localize the electrodes manually using FreeView, a Vie
         <Identifier>"CT"</Identifier>
         <IdentifierType>"Volume"</IdentifierType>
     </Component>
+
+    <Component Type="ElectrodeDefinitionConfiguration">
+	<Identifier>"ElectrodeDefinition"</Identifier>
+	<Name>"My Electrode Definition"</Name>
+    </Component>
+
     <Component Type="FreesurferSurfaceLoader"/>
 
     <Component Type="MoveRASOrigin"/>
@@ -131,7 +177,7 @@ In this tutorial, we will localize the electrodes manually using FreeView, a Vie
 </PipelineDefinition>
 ```
 
-#### 7. Reordering Electrodes
+#### 8. Reordering Electrodes
 The last step before we can export our results is to reorder our electrodes. We need this because we want to make sure that the list of ECoG electrodes matches the channel number of the recording system. For this purpose we can use the [ReorderElectrodes] (https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes) component.
 
 ```xml
@@ -148,6 +194,12 @@ The last step before we can export our results is to reorder our electrodes. We 
         <Identifier>"CT"</Identifier>
         <IdentifierType>"Volume"</IdentifierType>
     </Component>
+
+    <Component Type="ElectrodeDefinitionConfiguration">
+	<Identifier>"ElectrodeDefinition"</Identifier>
+	<Name>"My Electrode Definition"</Name>
+    </Component>
+
     <Component Type="FreesurferSurfaceLoader"/>
 
     <Component Type="MoveRASOrigin"/>
@@ -161,7 +213,7 @@ The last step before we can export our results is to reorder our electrodes. We 
 </PipelineDefinition>
 ```
 
-#### 7. Generating an Output File
+#### 9. Generating an Output File
 The last step in our pipeline will be to create a Matlab .mat file, which we can easily share with others or integrate with existing code. The _MatOutput_ will save a mat file containing the 3D Model, Electrode Locations, and the Grid information. The data structure is based on the one used by [NeuralAct] (https://www.nitrc.org/projects/neuralact/).
 
 Your final Pipeline Definition file should look like this:
@@ -180,6 +232,12 @@ Your final Pipeline Definition file should look like this:
         <Identifier>"CT"</Identifier>
         <IdentifierType>"Volume"</IdentifierType>
     </Component>
+
+    <Component Type="ElectrodeDefinitionConfiguration">
+	<Identifier>"ElectrodeDefinition"</Identifier>
+	<Name>"My Electrode Definition"</Name>
+    </Component>
+
     <Component Type="FreesurferSurfaceLoader"/>
 
     <Component Type="MoveRASOrigin"/>
