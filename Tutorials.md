@@ -11,13 +11,13 @@ CT and MRI can be provided as NiFti or DICOM. VERA is also able to unpack DICOMS
 ## Dependencies
 In this section, we will discuss the Dependencies for the Tutorial Pipeline
 ### SPM12 
-In this tutorial, we will use the [Coregistration] (https://github.com/neurotechcenter/VERA/wiki/Coregistration) Component. This Component requires SPM12 to be available on your system. For this purpose, please download SPM12 from [here] (https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) and unpack it into an appropriate directory. 
+In this tutorial, we will use the [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration) Component. This Component requires SPM12 to be available on your system. For this purpose, please download SPM12 from [here](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) and unpack it into an appropriate directory. 
 
 ### FreeSurfer
-We will use the FreeSurfer segmentation to show the electrode locations on a 3D Brain model. If you are using Windows 10, you can use WSL to work with FreeSurfer. We recommend [this script] (https://github.com/neurotechcenter/Freesurfer4Windows) to install FreeSurfer via WSL on Windows 10.  
+We will use the FreeSurfer segmentation to show the electrode locations on a 3D Brain model. If you are using Windows 10, you can use WSL to work with FreeSurfer. We recommend [this script](https://github.com/neurotechcenter/Freesurfer4Windows) to install FreeSurfer via WSL on Windows 10.  
 
 ## 1. Creating the Pipeline Definition File
-The first step is to create the [Pipeline Definition File] (https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Definition-File). This file will tell VERA what Inputs, Processing Steps, and Outputs our pipeline has. The PWF file is a simple XML file. 
+The first step is to create the [Pipeline Definition File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Definition-File). This file will tell VERA what Inputs, Processing Steps, and Outputs our pipeline has. The PWF file is a simple XML file. 
 
 #### 1. Create a new Pipeline Definition File in the _PipelineDefinitions_ folder of your VERA directory.    
 VERA is only able to find pwfs stored in this path. Name the file _MySimplePipeline.pwf_. A _SimplePipeline.pwf_ is provided as a reference implementation. 
@@ -32,7 +32,7 @@ VERA is only able to find pwfs stored in this path. Name the file _MySimplePipel
 ```
 
 #### 3. Add a FileLoader Component to load the CT and MRI.   
-You can add components to a Pipeline via the _<Component>_ Element. Each Component Element requires a _Type_ attribute specifying the Component you want to add. In addition, you can also change the component properties. You can find more detailed information about this [here] (https://github.com/neurotechcenter/VERA/wiki/Components). We will add two new [FileLoader] (https://github.com/neurotechcenter/VERA/wiki/FileLoader) components, one to load the CT and one to load the MRI. VERA has to distinguish the MRI from the CT, which means we have to give the resulting data unique identifiers. For this purpose, we will set the _Identifier_ to MRI or CT, respectively, and the IdentifierType to [Volume] (https://github.com/neurotechcenter/VERA/wiki/Volume) for both. Additionally, we will also set the component name necessary to differentiate the Components from each other.
+You can add components to a Pipeline via the _<Component>_ Element. Each Component Element requires a _Type_ attribute specifying the Component you want to add. In addition, you can also change the component properties. You can find more detailed information about this [here](https://github.com/neurotechcenter/VERA/wiki/Components). We will add two new [FileLoader](https://github.com/neurotechcenter/VERA/wiki/FileLoader) components, one to load the CT and one to load the MRI. VERA has to distinguish the MRI from the CT, which means we have to give the resulting data unique identifiers. For this purpose, we will set the _Identifier_ to MRI or CT, respectively, and the IdentifierType to [Volume](https://github.com/neurotechcenter/VERA/wiki/Volume) for both. Additionally, we will also set the component name necessary to differentiate the Components from each other.
 
 The Resulting Pipeline Definition should look like this:
 ```xml
@@ -54,7 +54,7 @@ The Resulting Pipeline Definition should look like this:
 ```
 #### 4. Add an Electrode Definition
 
-We will use this Component together with a View to define the type of Electrodes implanted in this subject. We will see later how we associate a View to this component so that we can enter the appropriate information. For now, we just add the _ElectrodeDefinitionConfiguration_ Component. For this tutorial we want to assign a different name to the Component and Specify the Identifier of the output data. We will name the Component**My Electrode Definition** and set the Output data identifier to **ElectrodeDefinition**. The output data identifier is actually also the default.
+We will use this Component together with a View to define the type of Electrodes implanted in this subject. We will see later how we associate a View to this component so that we can enter the appropriate information. For now, we just add the _ElectrodeDefinitionConfiguration_ Component. For this tutorial, we want to assign a different name to the Component and Specify the Identifier of the output data. We will name the Component**My Electrode Definition** and set the Output data identifier to **ElectrodeDefinition**. The output data identifier is actually also the default.
 
 Our Pipeline will look now like this:
 
@@ -83,7 +83,7 @@ Our Pipeline will look now like this:
 
 
 #### 5. Add a Component to load the Freesurfer Segmentation
-In this tutorial, we will use an already existing Freesurfer Segmentation. If you would like to use VERA to run the FreeSurfer segmentation for you, you can use the [FreesurferModelGeneration] (https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration) component instead. For now, we will use the [FreesurferSurfaceLoader] (https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader). By default, the _FreesurferSurfaceLoader_ will create three different [Surfaces] (https://github.com/neurotechcenter/VERA/wiki/Surface). The _Surface_ surface represents the 3D Brain model, while the _L_Sphere_ and _R_Sphere_ are the Spherical coregistrations for each hemisphere. These spheres can be used to project the electrodes onto a standardized 3D model like MNI. Since the default parameters will be sufficient, you just need to add the component to the pipeline.
+In this tutorial, we will use an already existing Freesurfer Segmentation. If you would like to use VERA to run the FreeSurfer segmentation for you, you can use the [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration) component instead. For now, we will use the [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader). By default, the _FreesurferSurfaceLoader_ will create three different [Surfaces] (https://github.com/neurotechcenter/VERA/wiki/Surface). The _Surface_ surface represents the 3D Brain model, while the _L_Sphere_ and _R_Sphere_ are the Spherical coregistrations for each hemisphere. These spheres can be used to project the electrodes onto a standardized 3D model like MNI. Since the default parameters will be sufficient, you just need to add the component to the pipeline.
 
 Your Pipeline Definition file should now look like the one below. At this point, the order of Component elements doesn't matter since all of these components only provide inputs and don't have any data dependencies.
 
@@ -178,7 +178,7 @@ In this tutorial, we will localize the electrodes manually using FreeView, a Vie
 ```
 
 #### 8. Reordering Electrodes
-The last step before we can export our results is to reorder our electrodes. We need this because we want to make sure that the list of ECoG electrodes matches the channel number of the recording system. For this purpose we can use the [ReorderElectrodes] (https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes) component.
+The last step before we can export our results is to reorder our electrodes. We need this because we want to make sure that the list of ECoG electrodes matches the channel number of the recording system. For this purpose we can use the [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes) component.
 
 ```xml
 <PipelineDefinition Name="My Simple Pipeline">
