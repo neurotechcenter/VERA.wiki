@@ -6,6 +6,7 @@ For this tutorial, we will require the following information.
 * The Freesurfer segmentation folder
 * A Post-op CT
 
+CT and MRI can be provided as NiFti or DICOM. VERA is also able to unpack DICOMS containing multiple studies.
 
 ## Dependencies
 In this section, we will discuss the Dependencies for the Tutorial Pipeline
@@ -77,7 +78,7 @@ Your Pipeline Definition file should now look like the one below. At this point,
 ```
 
 #### 5. Coregistration Component
-Next, we want to use SPM12 to Coregister the CT and the MRI. In this step, we ensure that the CT is in the same coordinate system as the MRI and the 3D Model. Before we do the Coregistration, we want to move the CT's RAS origin; if we do not do this, we can run into issues for CTs where (0/0/0) is located outside of the skull. This might cause the Coregistration algorithm to get stuck in a local minimum, leading to a bad coregistration result. We will, therefore, add two additional components, _MoveRASOrigin_ and _Coregistration_. By default, the _MoveRASOrigin_ is configured to accept a Volume with the Identifier _CT_.  Please make sure that you insert the _MoveRASOrigin_ after the CT FileLoader component; Otherwise VERA will generate an error, since the data for _MoveRASOrigin_ isn't available.
+Next, we want to use SPM12 to Coregister the CT and the MRI. In this step, we ensure that the CT is in the same coordinate system as the MRI and the 3D Model. Before we do the Coregistration, we want to move the CT's RAS origin; if we do not do this, we can run into issues for CTs where (0/0/0) is located outside of the skull. This might cause the Coregistration algorithm to get stuck in a local minimum, leading to a bad coregistration result. We will, therefore, add two additional components, _MoveRASOrigin_ and _Coregistration_. By default, the _MoveRASOrigin_ is configured to accept a Volume with the Identifier _CT_.  Please make sure that you insert the _MoveRASOrigin_ after the CT FileLoader component; Otherwise, VERA will generate an error since the data for _MoveRASOrigin_ isn't available.
 
 ```xml
 <PipelineDefinition Name="My Simple Pipeline">
@@ -103,7 +104,7 @@ Next, we want to use SPM12 to Coregister the CT and the MRI. In this step, we en
 </PipelineDefinition>
 ```
 #### 6. Manual Electrode Localization
-In this tutorial we will localize the electrodes manually using FreeView, a Viewer application within FreeSurfer. We just need to add the _FreesurferElectrodeLocalization_ component to our pipeline.
+In this tutorial, we will localize the electrodes manually using FreeView, a Viewer application within FreeSurfer. We just need to add the _FreesurferElectrodeLocalization_ component to our pipeline.
 
 ```xml
 <PipelineDefinition Name="My Simple Pipeline">
@@ -131,7 +132,7 @@ In this tutorial we will localize the electrodes manually using FreeView, a View
 ```
 
 #### 7. Reordering Electrodes
-The last step before we can export our results, is to reorder our electrodes. We need to this, because we want to make sure that the list of ECoG electrodes matches the channel number of the recording system. For this purpose we can use the [ReorderElectrodes] (https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes) component.
+The last step before we can export our results is to reorder our electrodes. We need this because we want to make sure that the list of ECoG electrodes matches the channel number of the recording system. For this purpose we can use the [ReorderElectrodes] (https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes) component.
 
 ```xml
 <PipelineDefinition Name="My Simple Pipeline">
@@ -161,7 +162,7 @@ The last step before we can export our results, is to reorder our electrodes. We
 ```
 
 #### 7. Generating an Output File
-The last step in our pipeline will be to create a Matlab .mat file, which we can easily share with others or integrate with existing code. The _MatOutput_ will save a mat file containing the 3D Model, Electrode Locations as well as the Grid information. The data structure is based on the one used by [NeuralAct] (https://www.nitrc.org/projects/neuralact/).
+The last step in our pipeline will be to create a Matlab .mat file, which we can easily share with others or integrate with existing code. The _MatOutput_ will save a mat file containing the 3D Model, Electrode Locations, and the Grid information. The data structure is based on the one used by [NeuralAct] (https://www.nitrc.org/projects/neuralact/).
 
 Your final Pipeline Definition file should look like this:
 
@@ -193,7 +194,9 @@ Your final Pipeline Definition file should look like this:
 
 </PipelineDefinition>
 ```
+## 3. Creating Views
 
+Now that we defined our Pipeline, we also want to define Views. By default, VERA will not show you any visual information about your data. For now, we want to view the MRI and CT, the 3D Model, and we want to add a view that allows us to configure the _ElectrodeDefinition_ component.
 
 
 
