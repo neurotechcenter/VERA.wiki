@@ -1,5 +1,6 @@
  # Overview
 * [Introduction](https://github.com/neurotechcenter/VERA/wiki/Introduction)
+* [Tutorials](https://github.com/neurotechcenter/VERA/wiki/Tutorials)
 * [Architecture](https://github.com/neurotechcenter/VERA/wiki/Architecture)
 * [Project Directory Specifications](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications)
 * [Understanding the Pipeline Definition File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Definition-File)
