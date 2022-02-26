@@ -1,5 +1,5 @@
-# What is a Pipeline Definition File?
-The Pipeline Definition File is an xml formatted file which allows a sequence of Components to be executed. On load, VERA test the xml file to ensure that the order of Components is correct. Most importantly, VERA will check if all Components have access to the specified Inputs required.
+# What is a Pipeline Workflow File?
+The Pipeline Workflow File (.pwf) is an xml formatted file which allows a sequence of Components to be executed. On load, VERA test the xml file to ensure that the order of Components is correct. Most importantly, VERA will check if all Components have access to the specified Inputs required.
 
 # XML Tags
 ## Root Element <PipelineDefinition>
