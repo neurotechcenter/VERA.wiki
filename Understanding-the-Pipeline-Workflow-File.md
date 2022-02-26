@@ -9,7 +9,7 @@ All Pipeline Definition Files must start with the root tag <PipelineDefinition>.
 Specifies the Name of the Pipeline
 ### Example
     <PipelineDefinition Name="Example Pipeline">
-    </PipelineDefinition>`
+    </PipelineDefinition>
 
 ## Component Element <Component>
 Component Elements define a VERA Component. The Pipeline will be executed, preferably in the order specified of the Component Element, although this order can change and depends on availabe Input data. The content of a property element is formatted as a json, to allow for more complex properties. Please look at MatLabs' jsonencode for more information about the json format.
