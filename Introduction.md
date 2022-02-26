@@ -9,6 +9,6 @@ VERA projects revolve around [Pipeline definition files (.pwf files)](https://gi
 VERA will create a Dependency Graph for each Pipeline to dynamically evaluate the Components ready for execution.
 
 # Dependencies
-VERA itself can run without any external dependencies. Some Components may rely on external software such as SPM12 or FreeSurfer. For this purpose, Components can inform VERA that they require access to the path of some external scripts. These external Dependency requests will show up in the Settings menu and be resolved by the user. This way, Resources, and Dependency Paths can be shared between Components.
+VERA itself can run without any external dependencies. However, some components may rely on external software such as SPM12 or FreeSurfer. For this purpose, Components can inform VERA that they require access to the path of some external scripts. These external dependency requests will show up in the settings menu and be resolved by the user. This way, resources, and dependency  paths can be shared between components.
  
 
