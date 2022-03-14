@@ -28,9 +28,9 @@ While the specific depenencies depend on the pipeline, the following tools will 
 
 ## Creating a new Project
 Now that you have all the surrounding tools installed, it is time to start VERA. Run **startup_VERA.m ** from the VERA root directory. 
-To create a new project, click in the Menu on **File -> New Project**. Now, create a new folder for your subject, and choose the appropriate pipline. For this tutorial, we created a Pipeline that is called **SimpleTutorialPipeline**. If you want to add your own pipeline definitions to the available list, just copy them into the PipelineDefinitions folder in the VERA root directory. VERA will initialize the folder with VERAs [project structure](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications) and load the project view. 
+To create a new project, click in the Menu on **File -> New Project**. Now, create a new folder for your subject, and choose the appropriate pipline. For this Tutorial, we created a Pipeline that is called **SimpleTutorialPipeline**. If you want to add your own pipeline definitions to the available list, just copy them into the PipelineDefinitions folder in the VERA root directory. VERA will initialize the folder with VERAs [project structure](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications) and load the project view. 
 
 ## Configuring the Dependencies
 
-Assuming that this is the first time you are running VERA, you will have to tell it how to resolve the dependencies to Freesurfer, SPM12 and if you are on Windows using WSL, to the WSL root directory.  
+Assuming that this is the first time you are running VERA, you will have to tell VERA how to resolve the dependencies to Freesurfer, SPM12 and if you are on Windows using WSL, to the WSL root directory.  
 
