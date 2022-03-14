@@ -1,17 +1,36 @@
 # Downloading and configuring VERA
-This Tutorial is aimed to get you started with VERA using a simple project. The project will allow you to (1) Coregister MRI and CT, (2) define the number and type of electrodes implanted, create a 3D model of the cortical surface, (4) localize the implanted electrodes, (5) export the electrode locations as a PowerPoint, and (6) create a MATLAB export for further analysis. 
+This Tutorial aims to get you started with VERA using a simple project. The project will allow you to (1) Coregister MRI and CT, (2) define the number and type of electrodes implanted, create a 3D model of the cortical surface, (4) localize the implanted electrodes, (5) export the electrode locations as a PowerPoint, and (6) create a MATLAB export for further analysis. 
 
 # Prerequisites
-The core of VERAs architecture is its modularity. To achieve the goals of this tutorial, you will have to install additional software packages for specific functions.
+The core of VERAs architecture is its modularity. To achieve the goals of this Tutorial, you will have to install additional software packages for specific functions.
 
 
 ### MATLAB
-VERA is a toolbox written completely in MATLAB, you will therefore need a MATLAB installation with **MATLAB R2016b or higher**. Some [VERA Components](https://github.com/neurotechcenter/VERA/wiki/Components) require additional MATLAB toolboxes to be installed. We recommend to install the "Image Processing Toolbox".
+VERA is a toolbox written entirely in MATLAB, and you will need a MATLAB installation with **MATLAB R2016b or higher**. Some [VERA Components](https://github.com/neurotechcenter/VERA/wiki/Components) require additional MATLAB toolboxes to be installed. We recommend installing the "Image Processing Toolbox".
+
+### VERA
+
+You can download the VERA code directly from the [Github Repository](https://github.com/neurotechcenter/VERA). 
+
+## External Software
+While the specific depenencies depend on the pipeline, the following tools will be sufficient for most use cases. Please follow the instructions from the respective tools.
 
 ### Freesurfer
 [Freesurfer](https://surfer.nmr.mgh.harvard.edu/) will allow us to reconstruct the cortical surface and label cortical and subcortical structures. Note that if you want to install Freesurfer on windows you will need to do this via [WSL](https://docs.microsoft.com/en-us/windows/wsl/about). An easy way to accomplish this is to use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows).
 
 ### SPM12
-(SPM12)[https://www.fil.ion.ucl.ac.uk/spm/software/spm12/] is a well-supported, widely used neuroimaging tool that we will use for coregistration. 
+[SPM12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) is a well-supported, widely used neuroimaging tool we will use for coregistration. 
 
+### ReportGenerator
+ The [ReportGenerator](https://github.com/neurotechcenter/ReportGenerator/) is a small tool developed in our lab to produce easy-to-read information about implanted electrodes.
+
+# Running VERA
+
+## Creating a new Project
+Now that you have all the surrounding tools installed, it is time to start VERA. Run **startup_VERA.m ** from the VERA root directory. 
+To create a new project, click in the Menu on **File -> New Project**. Now, create a new folder for your subject, and choose the appropriate pipline. For this tutorial, we created a Pipeline that is called **SimpleTutorialPipeline**. If you want to add your own pipeline definitions to the available list, just copy them into the PipelineDefinitions folder in the VERA root directory. VERA will initialize the folder with VERAs [project structure](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications) and load the project view. 
+
+## Configuring the Dependencies
+
+Assuming that this is the first time you are running VERA, you will have to tell it how to resolve the dependencies to Freesurfer, SPM12 and if you are on Windows using WSL, to the WSL root directory.  
 
