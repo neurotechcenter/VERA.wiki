@@ -45,4 +45,7 @@ VERA should look now like this:
 
 <img src="images/configured.png" width="200"/>
 
+## Understanding the Pipeline
+
+
 
