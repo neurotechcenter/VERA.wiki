@@ -28,12 +28,20 @@ While the specific depenencies depend on the pipeline, the following tools will 
 
 ## Creating a new Project
 Now that you have all the surrounding tools installed, it is time to start VERA. Run **startup_VERA.m ** from the VERA root directory. 
-To create a new project, click in the Menu on **File -> New Project**. Now, create a new folder for your subject, and choose the appropriate pipline. For this Tutorial, we created a Pipeline that is called **SimpleTutorialPipeline**. If you want to add your own pipeline definitions to the available list, just copy them into the PipelineDefinitions folder in the VERA root directory. VERA will initialize the folder with VERAs [project structure](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications) and load the project view.
+To create a new project, click in the Menu on **File -> New Project**. Now, create a new folder for your subject, and choose the appropriate pipeline. For this tutorial, we created a Pipeline that is called **SimpleTutorialPipeline**. If you want to add your own pipeline definitions to the available list, just copy them into the PipelineDefinitions folder in the VERA root directory. VERA will initialize the folder with VERAs [project structure](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications) and load the project view.
 
 This is how VERA should look after creating the Project.
 ![VERA after the initial creation of the project. The project shows all the components prior to initialization](images/simple_pipeline_first.png)
 
 ## Configuring the Dependencies
 
-Assuming that this is the first time you are running VERA, you will have to tell VERA how to resolve the dependencies to Freesurfer, SPM12 and if you are on Windows using WSL, to the WSL root directory.  
+Assuming that this is the first time you are running VERA, you will have to tell VERA how to resolve the dependencies to Freesurfer, SPM12 and if you are on Windows using WSL, to the WSL root directory. To configure all the dependencies, open the settings window under **Configuration->Settings**.
+![The settings GUI shows all Dependencies which need to be resolved by entering paths](images/settings_gui.png)
+
+These configurations will be stored and you will only have to add them the first time you use VERA. Due to the nature of VERA, dependencies will only show up after loading a project as each project can have different dependencies. You can now click on the three dots next to the dependency and select the SPM12 and Freesurfer root directories. If you are using WSL you will have to specify the point for the windows drives (if you used Freesufer4Windows, it should be set to /mnt/). 
+ 
+You can now press **Configuration-> Configure all Components**, which will initialize the components.
+VERA should look now like this:
+![](images/configured.png)
+
 
