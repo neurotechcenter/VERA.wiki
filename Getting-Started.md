@@ -43,6 +43,6 @@ These configurations will be stored and you will only have to add them the first
 You can now press **Configuration-> Configure all Components**, which will initialize the components.
 VERA should look now like this:
 
-![<img src="images/configured.png" width="200"/>]
+<img src="images/configured.png" width="200"/>
 
 
