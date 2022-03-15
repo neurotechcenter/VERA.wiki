@@ -1,6 +1,8 @@
 # Downloading and configuring VERA
 This Tutorial aims to get you started with VERA using a simple project. The project will allow you to (1) Coregister MRI and CT, (2) define the number and type of electrodes implanted, create a 3D model of the cortical surface, (4) localize the implanted electrodes, (5) export the electrode locations as a PowerPoint, and (6) create a MATLAB export for further analysis. 
 
+### Terminology - A short Guide
+
 # Prerequisites
 The core of VERAs architecture is its modularity. To achieve the goals of this Tutorial, you will have to install additional software packages for specific functions.
 
@@ -46,6 +48,14 @@ VERA should look now like this:
 <img src="images/configured.png" width="200"/>
 
 ## Understanding the Pipeline
+
+The tree structure on the left-hand side of the GUI represents the different steps that need to be completed. Internally, VERA will ensure that a Component can only be used if all the required data exists. VERA will indicate the status of a Component with the icon next to the component name. 
+
+<img src="images/ready_1.png" width="20"/> This icon indicates that the Component is ready, you can either right-click on the component and select run, or select the component and choose run in the Menu item corresponding to the name of the component. 
+
+<img src="images/configured1.png" width="20"/> The wrench indicates that the component is configured, but upstream data (i.e., the output from another component is missing).
+
+<img src="images/success.png" width="20"/> This task is completed and no more actions are required
 
 
 
