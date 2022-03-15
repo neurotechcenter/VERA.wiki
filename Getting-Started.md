@@ -99,3 +99,11 @@ This component allows you to load an already existing Freesurfer segmentation. L
 You can now see the labeled 3D surface in the 3D view on the right.
 
 <img src="images/3D_view.png"/> 
+
+### Aligning and Coregistration of the MRI and CT
+
+Now that all the Inputs are defined, we can move on to process or data. In your pipeline, the only component ready to be executed is called MoveRASOrigin. This component recentered the CT to closer overlap with the MRI, this is necessary because sometimes the coordinate system differences between CT and MRI make it impossible for SPM12s coregistration algorithm to converge. 
+
+In this step, we could press right-click on MoveRASOrigin and after that right-click Run on Coregistration (which uses SPM12 to coregister CT and MRI). A faster way is to right-click the Coregistration component and press "Run to here". This action will prompt VERA to run all Componenents necessary to run the Coregistration. In our case this will first run MoveRASOrigin and after that launch the Coregistration.
+
+<img src="images/run_to_here.png" width="400"/> 
