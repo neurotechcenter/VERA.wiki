@@ -111,3 +111,8 @@ In this step, we could press right-click on MoveRASOrigin and after that right-c
 You can check the results of the registration in the Slice Viewer. 
 
 <img src="images/coregistration_done.png"/> 
+
+### MatlabElectrodeSelection
+
+Next we want to find the exact X,Y,Z coordinates of each electrode and assign it to a specific SEEG shank. For this purpose we create the MatlabElectrodeSelection GUI. After running the GUI, you can see electrode definitions on the left, and the 3D surface on the left. In addition, the red dots represent potential electrodes as determined by a thresholded CT. The threshold can be changed with the upper scrollbar at the bottom. The scrollbar below will change the opacity of the 3D model. If you are using the ROSA trajectory import, the GUI will show the trajectories and enable you to use the automated localization in the menu on the top left. 
+
