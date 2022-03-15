@@ -67,7 +67,7 @@ In this project, you now have 4 components that are able to be executed, indicat
 As a first step, we need to define some information about the implanted electrodes. This information can be used by subsequent components.
 Run the **Electrode Definition** component (right-click->Run). A new window will open up, allowing you to enter electrode definitions.
 
-<img src="images/electrode_definition.png" width="100"/> 
+<img src="images/electrode_definition.png" width="400"/> 
 
 
 VERA currently supports definitions for Grids, Strips, Depth, and DBS electrodes. For each defined electrode you will need to define a name, the number of contacts, the spacing (center to center), and the contact volume. A typical electrode volume for SEEG electrodes is around 30mm^3.
