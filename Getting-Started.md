@@ -74,7 +74,7 @@ VERA currently supports definitions for Grids, Strips, Depth, and DBS electrodes
 
 To add a new definition press the **Add** button on the lower right, a new line will appear. If you want to delete a definition, select it using the checkbox on the left to the definition and press delete. 
 
-Side Note: If you are using a ROSA robot for implantation, VERA offers the possibility to import ROSA trajectories, reducing the effort for electrode localization significantly.
+Side Note: If you are using a ROSA robot for implantation, VERA offers the possibility to import ROSA trajectories through the [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile) component, reducing the effort for electrode localization significantly.
 
 
 
