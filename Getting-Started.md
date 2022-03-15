@@ -90,7 +90,7 @@ You can inspect the images by selecting the Slice Viewer on the right. The Slice
 
 VERA should look like this after importing both MRI and CT. As you can see MRI and CT need to be coregistered. Coregistration is part of the VERA pipeline and will be done later.
 
-<img src="images/slice_viewer_inital.png" width="600"/> 
+<img src="images/slice_viewer_inital.png"/> 
 
 ### Loading the Freesurfer Segmentation
 
