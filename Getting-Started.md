@@ -77,6 +77,7 @@ To add a new definition press the **Add** button on the lower right, a new line 
 Side Note: If you are using a ROSA robot for implantation, VERA offers the possibility to import ROSA trajectories through the [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile) component, reducing the effort for electrode localization significantly.
 
 Here is an example of a finished entry for the electrode definition:
+
 <img src="images/electrode_config_finished.png" width="400"/> 
 
 After you have entered the definitions you can just close the window. You can inspect the electrode definition by switching to the ***Electrode Definition*** view tab in the right panel.
@@ -88,7 +89,8 @@ The next two Components (MRILoader, CTLoader) will load the MRI and CT. After cl
 You can inspect the images by selecting the Slice Viewer on the right. The Slice Viewer allows you to change the image contrast as well as Opacity for each image. 
 
 VERA should look like this after importing both MRI and CT. As you can see MRI and CT need to be coregistered. Coregistration is part of the VERA pipeline and will be done later.
-<img src="images/slice_viewer_inital.png" width="400"/> 
+
+<img src="images/slice_viewer_inital.png" width="600"/> 
 
 ### Loading the Freesurfer Segmentation
 
