@@ -95,3 +95,7 @@ VERA should look like this after importing both MRI and CT. As you can see MRI a
 ### Loading the Freesurfer Segmentation
 
 This component allows you to load an already existing Freesurfer segmentation. Loading a Freesurfer segmentation includes cortical surfaces from both hemispheres, the standard ASEG subcortical segmentation as well as the spherical coordinates. Please ensure that the MRI used for the segmentation is the same as the one you loaded in the previous step as all data will be projected into the MRI RAS space and it is assumed that MRI and 3D model is in the same space. To load the segmentation, press run and select the Freesurfer project folder for the subject. It is also possible to run the Freesurfer segmentation within VERA using the [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration) Component.
+
+You can now see the labeled 3D surface in the 3D view on the right.
+
+<img src="images/3D_view.png"/> 
