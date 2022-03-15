@@ -107,3 +107,7 @@ Now that all the Inputs are defined, we can move on to process or data. In your 
 In this step, we could press right-click on MoveRASOrigin and after that right-click Run on Coregistration (which uses SPM12 to coregister CT and MRI). A faster way is to right-click the Coregistration component and press "Run to here". This action will prompt VERA to run all Componenents necessary to run the Coregistration. In our case this will first run MoveRASOrigin and after that launch the Coregistration.
 
 <img src="images/run_to_here.png" width="400"/> 
+
+You can check the results of the registration in the Slice Viewer. 
+
+<img src="images/coregistration_done.png"/> 
