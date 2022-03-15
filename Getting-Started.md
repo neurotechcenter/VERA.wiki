@@ -51,9 +51,11 @@ VERA should look now like this:
 
 The tree structure on the left-hand side of the GUI represents the different steps that need to be completed. Internally, VERA will ensure that a Component can only be used if all the required data exists. VERA will indicate the status of a Component with the icon next to the component name. 
 
-<img src="images/ready_1.png" width="50"/> This icon indicates that the Component is ready, you can either right-click on the component and select run, or select the component and choose run in the Menu item corresponding to the name of the component. 
-<img src="images/configured1.png" width="50"/> The wrench indicates that the component is configured, but upstream data (i.e., the output from another component is missing).
-<img src="images/success.png" width="50"/> This task is completed and no more actions are required
+<img src="images/ready_1.png" width="20"/> This icon indicates that the Component is ready, you can either right-click on the component and select run, or select the component and choose run in the Menu item corresponding to the name of the component. 
+
+<img src="images/configured1.png" width="20"/> The wrench indicates that the component is configured, but upstream data (i.e., the output from another component is missing).
+
+<img src="images/success.png" width="20"/> This task is completed and no more actions are required
 
 
 
