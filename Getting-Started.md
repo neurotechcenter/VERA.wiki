@@ -51,11 +51,29 @@ VERA should look now like this:
 
 The tree structure on the left-hand side of the GUI represents the different steps that need to be completed. Internally, VERA will ensure that a Component can only be used if all the required data exists. VERA will indicate the status of a Component with the icon next to the component name. 
 
-<img src="images/ready_1.png" width="20"/> This icon indicates that the Component is ready, you can either right-click on the component and select run, or select the component and choose run in the Menu item corresponding to the name of the component. 
+### The Icons and their meaning
+<img src="images/ready_1.png" width="20"/> This icon indicates that the Component is ready, you can either right-click on the component and select run or select the component and choose run in the Menu item corresponding to the name of the component. 
 
 <img src="images/configured1.png" width="20"/> The wrench indicates that the component is configured, but upstream data (i.e., the output from another component is missing).
 
 <img src="images/success.png" width="20"/> This task is completed and no more actions are required
+
+## Getting to Work
+
+Here we will guide you through running the localization, step by step, explaining each component.
+In this project, you now have 4 components that are able to be executed, indicated by the item next to their name. Each component can be started by right-clicking -> run or through the menu on top after selection.
+
+### Electrode Definition
+As a first step, we need to define some information about the implanted electrodes. This information can be used by subsequent components.
+Run the **Electrode Definition** component (right-click->Run). A new window will open up, allowing you to enter electrode definitions.
+
+<img src="images/electrode_definition.png" width="100"/> 
+
+
+VERA currently supports definitions for Grids, Strips, Depth, and DBS electrodes. For each defined electrode you will need to define a name, the number of contacts, the spacing (center to center), and the contact volume. A typical electrode volume for SEEG electrodes is around 30mm^3.
+
+To add a new definition press the **Add** button on the lower right 
+
 
 
 
