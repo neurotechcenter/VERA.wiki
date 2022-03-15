@@ -83,3 +83,13 @@ After you have entered the definitions you can just close the window. You can in
 
 ### Loading MRI and CT
 
+The next two Components (MRILoader, CTLoader) will load the MRI and CT. After clicking run a selection window will open up prompting to select the files accordingly. At this time, VERA accepts NiFti as well as DICOM files (just select any file of the sequence). If the DICOM contains data from multiple volumes you will be prompted to select the correct DICOM from a list.
+
+You can inspect the images by selecting the Slice Viewer on the right. The Slice Viewer allows you to change the image contrast as well as Opacity for each image. 
+
+VERA should look like this after importing both MRI and CT. As you can see MRI and CT need to be coregistered. Coregistration is part of the VERA pipeline and will be done later.
+<img src="images/slice_viewer_inital.png" width="400"/> 
+
+### Loading the Freesurfer Segmentation
+
+This component allows you to load an already existing Freesurfer segmentation. Loading a Freesurfer segmentation includes cortical surfaces from both hemispheres, the standard ASEG subcortical segmentation as well as the spherical coordinates. Please ensure that the MRI used for the segmentation is the same as the one you loaded in the previous step as all data will be projected into the MRI RAS space and it is assumed that MRI and 3D model is in the same space. To load the segmentation, press run and select the Freesurfer project folder for the subject. It is also possible to run the Freesurfer segmentation within VERA using the [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration) Component.
