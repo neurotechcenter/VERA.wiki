@@ -156,3 +156,7 @@ On the left, you can see all the electrode definitions, using shift you can sele
 If you need to resort a channel, you can either try the automatic version (by first, selecting the channels you want to resort) and than pressing the Auto-Sort button. Otherwise, you can manually resort the indices by selecting one Definition and pressing the Re-sort indices button. This will open up a new window where you can click on each electrode to assign it a number in increasing order. In case you made a mistake you can right-click to remove the assignment
 
 ## Output
+
+The last section of VERA are outputs. Outputs do not alter data within the pipeline, but are meant to export into different formats or generate reports. Outputs can be created at any stage of VERA, so an Output could be available although not all Processing components have been executed. 
+
+For today, we have two output components. The first component will the electrode locations, and the 3D model as a MATLAB mat file for external use, while the second component allows you to create a project structure which can be used by our ReportGenerator.
