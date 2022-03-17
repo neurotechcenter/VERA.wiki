@@ -139,7 +139,7 @@ As a first pass, to check if all electrodes are roughly at the correct location,
 
  <img src="images/freeview_quickcheck.png"/>
 
-If you need to edit the points of a definition, you can select the Point-Set and use Freeview's edit button (<img src="images/point_set_button.png"/>). Editing allows you to drag around buttons, create new points with a left-click or delete points using a shift-left click.  
+If you need to edit the points of a definition, you can select the Point-Set and use Freeview's edit button (<img src="images/point_set_button.png" width="40" />). Editing allows you to drag around buttons, create new points with a left-click or delete points using a shift-left click.  
 
 NOTE: If you are running the FreesurferElectrodeSelection a second time it will ask you to keep or override changes. Override will remove all changes made in Freeview and reload the Locations as defined by MatlabElectrodeSelection.
 
