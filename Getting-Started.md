@@ -116,3 +116,10 @@ You can check the results of the registration in the Slice Viewer.
 
 Next we want to find the exact X,Y,Z coordinates of each electrode and assign it to a specific SEEG shank. For this purpose we create the MatlabElectrodeSelection GUI. After running the GUI, you can see electrode definitions on the left, and the 3D surface on the left. In addition, the red dots represent potential electrodes as determined by a thresholded CT. The threshold can be changed with the upper scrollbar at the bottom. The scrollbar below will change the opacity of the 3D model. If you are using the ROSA trajectory import, the GUI will show the trajectories and enable you to use the automated localization in the menu on the top left. 
 
+On the top of the window, you can see MATLABs [camera toolbar](https://www.mathworks.com/help/matlab/ref/cameratoolbar.html) which you can use to manipulate the brain with overlapped electrode locations. Once you put the 3D image into an optimal angle deselect the toolbar (a second click on the selected toolbar item will unselect it).
+
+To add locations to a specific definition, first, select the definition (In brackets you can see the number of associated electrodes and the total number of expected locations) and than click on the location you want to associate with the definition. If an electrode is grey, it is already associated with another definition. Click the location again to remove the association. 
+
+Alternatively, you can take advantage of the automated localization functionality. Select a non-edge electrode then right-click the definition and select "find all connected locations".
+
+<img src="find_electrodes.gif" width="400"/> 
