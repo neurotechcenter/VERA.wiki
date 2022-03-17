@@ -145,3 +145,14 @@ Don't forget to save all your changes before you close Freeview!.
 
 NOTE: If you are running the FreesurferElectrodeSelection a second time it will ask you to keep or override changes. Override will remove all changes made in Freeview and reload the Locations as defined by MatlabElectrodeSelection.
 
+### Reorder Electrodes
+
+The last step is to make sure the electrodes are in the correct order, corresponding to the channel labels they receive. For example, the first electrode of an SEEG electrode is most proximal. The ReorderElectrodes Component allows you to reorder the contacts but also the definitions, to best reflect the order of the electrodes.
+
+On the left, you can see all the electrode definitions, using shift you can select multiple definitions and their numbering on the brain. The up and down buttons next to the list can be used to change the order of the definitions, which will change the electrode numbering relative to the other definitions. By default, electrode locations will be shown in the "Clinical Numbering Scheme", which handles each electrode individually. If you switch to the "Research numbering scheme" you can see increases similar to the channel numbers. 
+
+<img src="images/reorder_electrodes.png"/>
+
+If you need to resort a channel, you can either try the automatic version (by first, selecting the channels you want to resort) and than pressing the Auto-Sort button. Otherwise, you can manually resort the indices by selecting one Definition and pressing the Re-sort indices button. This will open up a new window where you can click on each electrode to assign it a number in increasing order. In case you made a mistake you can right-click to remove the assignment
+
+## Output
