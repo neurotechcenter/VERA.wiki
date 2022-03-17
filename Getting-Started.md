@@ -133,4 +133,13 @@ After successful localization, you can close the window. If you want to change a
 We use this component to manually verify that all electrode locations are correct. For this purpose we will open up Freesurfers Freeview. Here is a short tutorial on [Freeview](https://andysbrainbook.readthedocs.io/en/latest/FreeSurfer/FS_ShortCourse/FS_06_Freeview.html).
 If you run the component, VERA will open Freeview, load the CT and import the electrode locations. If you also have trajectories, additional point sets for the trajectories will be added aswell. 
 
+<img src="images/freeview_startup.png"/>
+
+As a first pass, to check if all electrodes are roughly at the correct location, select all point sets on the left side and increase their size (Radius) to 2. Next, you can create a 3D view from the CT. To enable this, select the CT, and enable "Show as isosurface in 3D view". Now adjust the low and high threshold until the electrodes are segmented correctly.
+
+ <img src="images/freeview_quickcheck.png"/>
+
+If you need to edit the points of a definition, you can select the Point-Set and use Freeview's edit button (<img src="images/point_set_button.png"/>). Editing allows you to drag around buttons, create new points with a left-click or delete points using a shift-left click.  
+
 NOTE: If you are running the FreesurferElectrodeSelection a second time it will ask you to keep or override changes. Override will remove all changes made in Freeview and reload the Locations as defined by MatlabElectrodeSelection.
+
