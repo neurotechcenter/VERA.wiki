@@ -122,4 +122,4 @@ To add locations to a specific definition, first, select the definition (In brac
 
 Alternatively, you can take advantage of the automated localization functionality. Select a non-edge electrode then right-click the definition and select "find all connected locations".
 
-<img src="find_electrodes.gif" width="400"/> 
+<img src="images/find_electrodes.gif" width="400"/> 
