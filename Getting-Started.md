@@ -123,3 +123,12 @@ To add locations to a specific definition, first, select the definition (In brac
 Alternatively, you can take advantage of the automated localization functionality. Select a non-edge electrode then right-click the definition and select "find all connected locations".
 
 <img src="images/find_electrodes.gif"/> 
+
+It can sometimes happen that the Matlab localization is not able to find all locations or finds more than the expected number of locations. This can have multiple reasons. The tool will identify the shank-screws as electrodes, this will cause an additional electrode to appear. Similarly, if electrodes are close to the shank screw, they will appear as a single location. Sometimes, electrodes outside of the cortex will not be connected to the clinical system - they will appear in the imaging but you might not want to add them in VERA. Some locations outside of the brain stem from wires and cables, they can be ignored as they are just artifacts.
+
+After successful localization, you can close the window. If you want to change any locations, you can always rerun this Component. 
+
+### FreesurferElectrodeSelection
+
+We use this component to manually verify that all electrode locations are correct. For this purpose we will open up Freesurfers Freeview. Here is a short tutorial on [Freeview](https://andysbrainbook.readthedocs.io/en/latest/FreeSurfer/FS_ShortCourse/FS_06_Freeview.html).
+If you run the component, VERA will open Freeview, load the CT and import the electrode locations. If you also have trajectories, additional point sets for the trajectories will be added aswell. 
