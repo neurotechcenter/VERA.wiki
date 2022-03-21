@@ -7,7 +7,6 @@
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
 * [Datatypes](https://github.com/neurotechcenter/VERA/wiki/Datatypes)
 # Components
-* [AlterElectrodeLabels](https://github.com/neurotechcenter/VERA/wiki/AlterElectrodeLabels)
 * [AutoElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/AutoElectrodeLocalization)
 * [Cascade](https://github.com/neurotechcenter/VERA/wiki/Cascade)
 * [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
