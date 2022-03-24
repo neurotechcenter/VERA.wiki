@@ -29,8 +29,8 @@
 * [ElectrodeDefinitionView](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinitionView)
 
 # Data Types
-* [ElectrodeDefinition](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinition)
-* [ElectrodeLocation](https://github.com/neurotechcenter/VERA/wiki/ElectrodeLocation)
-* [Surface](https://github.com/neurotechcenter/VERA/wiki/Surface)
-* [Volume](https://github.com/neurotechcenter/VERA/wiki/Volume)
+* [ElectrodeDefinition](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/ElectrodeDefinition.m)
+* [ElectrodeLocation](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/ElectrodeLocation.m)
+* [Surface](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/Surface.m)
+* [Volume](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/Volume.m)
 
