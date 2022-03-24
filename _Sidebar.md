@@ -5,7 +5,6 @@
 * [Project Directory Specifications](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications)
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
-* [Datatypes](https://github.com/neurotechcenter/VERA/wiki/Datatypes)
 # Components
 * [Cascade](https://github.com/neurotechcenter/VERA/wiki/Cascade)
 * [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
