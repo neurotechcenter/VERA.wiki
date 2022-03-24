@@ -165,3 +165,6 @@ If you need to resort to a channel, you can either try the automatic version (by
 The last section of VERA is output. Outputs do not alter data within the pipeline but are meant to export into different formats or generate reports. Outputs can be created at any stage of VERA, so an Output could be available although not all Processing components have been executed. 
 
 For today, we have two output components. The first Component will use the electrode locations and the 3D model as a MATLAB mat file for external use. The second Component will allow you to create a project structure that our ReportGenerator can use.
+
+### ReportGenerator
+Running the ReportGenerator Component will open up the report generator. Watch [this video](https://www.youtube.com/watch?v=WmGGB5kaluk) to understand how to use the report generator. After creating the report has finished, close the ReportGenerator GUI and you will be prompted with a window to ask where to store the report. 
