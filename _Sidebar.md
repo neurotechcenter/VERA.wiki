@@ -21,6 +21,9 @@
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
+
+# Components
+
 # Data Types
 * [ElectrodeDefinition](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinition)
 * [ElectrodeLocation](https://github.com/neurotechcenter/VERA/wiki/ElectrodeLocation)
