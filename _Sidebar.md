@@ -22,7 +22,7 @@
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
 
 # Views
-* [Writing your own View](https://github.com/neurotechcenter/VERA/wiki/WritingYourOwnViews)
+* [Writing your own View](https://github.com/neurotechcenter/VERA/wiki/Views)
 * [SliceViewerView](https://github.com/neurotechcenter/VERA/wiki/SliceViewerView)
 * [Model3DView](https://github.com/neurotechcenter/VERA/wiki/Model3DView)
 * [ElectrodeLocationTableView](https://github.com/neurotechcenter/VERA/wiki/ElectrodeLocationTableView)
