@@ -2,6 +2,10 @@
 A VERA Component is a processing stage in the VERA processing pipeline. Each Component defines Inputs and Outputs as well as optional Inputs.
 The defined Inputs will define if (1) the Component can be inserted at this stage of the Pipeline, and if (2) the Component can be executed. Additional Inputs will be considered but will be passed into the Process method if they are available. Similarly, Outputs define which Component can be executed after the current Component.
 
+# Inputs and Outputs
+
+Each Component defines what data it requires and the data it creates. These Input and Output definitions decide whether a Component is placed in the Input, Processing (a component which has both inputs and outputs is a processing stage), our Output (i.e., a stage without further processing) Component.
+
 # Creating a Component
 To define a Component, create a new MatLab class. The class has to be derived from **AComponent** and implement all abstract members of AComponent. 
 
