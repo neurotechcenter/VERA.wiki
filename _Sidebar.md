@@ -6,7 +6,7 @@
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
 
-# Components
+# VERA Native Components
 * [ApplyMask](https://github.com/neurotechcenter/VERA/wiki/ApplyMask)
 * [AlterElectrodeLabels](https://github.com/neurotechcenter/VERA/wiki/AlterElectrodeLabels)
 * [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
