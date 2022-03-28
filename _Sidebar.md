@@ -26,7 +26,6 @@
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
-
 * [Output](https://github.com/neurotechcenter/VERA/wiki/Output)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
