@@ -1,4 +1,10 @@
-The CascadeInput Component allows you to load Data from another VERA project into your project. 
+The CascadeInput Component allows you to load Data from another VERA project into your project.
+
+# Inputs and Outputs
+
+* Inputs: None
+
+* Outputs: Data from loaded VERA project, depending on the OutputIdentifiers 
 
 # Settings
 Properties can be set via the Pipeline Workflow File
@@ -16,7 +22,8 @@ Default: Surface, ElectrodeDefinition, ElectrodeLocation
 
 ## XML Example
 
-```<Component Type="CascadeInput">
+```
+<Component Type="CascadeInput">
 <Name>"Load VERA Project"</Name>
   <OutputIdentifiers>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifiers>
   <OutputIdentifierTypes>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifierTypes>
