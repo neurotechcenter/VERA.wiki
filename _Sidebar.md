@@ -6,7 +6,7 @@
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
 # Components
-* [Cascade](https://github.com/neurotechcenter/VERA/wiki/Cascade)
+* [CascadeInput](https://github.com/neurotechcenter/VERA/wiki/CascadeInput)
 * [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
 * [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
 * [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader)
