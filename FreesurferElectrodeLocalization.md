@@ -2,6 +2,10 @@ The FreesurferElectrodeLocalization Component opens Freeview to localize electro
 
 The FreesurferElectrodeLocalization will check whether all electrode locations have been identified. If some locations are missing the Component will fail.
 
+# Dependencies
+
+* Freesurfer
+
 # Inputs and Outputs
 
 * Inputs: Volume (Typically the CT), Electrode Definitions
