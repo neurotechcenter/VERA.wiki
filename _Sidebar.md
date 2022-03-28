@@ -24,7 +24,6 @@
 * [FileLoader](https://github.com/neurotechcenter/VERA/wiki/FileLoader)
 * [ReplaceLabels](https://github.com/neurotechcenter/VERA/wiki/ReplaceLabels)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
-* [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
 * [Output](https://github.com/neurotechcenter/VERA/wiki/Output)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
@@ -62,6 +61,8 @@
 ## TalairachDemon
 * [FindBrodmanLabels](https://github.com/neurotechcenter/VERA/wiki/FindBrodmanLabels)
 
+## ReportGenerator
+* [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 
 # Views
 * [Writing your own View](https://github.com/neurotechcenter/VERA/wiki/Views)
