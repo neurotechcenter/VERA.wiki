@@ -6,7 +6,7 @@
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
 
-# VERA Native Components
+### VERA Native Components
 * [ApplyMask](https://github.com/neurotechcenter/VERA/wiki/ApplyMask)
 * [AlterElectrodeLabels](https://github.com/neurotechcenter/VERA/wiki/AlterElectrodeLabels)
 * [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
@@ -38,7 +38,7 @@
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
 
-## Freesurfer Components
+### Freesurfer Components
 * [FSDicomImport](https://github.com/neurotechcenter/VERA/wiki/FSDicomImport)
 * [FreesurferDatExport](https://github.com/neurotechcenter/VERA/wiki/FreesurferDatExport)
 * [FreesurferHippocampalSegmentation](https://github.com/neurotechcenter/VERA/wiki/FreesurferHippocampalSegmentation)
@@ -47,21 +47,21 @@
 * [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
 * [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader)
 
-## NeuralAct Components 
+### NeuralAct Components 
 * [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
 
-## PaCER Components
+### PaCER Components
 * [DBSLeadDetection](https://github.com/neurotechcenter/VERA/wiki/DBSLeadDetection)
 
-## SPM12 Components
+### SPM12 Components
 * [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
 * [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
 * [SPM12FileLoader](https://github.com/neurotechcenter/VERA/wiki/SPM12FileLoader)
 
-## TalairachDemon
+### TalairachDemon Components
 * [FindBrodmanLabels](https://github.com/neurotechcenter/VERA/wiki/FindBrodmanLabels)
 
-## ReportGenerator
+### ReportGenerator
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 
 # Views
