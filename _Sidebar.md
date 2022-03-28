@@ -10,7 +10,6 @@
 ### Native
 * [ApplyMask](https://github.com/neurotechcenter/VERA/wiki/ApplyMask)
 * [AlterElectrodeLabels](https://github.com/neurotechcenter/VERA/wiki/AlterElectrodeLabels)
-* [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
 * [CascadeInput](https://github.com/neurotechcenter/VERA/wiki/CascadeInput)
 * [CalculateDistanceToSurfaceLabel](https://github.com/neurotechcenter/VERA/wiki/CalculateDistanceToSurfaceLabel)
 * [CalculateDistanceToVolumeLabel](https://github.com/neurotechcenter/VERA/wiki/CalculateDistanceToVolumeLabel)
@@ -55,8 +54,8 @@
 * [DBSLeadDetection](https://github.com/neurotechcenter/VERA/wiki/DBSLeadDetection)
 
 ### SPM12
-* [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
 * [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
+* [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
 * [SPM12FileLoader](https://github.com/neurotechcenter/VERA/wiki/SPM12FileLoader)
 
 ### TalairachDemon
