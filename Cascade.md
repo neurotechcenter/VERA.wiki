@@ -22,10 +22,12 @@ Default: Surface, ElectrodeDefinition, ElectrodeLocation
 
 ## XML Example
 
+In this example, the CT, MRI, Surface, as well as the ElectrodeDefinition and ElectrodeLocation, will be loaded from an existing VERA project.
+
 ```
 <Component Type="CascadeInput">
 <Name>"Load VERA Project"</Name>
-  <OutputIdentifiers>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifiers>
-  <OutputIdentifierTypes>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifierTypes>
+  <OutputIdentifiers>["CT","MRI","Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifiers>
+  <OutputIdentifierTypes>["Volume","Volume","Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifierTypes>
 </Component>
 ````
