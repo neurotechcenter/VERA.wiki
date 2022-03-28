@@ -5,21 +5,64 @@
 * [Project Directory Specifications](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications)
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
+
 # Components
+* [ApplyMask]
+* [AlterElectrodeLabels]
+* [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
 * [CascadeInput](https://github.com/neurotechcenter/VERA/wiki/CascadeInput)
-* [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
-* [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
-* [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader)
-* [Mask](https://github.com/neurotechcenter/VERA/wiki/Mask)
+* [CalculateDistanceToSurfaceLabel]
+* [CalculateDistanceToVolumeLabel]
+* [CombineLocations]
+* [Copy]
+* [CopyElectrodeLocationsTo]
+* [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
+* [EstimatePositionFromTrajectory]
+* [ElectrodeTransformation]
+* [ElectrodeDefinitionConfiguration]
 * [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
+* [FileLoader]
+* [ReplaceLabels]
+* [ReorderElectrodes]
+* [ReportGenerator]
+* [ImportROSFile]
+
 * [Output](https://github.com/neurotechcenter/VERA/wiki/Output)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
-* [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
-* [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
+* [MatlabElectrodeSelection]
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
+* [MoveRASOrigin]
+* [MatOutput]
+* [PointSelector3D]
+* [TalairachProjection]
+* [LabelVolume2Surface]
+
+## Freesurfer Components
+* [FSDicomImport]
+* [FreesurferDatExport]
+* [FreesurferHippocampalSegmentation]
+* [LoadFreeviewPointFile]
+* [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
+* [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
+* [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader)
+
+## NeuralAct Components 
+* [ElectrodeProjection]
+
+## PaCER Components
+* [DBSLeadDetection]
+
+## SPM12 Components
+* [Coregistration]
+* [BuildSkullMask]
+* [SPM12FileLoader]
+
+## TalairachDemon
+* [FindBrodmanLabels]
+
 
 # Views
 * [Writing your own View](https://github.com/neurotechcenter/VERA/wiki/Views)
