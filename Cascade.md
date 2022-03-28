@@ -17,9 +17,9 @@ Default: Surface, ElectrodeDefinition, ElectrodeLocation
 
 ## XML Example
 
-`<Component Type="CascadeInput">
+```<Component Type="CascadeInput">
 <Name>"Load VERA Project"</Name>
-<OutputIdentifiers>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifiers>
-<OutputIdentifierTypes>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifierTypes>
+  <OutputIdentifiers>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifiers>
+  <OutputIdentifierTypes>["Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifierTypes>
 </Component>
-`
+````
