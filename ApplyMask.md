@@ -16,6 +16,7 @@ The ApplyMask Component multiplies a binary mask with another image to create a 
 Default: CT
 
 ### MaskIdentifier
+Binary Volume Mask
 Default: Skullmask
 
 ### OutputIdentifier
