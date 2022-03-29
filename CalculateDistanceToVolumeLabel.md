@@ -20,6 +20,7 @@ Default: ElectrodeLocation
 
 ### Prefix
 The Prefix will be added in front of every label (useful if you want to add hemisphere identifiers for example)
+
 Default: Empty
 
 ### LabelIds
@@ -28,6 +29,7 @@ Default: Empty
 
 ### LabelNames
 A list of names that identify the LabelIds. If this list is empty, VERA will try to use existing Labels as defined by Freesurfers FreeSurferColorLUT.txt
+
 Default: Empty 
 
 ## XML Example
