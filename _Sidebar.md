@@ -16,7 +16,6 @@
 * [CombineLocations](https://github.com/neurotechcenter/VERA/wiki/CombineLocations)
 * [Copy](https://github.com/neurotechcenter/VERA/wiki/Copy)
 * [CopyElectrodeLocationsTo](https://github.com/neurotechcenter/VERA/wiki/CopyElectrodeLocationsTo)
-* [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
 * [EstimatePositionFromTrajectory](https://github.com/neurotechcenter/VERA/wiki/EstimatePositionFromTrajectory)
 * [ElectrodeTransformation](https://github.com/neurotechcenter/VERA/wiki/ElectrodeTransformation)
 * [ElectrodeDefinitionConfiguration](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinitionConfiguration)
