@@ -45,6 +45,7 @@
 * [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
 * [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
 * [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader)
+* [LoadFreesurferSegmentationVolume](https://github.com/neurotechcenter/VERA/wiki/LoadFreesurferSegmentationVolume)
 
 ### NeuralAct 
 * [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
