@@ -16,10 +16,12 @@ The FreesurferHippocampalSegmentation Component attempts to load Freesurfers Hip
 
 ### VolumeIdentifier
 Identifier for Hippocampal volumes. VolumeIdentifiers will be prefixed with 'L' and 'R' respectively.
+
 Default: Hippocampus
 
 ### SegmentationPathIdentifier
 Identifier for the SegmentationPath - if available 
+
 Default: SegmentationPath
 
 ## XML Example
