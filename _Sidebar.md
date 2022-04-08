@@ -18,7 +18,6 @@
 * [EstimatePositionFromTrajectory](https://github.com/neurotechcenter/VERA/wiki/EstimatePositionFromTrajectory)
 * [ElectrodeTransformation](https://github.com/neurotechcenter/VERA/wiki/ElectrodeTransformation)
 * [ElectrodeDefinitionConfiguration](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinitionConfiguration)
-* [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
 * [FileLoader](https://github.com/neurotechcenter/VERA/wiki/FileLoader)
 * [ReplaceLabels](https://github.com/neurotechcenter/VERA/wiki/ReplaceLabels)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
