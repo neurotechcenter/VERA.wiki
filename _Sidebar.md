@@ -22,7 +22,6 @@
 * [ReplaceLabels](https://github.com/neurotechcenter/VERA/wiki/ReplaceLabels)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
-* [Output](https://github.com/neurotechcenter/VERA/wiki/Output)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
