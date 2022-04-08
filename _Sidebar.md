@@ -27,7 +27,6 @@
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
-* [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
 * [PointSelector3D](https://github.com/neurotechcenter/VERA/wiki/PointSelector3D)
