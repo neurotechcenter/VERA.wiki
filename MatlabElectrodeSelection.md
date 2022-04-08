@@ -1,6 +1,9 @@
 The MatlabElectrodeSelection Component enables semi to fully automated electrode localization implemented through matlab. 
 
-
+# Dependencies
+* Image Processing Toolbox
+* Statistics and Machine Learning Toolbox
+* Computer Vision Toolbox
 
 # Inputs and Outputs
 
