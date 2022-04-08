@@ -1,4 +1,4 @@
-The FileLoader Component allows to load Nifti and DICOM based images. On a more basic level, the FileLoader allows to load any type of data which implements the [IFileLoader](https://github.com/neurotechcenter/VERA/wiki/IFileLoader) interface.
+The SPM12FileLoader Component allows to load Nifti and DICOM based images using SPM12.
 
 
 
