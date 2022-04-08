@@ -25,7 +25,6 @@
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
-* [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
