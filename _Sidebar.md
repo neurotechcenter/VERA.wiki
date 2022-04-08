@@ -28,7 +28,6 @@
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
-* [PointSelector3D](https://github.com/neurotechcenter/VERA/wiki/PointSelector3D)
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
 
