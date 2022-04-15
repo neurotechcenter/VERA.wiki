@@ -42,7 +42,7 @@ Generate a 3D model of the left Hippocampus based on Freesurfer
 <Component Type="LabelVolume2Surface">
   <Name>"Generate Left Hippocampus Model"</Name>
     <VolumeIdentifier>"LHippocampus"</VolumeIdentifier>
-    <SufaceIdentifier>"LHippocampusSurface"</SurfaceIdentifier>
+    <SurfaceIdentifier>"LHippocampusSurface"</SurfaceIdentifier>
     <Smoothing>3</Smoothing>
 </Component>
 ```
