@@ -13,7 +13,7 @@ The core of VERAs architecture is its modularity. To achieve the goals of this t
 
 
 ### MATLAB
-VERA is a toolbox written entirely in MATLAB, and you will need a MATLAB installation with **MATLAB R2016b or higher**. Some [VERA Components](https://github.com/neurotechcenter/VERA/wiki/Components) require additional MATLAB toolboxes to be installed. We recommend installing the "Image Processing Toolbox".
+VERA is a toolbox written entirely in MATLAB, and you will need a MATLAB installation with **MATLAB R2018b or higher**. Some [VERA Components](https://github.com/neurotechcenter/VERA/wiki/Components) require additional MATLAB toolboxes to be installed. We recommend installing the "Image Processing Toolbox".
 
 ### VERA
 
