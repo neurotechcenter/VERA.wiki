@@ -41,6 +41,6 @@ Generates the 3D Model for the MRI and loads the Destrieux Atlas annotation. For
 ```
 <Component Type="FreesurferModelGeneration">
   <Name>"Generate Freesurfer Model"</Name>
-  <AnnotationType>"aparc.a2009s"<AnnotationType>
+  <AnnotationType>"aparc.a2009s"</AnnotationType>
 </Component>
 ```
