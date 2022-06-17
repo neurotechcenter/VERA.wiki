@@ -1,5 +1,4 @@
-The DBSLeadDetection Component uses [PaCER](https://github.com/adhusch/PaCER) to localize DBS electrodes.
-
+The DBSLeadDetection Component uses [PaCER](https://github.com/adhusch/PaCER) to localize DBS electrodes. In its current implementation it uses the PaCER implementation that is part of [LeadDBS](https://github.com/netstim/leaddbs).
 
 
 # Inputs and Outputs
