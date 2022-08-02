@@ -1,4 +1,4 @@
-The ApplyMask Component estimates the resulting electrode locations based on information about the Trajectory.
+The EstimatePositionFromTrajectory Component estimates the resulting electrode locations based on information about the Trajectory.
 
 
 
