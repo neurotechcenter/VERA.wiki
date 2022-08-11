@@ -52,6 +52,9 @@
 * [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
 * [SPM12FileLoader](https://github.com/neurotechcenter/VERA/wiki/SPM12FileLoader)
 
+### ANT
+* [ANTCoregistration](https://github.com/neurotechcenter/VERA/wiki/ANTCoregistration)
+
 ### TalairachDemon
 * [FindBrodmanLabels](https://github.com/neurotechcenter/VERA/wiki/FindBrodmanLabels)
 
