@@ -1,0 +1,51 @@
+ANTCoregistration uses [ANT](https://github.com/ANTsX/ANTs) for Rigid,Affine or nonlinear coregistration.
+To use ANT you will need to download it from the ANT github, and set the path to the ANT executables. 
+
+As of now, ANT is only implemented for Linux and macOS systems - WSL support will be added later.
+
+# Inputs and Outputs
+
+* Inputs: Reference Volume, Coregistration Volume, Surface
+
+* OptionalInputs: ElectrodeLocations
+
+* Outputs: Coregistered Volume, Coregistered Surface, Electrode location if used
+
+# Settings
+
+
+### ReferenceIdentifier
+Default: MNI
+Reference Volume all other data will be referenced.
+
+### CoregistrationIdentifier
+Default: MRI
+The volume will be adapted to fit the ReferenceVolume.
+
+
+### Type
+Default: SyN
+Type of coregistration you want to use. 
+Right now, 3 types are supported:
+Rigid, Affine and SyN
+
+
+### SurfaceIdentifier
+Default: Surface
+This surface will be projected into the same space as the Coregistration volume.
+
+### ElectrodeLocationIdentifier
+Default: Empty
+
+If this setting is configured, the electrode locations will be projected and are available as an output aswell.
+
+## XML Example
+
+
+```
+<Component Type="ANTCoregistration">
+  <Name>"Project Electrodes to MNI"</Name>
+  <Type>"SyN"</Type>
+  <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
+</Component>
+```
