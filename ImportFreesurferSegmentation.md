@@ -8,23 +8,11 @@ Imports an existing Freesurfer segmentation Project
 # Inputs and Outputs
 
 
-* Outputs: Surface, Left Hemisphere Sphere, Right Hemisphere Sphere, Path to the Segmentation folder within VERA
+* Outputs: SegmentationPathIdentifier - Identifier for later components requiring data from the Segmentation
 
 
 # Settings
 
-
-### SurfaceIdentifier
-Data Identifier for Surface Output
-Default: Surface
-
-### SphereIdentifier
-Data Identifier for spherical surface Output. A sphere represents a hemisphere, two outputs will be generated with prefix 'L_' and 'R_' respectively. 
-Default: Sphere
-
-### AnnotationType
-Surface annotation labels loaded from Freesurfer.
-Default: aparc
 
 ### SegmentationPathIdentifier
 Name for the PathInformation data output.
@@ -37,7 +25,6 @@ Generates the 3D Model for the MRI and loads the Destrieux Atlas annotation. For
 
 ```
 <Component Type="ImportFreesurferSegmentation">
-  <Name>"Generate Freesurfer Model"</Name>
-  <AnnotationType>"aparc.a2009s"</AnnotationType>
+  <Name>"Import Freesurfer Model"</Name>
 </Component>
 ```
