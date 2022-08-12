@@ -32,6 +32,7 @@
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
 
 ### Freesurfer
+* [ImportFreesurferSegmentation](https://github.com/neurotechcenter/VERA/wiki/ImportFreesurferSegmentation)
 * [FSDicomImport](https://github.com/neurotechcenter/VERA/wiki/FSDicomImport)
 * [FreesurferDatExport](https://github.com/neurotechcenter/VERA/wiki/FreesurferDatExport)
 * [FreesurferHippocampalSegmentation](https://github.com/neurotechcenter/VERA/wiki/FreesurferHippocampalSegmentation)
