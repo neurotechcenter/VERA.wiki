@@ -16,15 +16,18 @@ As of now, ANT is only implemented for Linux and macOS systems - WSL support wil
 
 ### ReferenceIdentifier
 Default: MNI
+
 Reference Volume all other data will be referenced.
 
 ### CoregistrationIdentifier
 Default: MRI
+
 The volume will be adapted to fit the ReferenceVolume.
 
 
 ### Type
 Default: SyN
+
 Type of coregistration you want to use. 
 Right now, 3 types are supported:
 Rigid, Affine and SyN
@@ -32,6 +35,7 @@ Rigid, Affine and SyN
 
 ### SurfaceIdentifier
 Default: Surface
+
 This surface will be projected into the same space as the Coregistration volume.
 
 ### ElectrodeLocationIdentifier
