@@ -5,11 +5,11 @@ As of now, ANT is only implemented for Linux and macOS systems - WSL support wil
 
 # Inputs and Outputs
 
-* Inputs: Reference Volume, Coregistration Volume, Surface
+* Inputs: Reference Volume, Coregistration Volume
 
-* OptionalInputs: ElectrodeLocations
+* OptionalInputs: ElectrodeLocations, Surface
 
-* Outputs: Coregistered Volume, Coregistered Surface, Electrode location if used
+* Outputs: Coregistered Volume, Coregistered, Electrode location and Surface if used
 
 # Settings
 
@@ -34,7 +34,7 @@ Rigid, Affine and SyN
 
 
 ### SurfaceIdentifier
-Default: Surface
+Default: Empty
 
 This surface will be projected into the same space as the Coregistration volume.
 
