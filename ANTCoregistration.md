@@ -1,5 +1,5 @@
 ANTCoregistration uses [ANT](https://github.com/ANTsX/ANTs) for Rigid,Affine or nonlinear coregistration.
-To use ANT you will need to download it from the ANT github, and set the path to the ANT executables. 
+To use ANT you will need to download it from the ANT github, and set the path to the ANT executables (typically in the /bin subfolder!). 
 
 As of now, ANT is only implemented for Linux and macOS systems - WSL support will be added later.
 
