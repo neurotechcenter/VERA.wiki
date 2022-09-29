@@ -47,10 +47,10 @@ In this example, we create a Pipeline called _Simple Pipeline_. The Pipeline wil
     <PipelineDefinition Name="Simple Pipeline">
         <Component Type="FileLoader">
             <Name>"MRI Loader"</Name>
-            <Identifier>"CT"</Identifier>
+            <Identifier>"MRI"</Identifier>
         </Component>
         <Component Type="FileLoader">
             <Name>"CT Loader"</Name>
-            <Identifier>"MRI"</Identifier>
+            <Identifier>"CT"</Identifier>
         </Component>        
     </PipelineDefinition>
