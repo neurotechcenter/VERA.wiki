@@ -43,6 +43,9 @@
 * [LoadFreesurferSegmentationVolume](https://github.com/neurotechcenter/VERA/wiki/LoadFreesurferSegmentationVolume)
 * [LoadFSMNIProjection](https://github.com/neurotechcenter/VERA/wiki/LoadFSMNIProjection)
 
+### BIDS
+* [LoadBIDSDataInformation](https://github.com/neurotechcenter/VERA/wiki/LoadBIDSDataInformation)
+
 ### NeuralAct 
 * [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
 
