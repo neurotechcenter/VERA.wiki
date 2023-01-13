@@ -40,7 +40,7 @@
 * [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
 * [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
 * [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader)
-* [FreesurferHemisphereLoader](https://github.com/neurotechenter/VERA/wiki/FreesurferHemishereLoader)
+* [FreesurferHemisphereLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferHemishereLoader)
 * [LoadFreesurferSegmentationVolume](https://github.com/neurotechcenter/VERA/wiki/LoadFreesurferSegmentationVolume)
 * [LoadFSMNIProjection](https://github.com/neurotechcenter/VERA/wiki/LoadFSMNIProjection)
 
