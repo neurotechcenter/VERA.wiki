@@ -37,6 +37,7 @@
 * [FSDicomImport](https://github.com/neurotechcenter/VERA/wiki/FSDicomImport)
 * [FreesurferDatExport](https://github.com/neurotechcenter/VERA/wiki/FreesurferDatExport)
 * [FreesurferHippocampalSegmentation](https://github.com/neurotechcenter/VERA/wiki/FreesurferHippocampalSegmentation)
+* [FreesurferThalamusSegmentation](https://github.com/neurotechcenter/VERA/wiki/FreesurferThalamusSegmentation)
 * [LoadFreeviewPointFile](https://github.com/neurotechcenter/VERA/wiki/LoadFreeviewPointFile)
 * [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
 * [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
