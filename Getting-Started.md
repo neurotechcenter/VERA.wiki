@@ -25,6 +25,8 @@ While the specific dependencies depend on the pipeline, the following tools will
 ### Freesurfer
 [Freesurfer](https://surfer.nmr.mgh.harvard.edu/) will allow us to reconstruct the cortical surface and label cortical and subcortical structures. Note that if you want to install Freesurfer on windows, you will need to do this via [WSL](https://docs.microsoft.com/en-us/windows/wsl/about). An easy way to accomplish this is to use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows). If freesurfer is used via windows, you will have to add the WSL path pointing to your mounted windows drives into VERA (UbuntuSubsystemPath). The default value if you are using Freesurfer4Windows should be /mnt/
 
+Make sure to copy a freesurfer license into the freesurfer folder! Freesurfer will not run without a license file present. You can get a [freesurfer license here.](https://surfer.nmr.mgh.harvard.edu/fswiki/License)
+
 ### SPM12
 [SPM12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) is a well-supported, widely used neuroimaging tool we will use for coregistration. 
 
