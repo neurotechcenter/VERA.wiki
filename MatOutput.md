@@ -26,11 +26,11 @@ Default: Surface
 
 ```
 <Component Type="MatOutput">
-      <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
-      <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
-      <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
-      <Name>"Create brain.mat"</Name>
-   </Component>
+    <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
+    <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
+    <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
+    <Name>"Create brain.mat"</Name>
+</Component>
 ```
 ## Matlab struct description
 
