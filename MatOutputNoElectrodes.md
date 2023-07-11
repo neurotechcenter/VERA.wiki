@@ -21,7 +21,7 @@ Default: Surface
 
 ```
 <Component Type="MatOutputNoElectrodes">
-    <Name>"Create brain.mat with Hippocampus Surface"</Name>
+    <Name>"Create brain.mat with No Electrodes"</Name>
     <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
 </Component>
 ```
