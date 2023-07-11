@@ -4,7 +4,7 @@ The MatOutputNoElectrodes Component creates a Matlab .mat file containing inform
 
 # Inputs and Outputs
 
-* Inputs: Surface, LHippocampusSurface, RHippocampusSurface
+* Inputs: Surface
 
 
 * Outputs: None
