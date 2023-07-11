@@ -21,9 +21,9 @@ Default: Surface
 
 ```
 <Component Type="MatOutputNoElectrodes">
-      <Name>"Create brain.mat with Hippocampus Surface"</Name>
-      <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
-   </Component>
+    <Name>"Create brain.mat with Hippocampus Surface"</Name>
+    <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
+</Component>
 ```
 ## Matlab struct description
 
