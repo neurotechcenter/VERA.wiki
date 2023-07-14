@@ -30,6 +30,7 @@
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
 * [MatOutputNoElectrodes](https://github.com/neurotechcenter/VERA/wiki/MatOutputNoElectrodes)
 * [MatOutputwithHippocampus](https://github.com/neurotechcenter/VERA/wiki/MatOutputwithHippocampus)
+* [NiiOutput](https://github.com/neurotechcenter/VERA/wiki/NiiOutput)
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
 
