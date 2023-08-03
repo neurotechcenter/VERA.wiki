@@ -32,7 +32,7 @@ Loads the Hippocampal segmentation and stores it as LHippocampus and RHippocampu
 
 ```
 <Component Type="FreesurferHippocampalSegmentation">
-  <Name>"Load Hippocampal subsegmentations"</Name>
+    <Name>"Load or Generate Hippocampal subsegmentations"</Name>
     <VolumeIdentifier>"Hippocampus"</VolumeIdentifier>
 </Component>
 ```
