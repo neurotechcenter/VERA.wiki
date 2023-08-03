@@ -32,7 +32,7 @@ Loads the thalamic segmentation and stores it as Thalamus.
 
 ```
 <Component Type="FreesurferThalamusSegmentation">
-    <Name>"Load Thalamus Segmentation"</Name>
+    <Name>"Load or Generate Thalamus Segmentation"</Name>
     <VolumeIdentifier>"Thalamus"</VolumeIdentifier>
 </Component>
 ```
