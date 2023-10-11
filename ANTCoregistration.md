@@ -48,7 +48,7 @@ If this setting is configured, the electrode locations will be projected and are
 
 ```
 <Component Type="ANTCoregistration">
-  <Name>"Project Electrodes to MNI"</Name>
+  <Name>"ANT Coregistration"</Name>
   <Type>"SyN"</Type>
   <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
 </Component>
