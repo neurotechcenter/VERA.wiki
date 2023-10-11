@@ -50,6 +50,8 @@ If this setting is configured, the electrode locations will be projected and are
 <Component Type="ANTCoregistration">
   <Name>"ANT Coregistration"</Name>
   <Type>"SyN"</Type>
+  <CoregistrationIdentifier>"CT"</CoregistrationIdentifier>
+  <ReferenceIdentifier>"MRI"</ReferenceIdentifier>
   <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
 </Component>
 ```
