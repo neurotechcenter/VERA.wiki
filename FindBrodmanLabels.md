@@ -1,4 +1,4 @@
-The FindBrodmanLabels Component assumes that the input data is converted into Talairach space (for example by using the [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection) Component). It will use [TalairachDemon](http://talairach.org/daemon.html) to assign Brodmann labels 
+The FindBrodmanLabels Component assumes that the input data is converted into Talairach space (for example by using the [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection) Component). It will use [TalairachDemon](http://talairach.org/daemon.html) to assign Brodmann labels. Note that to use this component you will need to install a [Java Runtime Environment](https://www.java.com/en/download/)
 
 
 # Inputs and Outputs
