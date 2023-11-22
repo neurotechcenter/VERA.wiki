@@ -31,5 +31,6 @@ Default: T_MNI
 ```
 <Component Type="LoadFSMNIProjection">
   <Name>"Load MNI Projection Matrix"</Name>
+  <TIdentifier>"T_MNI"</TIdentifier>
 </Component>
 ```
