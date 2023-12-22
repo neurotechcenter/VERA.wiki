@@ -38,6 +38,13 @@ Make sure to copy a freesurfer license into the freesurfer folder! Freesurfer wi
 ## VERA Installation Tutorial
 [![VERA Installation Tutorial](http://img.youtube.com/vi/2hFgupjIqII/0.jpg)](http://www.youtube.com/watch?v=2hFgupjIqII "VERA Installation Tutorial")
 
+## VERA Basic Use Tutorial
+[![VERA Basic UseTutorial](http://img.youtube.com/vi/QqYPwyU4ZzI/0.jpg)](http://www.youtube.com/watch?v=QqYPwyU4ZzI "VERA Basic Use Tutorial")
+
+## VERA Extended Use Tutorial
+[![VERA Extended Use Tutorial](http://img.youtube.com/vi/IepXPnorrAk/0.jpg)](http://www.youtube.com/watch?v=IepXPnorrAk "VERA Extended Use Tutorial")
+
+
 # Running VERA
 
 ## Creating a new Project
