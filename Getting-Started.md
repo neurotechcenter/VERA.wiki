@@ -33,6 +33,11 @@ Make sure to copy a freesurfer license into the freesurfer folder! Freesurfer wi
 ### ReportGenerator
  The [ReportGenerator](https://github.com/neurotechcenter/ReportGenerator/) is a small tool developed in our lab to produce easy-to-read information about implanted electrodes.
 
+# Video Tutorials
+
+## VERA Installation Tutorial
+[![VERA Installation Tutorial](http://img.youtube.com/vi/2hFgupjIqII/0.jpg)](http://www.youtube.com/watch?v=2hFgupjIqII "VERA Installation Tutorial")
+
 # Running VERA
 
 ## Creating a new Project
