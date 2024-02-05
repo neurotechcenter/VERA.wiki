@@ -27,8 +27,8 @@ In this example, electrodes identified from the CT will be projected based on a 
 
 ```
 <Component Type="ElectrodeTransformation">
-  <Name>"Project CT electrodes"</Name>
+    <Name>"Project Electrodes to MNI"</Name>
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
-    <TIdentifier>"T"</TIdentifier>
+    <TIdentifier>"T_MNI"</TIdentifier>
 </Component>
 ```
