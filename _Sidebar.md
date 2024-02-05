@@ -31,6 +31,7 @@
 * [ReplaceLabels](https://github.com/neurotechcenter/VERA/wiki/ReplaceLabels)
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
+* [SurfaceTransformation](https://github.com/neurotechcenter/VERA/wiki/SurfaceTransformation)
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
 
 ### Freesurfer
