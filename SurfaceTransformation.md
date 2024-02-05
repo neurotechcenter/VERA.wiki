@@ -2,8 +2,7 @@ The SurfaceTransformation component creates transforms a surface with a given tr
 
 # Inputs and Outputs
 
-* Inputs: SurfaceIdentifier
-          TIdentifier
+* Inputs: SurfaceIdentifier, TIdentifier
 
 * Outputs: SurfaceIdentifier
 
