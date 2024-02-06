@@ -1,5 +1,7 @@
 Generated the thalamic segmentation using the THOMAS atlas. This component currently requires the docker desktop application to run the THOMAS segmentation. This is a 41gb download. Follow the instructions on the [hipsthomasdocker](https://github.com/thalamicseg/hipsthomasdocker) GitHub page for installation. Currently has only been tested on MacOS.
 
+If you are using this component in conjunction with CalculateDistanceToVolumeLabel or LabelVolume2Surface, consider setting LoadLUTFile to 'thomas' in the pipeline for those components to use the correct atlas labels.
+
 # Dependencies
 * hipsthomasdocker
 
