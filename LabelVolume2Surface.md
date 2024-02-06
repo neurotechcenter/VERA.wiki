@@ -35,6 +35,8 @@ Default: Empty
 ### LabelNames
 Label names associated with the LabelIds
 
+Default: Empty
+
 ### LoadLUTFile
 Load lookup table file. Set to 'true' to select a file to load, or 'thomas' to load the THOMAS lookup table, if available. 
 
