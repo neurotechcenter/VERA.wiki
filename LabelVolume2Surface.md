@@ -24,6 +24,7 @@ Default: None
 
 ### Smoothing
 Box Smoothing applied based on Matlabs [smooth3](https://www.mathworks.com/help/matlab/ref/smooth3.html) function. 
+
 Default: Empty
 
 ### LabelIds 
