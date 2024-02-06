@@ -40,9 +40,11 @@ Generate a 3D model of the left Hippocampus based on Freesurfer
 
 ```
 <Component Type="LabelVolume2Surface">
-  <Name>"Generate Left Hippocampus Model"</Name>
-    <VolumeIdentifier>"LHippocampus"</VolumeIdentifier>
-    <SurfaceIdentifier>"LHippocampusSurface"</SurfaceIdentifier>
+    <Name>"Generate Cingulate Surface"</Name>
+    <VolumeIdentifier>"ASEG"</VolumeIdentifier>
+    <SurfaceIdentifier>"CingulateSurface"</SurfaceIdentifier> 
+    <LabelNames>["ctx-lh-caudalanteriorcingulate","ctx-lh-isthmuscingulate","ctx-lh-posteriorcingulate","ctx-lh-rostralanteriorcingulate","ctx-rh-caudalanteriorcingulate","ctx-rh-isthmuscingulate","ctx-rh-posteriorcingulate","ctx-rh-rostralanteriorcingulate"]</LabelNames>
+    <LabelIds>[1002,1010,1023,1026,2002,2010,2023,2026]</LabelIds>
     <Smoothing>3</Smoothing>
 </Component>
 ```
