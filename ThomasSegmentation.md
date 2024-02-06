@@ -1,12 +1,12 @@
-Generated the thalamic segmentation using the THOMAS atlas
+Generated the thalamic segmentation using the THOMAS atlas. This component currently requires the docker desktop application to run the THOMAS segmentation. This is a 41gb download. Follow the instructions on the [hipsthomasdocker](https://github.com/thalamicseg/hipsthomasdocker) GitHub page for installation. Currently has only been tested on MacOS.
 
 # Dependencies
-* [hipsthomasdocker](https://github.com/thalamicseg/hipsthomasdocker)
+* hipsthomasdocker
 
 
 # Inputs and Outputs
 
-* Inputs: MRIIdentifier
+* Inputs: MRI
 
 * Outputs: Left Thalamus Identifier, Right Thalamus Identifier, Segmentation Path 
 
