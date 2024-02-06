@@ -33,6 +33,7 @@
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
 * [SurfaceTransformation](https://github.com/neurotechcenter/VERA/wiki/SurfaceTransformation)
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
+* [ThomasSegmentation](https://github.com/neurotechcenter/VERA/wiki/ThomasSegmentation)
 
 ### Freesurfer
 * [FreesurferDatExport](https://github.com/neurotechcenter/VERA/wiki/FreesurferDatExport)
