@@ -33,7 +33,12 @@
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
 * [SurfaceTransformation](https://github.com/neurotechcenter/VERA/wiki/SurfaceTransformation)
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
-* [ThomasSegmentation](https://github.com/neurotechcenter/VERA/wiki/ThomasSegmentation)
+
+### ANT
+* [ANTCoregistration](https://github.com/neurotechcenter/VERA/wiki/ANTCoregistration)
+
+### BIDS
+* [LoadBIDSDataInformation](https://github.com/neurotechcenter/VERA/wiki/LoadBIDSDataInformation)
 
 ### Freesurfer
 * [FreesurferDatExport](https://github.com/neurotechcenter/VERA/wiki/FreesurferDatExport)
@@ -49,28 +54,25 @@
 * [LoadFreeviewPointFile](https://github.com/neurotechcenter/VERA/wiki/LoadFreeviewPointFile)
 * [LoadFSMNIProjection](https://github.com/neurotechcenter/VERA/wiki/LoadFSMNIProjection)
 
-### BIDS
-* [LoadBIDSDataInformation](https://github.com/neurotechcenter/VERA/wiki/LoadBIDSDataInformation)
-
 ### NeuralAct 
 * [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
 
 ### PaCER
 * [DBSLeadDetection](https://github.com/neurotechcenter/VERA/wiki/DBSLeadDetection)
 
+### ReportGenerator
+* [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
+
 ### SPM12
 * [BuildSkullMask](https://github.com/neurotechcenter/VERA/wiki/BuildSkullMask)
 * [Coregistration](https://github.com/neurotechcenter/VERA/wiki/Coregistration)
 * [SPM12FileLoader](https://github.com/neurotechcenter/VERA/wiki/SPM12FileLoader)
 
-### ANT
-* [ANTCoregistration](https://github.com/neurotechcenter/VERA/wiki/ANTCoregistration)
-
 ### TalairachDemon
 * [FindBrodmanLabels](https://github.com/neurotechcenter/VERA/wiki/FindBrodmanLabels)
 
-### ReportGenerator
-* [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
+### THOMAS
+* [ThomasSegmentation](https://github.com/neurotechcenter/VERA/wiki/ThomasSegmentation)
 
 # Views
 * [Writing your own View](https://github.com/neurotechcenter/VERA/wiki/Views)
