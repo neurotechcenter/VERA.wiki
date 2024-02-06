@@ -34,6 +34,10 @@ Default: Empty
 ### LabelNames
 Label names associated with the LabelIds
 
+### LoadLUTFile
+Load lookup table file. Set to 'true' to select a file to load, or 'thomas' to load the THOMAS lookup table, if available. 
+Default: False. This loads FreesurferLUT.txt
+
 ## XML Example
 
 Generate a 3D model of the left Hippocampus based on Freesurfer
