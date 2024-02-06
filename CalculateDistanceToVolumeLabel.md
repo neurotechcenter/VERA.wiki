@@ -13,9 +13,11 @@ Properties can be set via the Pipeline Workflow File
 
 ### VolumeIdentifier
 A label volume
+
 Default: ASEG
 
 ### ElectrodeLocationIdentifier
+
 Default: ElectrodeLocation
 
 ### Prefix
@@ -25,14 +27,17 @@ Default: Empty
 
 ### LabelIds
 A list of Ids associated with the volume. If it is empty, all values within the volume will be treated as labels
+
 Default: Empty
 
 ### LabelNames
 A list of names that identify the LabelIds. If this list is empty, VERA will try to use existing Labels as defined by Freesurfers FreeSurferColorLUT.txt
+
 Default: Empty 
 
 ### LoadLUTFile
 Load lookup table file. Set to 'true' to select a file to load, or 'thomas' to load the THOMAS lookup table, if available. 
+
 Default: False. This loads FreesurferColorLUT.txt.
 
 ## XML Example
