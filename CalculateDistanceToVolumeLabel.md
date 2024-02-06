@@ -29,8 +29,11 @@ Default: Empty
 
 ### LabelNames
 A list of names that identify the LabelIds. If this list is empty, VERA will try to use existing Labels as defined by Freesurfers FreeSurferColorLUT.txt
-
 Default: Empty 
+
+### LoadLUTFile
+Load lookup table file. This allows 
+Default: False. This loads the FreesurferLUT.txt. 
 
 ## XML Example
 In this example, we will use a Skullmask to annotate the distance of each electrode from the skull. In the volume, the skull is denoted by 0 and everything else is labeled as 1. 
