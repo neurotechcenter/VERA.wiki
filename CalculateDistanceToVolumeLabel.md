@@ -32,8 +32,8 @@ A list of names that identify the LabelIds. If this list is empty, VERA will try
 Default: Empty 
 
 ### LoadLUTFile
-Load lookup table file. This allows 
-Default: False. This loads the FreesurferLUT.txt. 
+Load lookup table file. Set to 'true' to select a file to load, or 'thomas' to load the THOMAS lookup table, if available. 
+Default: False. This loads FreesurferColorLUT.txt.
 
 ## XML Example
 In this example, we will use a Skullmask to annotate the distance of each electrode from the skull. In the volume, the skull is denoted by 0 and everything else is labeled as 1. 
