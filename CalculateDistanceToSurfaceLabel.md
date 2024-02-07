@@ -17,6 +17,9 @@ Default: Surface
 ### ElectrodeLocationIdentifier
 Default: ElectrodeLocation
 
+### ElectrodeLocationIdentifierOut
+Default: ElectrodeLocation
+
 ### Prefix
 The Prefix will added in front of every label (useful if you want to add hemisphere identifiers for example)
 Default: Empty
