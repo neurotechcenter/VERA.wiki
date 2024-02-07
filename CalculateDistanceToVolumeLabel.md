@@ -20,6 +20,10 @@ Default: ASEG
 
 Default: ElectrodeLocation
 
+### ElectrodeLocationIdentifierOut
+
+Default: ElectrodeLocation
+
 ### Prefix
 The Prefix will be added in front of every label (useful if you want to add hemisphere identifiers for example)
 
