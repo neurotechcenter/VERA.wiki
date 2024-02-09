@@ -1,4 +1,6 @@
-Generated the thalamic segmentation using the THOMAS atlas. This component currently requires the docker desktop application to run the THOMAS segmentation. This is a 41gb download. Follow the instructions on the [hipsthomasdocker](https://github.com/thalamicseg/hipsthomasdocker) GitHub page for installation. Currently has only been tested on MacOS.
+Generated the thalamic segmentation using the THOMAS atlas. This component currently requires the Docker desktop application to run the THOMAS segmentation. This is a 41gb download. Follow the instructions on the [hipsthomasdocker](https://github.com/thalamicseg/hipsthomasdocker) GitHub page for installation. 
+
+On Windows, this component requires an Ubuntu subsystem running with WSL2. If you followed the tutorial on installing Freesurfer on Windows, you should already have this configured. Note that, for some reason, using Docker with WSL2 unnecessarily takes up a ton of hard drive space. I was able to mitigate this problem by running ```wsl --manage docker-desktop-data --set-sparse true``` in a Windows Powershell, and then following [this](https://stephenreescarter.net/how-to-shrink-a-wsl2-virtual-disk/) tutorial to reduce the size of the virtual disk allocated by WSL2.
 
 If you are using this component in conjunction with CalculateDistanceToVolumeLabel or LabelVolume2Surface, consider setting LoadLUTFile to 'thomas' in the pipeline for those components to use the correct atlas labels.
 
