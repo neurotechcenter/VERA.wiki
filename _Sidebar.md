@@ -24,7 +24,6 @@
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
 * [MatOutputNoElectrodes](https://github.com/neurotechcenter/VERA/wiki/MatOutputNoElectrodes)
-* [MatOutputwithHippocampus](https://github.com/neurotechcenter/VERA/wiki/MatOutputwithHippocampus)
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MoveRASOrigin2Volume](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin2Volume)
 * [NiiOutput](https://github.com/neurotechcenter/VERA/wiki/NiiOutput)
