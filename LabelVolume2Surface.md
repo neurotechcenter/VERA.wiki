@@ -38,7 +38,7 @@ Label names associated with the LabelIds
 Default: Empty
 
 ### LoadLUTFile
-Load lookup table file. Set to 'true' to select a file to load, or 'thomas' to load the THOMAS lookup table, if available. 
+Load lookup table file. Set to 'true' to select a file to load, 'FreeSurferColorLUT' to explicitly load the default (eliminating warning messages), or 'thomas' to load the THOMAS lookup table, if available. 
 
 Default: False. This loads FreesurferColorLUT.txt.
 
