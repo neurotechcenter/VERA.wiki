@@ -23,6 +23,7 @@
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
+* [MatOutputLegacy](https://github.com/neurotechcenter/VERA/wiki/MatOutputLegacy)
 * [MatOutputNoElectrodes](https://github.com/neurotechcenter/VERA/wiki/MatOutputNoElectrodes)
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MoveRASOrigin2Volume](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin2Volume)
