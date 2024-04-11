@@ -42,16 +42,17 @@ Default: Empty
 ### LoadLUTFile
 Load lookup table file. Set to 'true' to select a file to load, 'FreeSurferColorLUT' to explicitly load the default (eliminating warning messages), or 'thomas' to load the THOMAS lookup table, if available. 
 
-Default: False. This loads FreesurferColorLUT.txt.
+Default: False. This loads FreeSurferColorLUT.txt.
 
 ## XML Example
 In this example, we will use a Skullmask to annotate the distance of each electrode from the skull. In the volume, the skull is denoted by 0 and everything else is labeled as 1. 
 
 ```
 <Component Type="CalculateDistanceToVolumeLabel">
-  <Name>"Calculate Distance to Skull"</Name>
-  <VolumeIdentifier>"Skullmask"</VolumeIdentifier>
-  <LabelIds>[0]</LabelIds>
-  <LabelNames>["Skull"]</LabelNames>
+    <Name>"Calculate Distance to Skull"</Name>
+    <VolumeIdentifier>"Skullmask"</VolumeIdentifier>
+    <LabelIds>[0]</LabelIds>
+    <LabelNames>["Skull"]</LabelNames>
+    <LoadLUTFile>"FreeSurferColorLUT"</LoadLUTFile>
 </Component>
 ````
