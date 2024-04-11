@@ -1,4 +1,4 @@
-The MatOutput Component creates a Matlab .mat file containing information about surfaces, electrode locations, and labels.
+The MatOutputLegacy Component creates a Matlab .mat file containing information about surfaces, electrode locations, and labels.
 
 
 
