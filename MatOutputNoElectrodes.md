@@ -15,6 +15,10 @@ The MatOutputNoElectrodes Component creates a Matlab .mat file containing inform
 ### SurfaceIdentifier
 Default: Surface
 
+### SavePathIdentifier
+The SavePathIdentifier allows to specify a save path and file name. If only a folder is specified, the file is saved as the name of the component
+Default: Empty (opens a file save dialog box)
+
 
 ## XML Example
 
@@ -23,6 +27,7 @@ Default: Surface
 <Component Type="MatOutputNoElectrodes">
     <Name>"Create brain.mat with No Electrodes"</Name>
     <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
+    <SavePathIdentifier>"DataOutput/noElecsSurf.mat"</SavePathIdentifier>
 </Component>
 ```
 ## Matlab struct description
