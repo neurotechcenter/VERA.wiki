@@ -40,18 +40,21 @@ Default: Empty (opens a file save dialog box)
 ```
 ## Matlab struct description
 
-* cortex: Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between left and right hemisphere if your data comes from a freesurfer Surface.
+* surfaceModel.Model - Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between the left (1) and right (2) hemisphere if your data comes from a freesurfer Surface.
 
-* ix, cmapstruct, viewstruct, vcontribs, tala for compatibility with the NeuralAct package.
+* surfaceModel.Annotation - Identifier number associating each triangle of a surface with a given annotation
 
-* electrodeLabels, electrodeNames; electrodeLabels is a list of identifiers corresponding to the closest surface label. electrodeNames is a matlab map which can be used to find a human readable label for the identifier
+* surfaceModel.AnnotationLabel - Surface annotation map connecting identifier values with annotation
+            
 
-* SecondaryLabel are labels created within VERA for each electrode.
+* electrodes.Definition - Implanted grid/shank type, name, NElectrodes, spacing, and volume
 
-* annotation is a struct containing annotation information for the surface
+* electrodes.DefinitionIdentifier - Number associating individual electrodes with their implant
 
-* electrodeInformation contains additional information of the electrodes such as their definitions, annotations (such as distance between an electrode and a surface or volume label). Label is identical to the SecondaryLabel. The DefinitionIdentifier maps each location to the Definition
+* electrodes.Annotation - Results of calculation determining distance from each electrode to each volume (voxel) label
 
-* electrodeNames - name of each electrode based on their association with the ElectrodeDefinition
+* electrodes.Label - Final label, accounting for ReplaceLabels component if used
 
-* tala.electrodes - X,Y,Z coordinate of the electrodes
+* electrodes.Name - name of each electrode based on their association with the ElectrodeDefinition
+
+* electrodes.Location - electrode locations (x,y,z)
