@@ -4,7 +4,7 @@ The MatOutput Component creates a Matlab .mat file containing information about 
 
 # Inputs and Outputs
 
-* Inputs: ElectodeLocation, ElectrodeDefinition, Surface
+* Inputs: ElectodeLocation, ElectrodeDefinition, Surface, SavePathIdentifier
 
 
 * Outputs: None
