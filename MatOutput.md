@@ -21,6 +21,10 @@ Default: ElectrodeDefinition
 ### SurfaceIdentifier
 Default: Surface
 
+### SavePathIdentifier
+The SavePathIdentifier allows to specify a save path and file name
+Default: Empty (opens a file save dialog box)
+
 ## XML Example
 
 
@@ -30,6 +34,7 @@ Default: Surface
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
     <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
     <Name>"Create brain.mat"</Name>
+    <SavePathIdentifier>"DataOutput"</SavePathIdentifier>
 </Component>
 ```
 ## Matlab struct description
