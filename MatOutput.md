@@ -23,6 +23,7 @@ Default: Surface
 
 ### SavePathIdentifier
 The SavePathIdentifier allows to specify a save path and file name. If only a folder is specified, the file is saved as the name of the component
+
 Default: Empty (opens a file save dialog box)
 
 ## XML Example
@@ -34,7 +35,7 @@ Default: Empty (opens a file save dialog box)
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
     <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
     <Name>"Create brain.mat"</Name>
-    <SavePathIdentifier>"DataOutput"</SavePathIdentifier>
+    <SavePathIdentifier>"DataOutput/brain.mat"</SavePathIdentifier>
 </Component>
 ```
 ## Matlab struct description
