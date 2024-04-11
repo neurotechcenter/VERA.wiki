@@ -1,0 +1,56 @@
+The MatOutput Component creates a Matlab .mat file containing information about surfaces, electrode locations, and labels.
+
+
+
+# Inputs and Outputs
+
+* Inputs: ElectodeLocation, ElectrodeDefinition, Surface
+
+
+* Outputs: None
+
+# Settings
+
+
+### ElectrodeLocationIdentifier
+Default: ElectrodeLocation
+
+### ElectrodeDefinitionIdentifier
+Default: ElectrodeDefinition
+
+### SurfaceIdentifier
+Default: Surface
+
+### SavePathIdentifier
+The SavePathIdentifier allows to specify a save path and file name
+Default: Empty (opens a file save dialog box)
+
+## XML Example
+
+
+```
+<Component Type="MatOutput">
+    <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
+    <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
+    <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
+    <Name>"Create brain.mat"</Name>
+    <SavePathIdentifier>"DataOutput"</SavePathIdentifier>
+</Component>
+```
+## Matlab struct description
+
+* cortex: Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between left and right hemisphere if your data comes from a freesurfer Surface.
+
+* ix, cmapstruct, viewstruct, vcontribs, tala for compatibility with the NeuralAct package.
+
+* electrodeLabels, electrodeNames; electrodeLabels is a list of identifiers corresponding to the closest surface label. electrodeNames is a matlab map which can be used to find a human readable label for the identifier
+
+* SecondaryLabel are labels created within VERA for each electrode.
+
+* annotation is a struct containing annotation information for the surface
+
+* electrodeInformation contains additional information of the electrodes such as their definitions, annotations (such as distance between an electrode and a surface or volume label). Label is identical to the SecondaryLabel. The DefinitionIdentifier maps each location to the Definition
+
+* electrodeNames - name of each electrode based on their association with the ElectrodeDefinition
+
+* tala.electrodes - X,Y,Z coordinate of the electrodes
