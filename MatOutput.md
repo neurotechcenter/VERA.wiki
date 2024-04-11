@@ -22,7 +22,7 @@ Default: ElectrodeDefinition
 Default: Surface
 
 ### SavePathIdentifier
-The SavePathIdentifier allows to specify a save path and file name
+The SavePathIdentifier allows to specify a save path and file name. If only a folder is specified, the file is saved as the name of the component
 Default: Empty (opens a file save dialog box)
 
 ## XML Example
