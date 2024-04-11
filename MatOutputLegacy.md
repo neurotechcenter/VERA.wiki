@@ -1,4 +1,4 @@
-The MatOutputLegacy Component creates a Matlab .mat file containing information about surfaces, electrode locations, and labels.
+The MatOutputLegacy Component creates a Matlab .mat file containing information about surfaces, electrode locations, and labels. Note that this produces a legacy output format used by VERA until April 11, 2024. This format was used to enable using old/obsolete analysis pipelines, and is no longer needed. If you have output files in this old format you would like to convert to the new format (or vice versa) a conversion script can be found in VERA/Tools/OutputConversion.
 
 
 
