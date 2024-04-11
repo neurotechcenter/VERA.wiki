@@ -40,7 +40,7 @@ Default: Empty
 ### LoadLUTFile
 Load lookup table file. Set to 'true' to select a file to load, 'FreeSurferColorLUT' to explicitly load the default (eliminating warning messages), or 'thomas' to load the THOMAS lookup table, if available. 
 
-Default: False. This loads FreesurferColorLUT.txt.
+Default: False. This loads FreeSurferColorLUT.txt.
 
 ## XML Example
 
