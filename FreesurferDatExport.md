@@ -29,8 +29,9 @@ Default: Empty (opens a file save dialog box)
 
 ```
 <Component Type="FreesurferDatExport">
-  <Name>"Write Freesurfer PointSet files"</Name>
+    <Name>"Write Freesurfer PointSet files"</Name>
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
     <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
+    <SavePathIdentifier>"DataOutput/Electrodes"</SavePathIdentifier>
 </Component>
 ```
