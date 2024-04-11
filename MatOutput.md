@@ -1,4 +1,4 @@
-The MatOutput Component creates a Matlab .mat file containing information about surfaces, electrode locations, and labels.
+The MatOutput Component creates a Matlab .mat file containing information about surfaces, electrode locations, and labels. This is an updated output structure as of April 11, 2024. If you have output files in the old format you would like to convert to the new format (or vice versa) a conversion script can be found in VERA/Tools/OutputConversion.
 
 
 
