@@ -30,7 +30,7 @@ Default: Empty (opens a file save dialog box)
 
 
 ```
-<Component Type="MatOutput">
+<Component Type="MatOutputLegacy">
     <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
     <SurfaceIdentifier>"Surface"</SurfaceIdentifier>
