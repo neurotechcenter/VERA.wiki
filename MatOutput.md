@@ -42,7 +42,7 @@ Default: Empty (opens a file save dialog box)
 
 * surfaceModel.Model - Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between the left (1) and right (2) hemisphere if your data comes from a freesurfer Surface.
 
-* surfaceModel.Annotation - Identifier number associating each triangle of a surface with a given annotation
+* surfaceModel.Annotation - Identifier number associating each vertice of a surface with a given annotation
 
 * surfaceModel.AnnotationLabel - Surface annotation map connecting identifier values with annotation
             
