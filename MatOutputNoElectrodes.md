@@ -33,8 +33,8 @@ Default: Empty (opens a file save dialog box)
 ```
 ## Matlab struct description
 
-* cortex: Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between left and right hemisphere if your data comes from a freesurfer Surface.
+* surfaceModel.Model - Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between the left (1) and right (2) hemisphere if your data comes from a freesurfer Surface.
 
-* ix, cmapstruct, viewstruct, vcontribs, tala for compatibility with the NeuralAct package.
+* surfaceModel.Annotation - Identifier number associating each vertice of a surface with a given annotation
 
-* annotation is a struct containing annotation information for the surface
+* surfaceModel.AnnotationLabel - Surface annotation map connecting identifier values with annotation
