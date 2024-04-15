@@ -29,4 +29,13 @@ Default: ElectrodeDefinition
 Datatype of ElectrodeDefinitionIdentifier
 Default: ElectrodeDefinition
 
+## XML Example
 
+
+```
+<Component Type="LoadFreeviewPointFile">
+    <Name>"Load Electrodes"</Name>
+    <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
+    <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
+</Component>
+```
