@@ -1,0 +1,1 @@
+Generate a key relating EEG recording electrode names (from amplifier) to the electrode names used in VERA (from ElectrodeDefinition).
