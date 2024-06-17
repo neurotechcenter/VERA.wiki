@@ -15,6 +15,7 @@
 * [CascadeInput](https://github.com/neurotechcenter/VERA/wiki/CascadeInput)
 * [CombineLocations](https://github.com/neurotechcenter/VERA/wiki/CombineLocations)
 * [Copy](https://github.com/neurotechcenter/VERA/wiki/Copy)
+* [EEGElectrodeNames](https://github.com/neurotechcenter/VERA/wiki/EEGElectrodeNames)
 * [ElectrodeDefinitionConfiguration](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinitionConfiguration)
 * [ElectrodeTransformation](https://github.com/neurotechcenter/VERA/wiki/ElectrodeTransformation)
 * [EstimatePositionFromTrajectory](https://github.com/neurotechcenter/VERA/wiki/EstimatePositionFromTrajectory)
