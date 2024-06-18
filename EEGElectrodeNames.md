@@ -1,1 +1,23 @@
-Generate a key relating EEG recording electrode names (from amplifier) to the electrode names used in VERA (from ElectrodeDefinition).
+Generate a key relating EEG recording electrode names (from amplifier) to the electrode names used in VERA (from ElectrodeDefinition). This component has two options: either a BCI2000 data file can be loaded and the electrode names can be extracted from this file (typically captured from the recording amplifier) or an Excel file can be loaded with the appropriate channel name key. 
+
+If a BCI2000 data file is loaded, a series of rules are tested to try to best match the amplifier electrode names to VERA's electrode names. This is VERY institution-specific, so it is possible this step will fail. A RuleTemplate function has been included in this components folder so new rules can be easily introduced. The goal of these rule functions should be to transform the VERA electrode naming scheme into the EEG electrode naming scheme. VERA will then look inside this folder for functions with the word 'Rule' in the name, so it is suggested to give the function a name like 'Rule_Institution1.m'.
+
+If a generic rule is not applicable, a template Excel file has also been included in Tools/ElectrodeNamesKey. This can be loaded using the EEGElectrodeNames component to store the electrode names key in the VERA output file.
+
+
+# Inputs and Outputs
+
+* Inputs: ElectrodeDefinitionIdentifier, ElectrodeLocationIdentifier
+
+* Outputs: EEGNamesIdentifier
+
+
+## XML Example
+Creates a new EEGNames and stores it as EEGNamesIdentifier.
+
+```
+<Component Type="EEGElectrodeNames">
+    <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
+    <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
+</Component>
+```
