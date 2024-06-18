@@ -4,6 +4,8 @@ If a BCI2000 data file is loaded, a series of rules are tested to try to best ma
 
 If a generic rule is not applicable, a template Excel file has also been included in Tools/ElectrodeNamesKey. This can be loaded using the EEGElectrodeNames component to store the electrode names key in the VERA output file.
 
+Finally, a window will open allowing the user to manually edit the key if there are any mistakes. Be sure to double-check the results in this window!
+
 
 # Inputs and Outputs
 
