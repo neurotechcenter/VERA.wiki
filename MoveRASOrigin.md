@@ -25,7 +25,7 @@ Default: CT
 
 ```
 <Component Type="MoveRASOrigin">
-  <Name>"Move CT RAS Origin"</Name>
+    <Name>"Move CT RAS Origin"</Name>
     <Identifier>"CT"</Identifier>
 </Component>
 ```
