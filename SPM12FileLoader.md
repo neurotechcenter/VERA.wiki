@@ -1,4 +1,4 @@
-The SPM12FileLoader Component allows to load Nifti and DICOM based images using SPM12.
+The SPM12FileLoader Component allows to load Nifti and DICOM based images using SPM12. If you are having issues with the standard version of spm12, consider using the [developer version from GitHub](https://github.com/spm/spm). This resolves some issues with macOS Sonoma and with MATLAB 2024a and above.
 
 
 
