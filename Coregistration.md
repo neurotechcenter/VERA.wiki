@@ -1,4 +1,4 @@
-The Coregistration component uses SPM12 to coregister two volumes using a rigid body transformation (i.e., it does neither zoom nor shear). This type of Coregistration should be used if all the imaging is from the same patient. It is not advised to use for atlas coregistration. 
+The Coregistration component uses SPM12 to coregister two volumes using a rigid body transformation (i.e., it does neither zoom nor shear). This type of Coregistration should be used if all the imaging is from the same patient. It is not advised to use for atlas coregistration. If you are having issues with the standard version of spm12, consider using the [developer version from GitHub](https://github.com/spm/spm). This resolves some issues with macOS Sonoma and with MATLAB 2024a and above.
 
 # Inputs and Outputs
 
