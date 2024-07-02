@@ -28,7 +28,7 @@ While the specific dependencies depend on the pipeline, the following tools will
 Make sure to copy a freesurfer license into the freesurfer folder! Freesurfer will not run without a license file present. You can get a [freesurfer license here.](https://surfer.nmr.mgh.harvard.edu/fswiki/License)
 
 ### SPM12
-[SPM12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) is a well-supported, widely used neuroimaging tool we will use for coregistration. Be sure to specify the operating system and MATLAB version you would like to use SPM12 for, as this may affect what is downloaded.
+[SPM12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) is a well-supported, widely used neuroimaging tool we will use for coregistration. Be sure to specify the operating system and MATLAB version you would like to use SPM12 for, as this may affect what is downloaded. Consider using the [developer version of SPM12](https://github.com/spm/spm), as this standard version distributed on their web page is not compatible with macOS Sonoma or with MATLAB 2024a and above. 
 
 ### ReportGenerator
  The [ReportGenerator](https://github.com/neurotechcenter/ReportGenerator/) is a small tool developed in our lab to produce easy-to-read information about implanted electrodes.
