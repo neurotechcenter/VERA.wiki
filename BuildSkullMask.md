@@ -1,4 +1,4 @@
-The BuildSkullMask Component uses SPM12 to create a skull mask from the MRI.
+The BuildSkullMask Component uses SPM12 to create a skull mask from the MRI. If you are having issues with the standard version of spm12, consider using the [developer version from GitHub](https://github.com/spm/spm). This resolves some issues with macOS Sonoma and with MATLAB 2024a and above.
 
 
 
