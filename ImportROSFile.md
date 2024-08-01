@@ -1,4 +1,4 @@
-The ImportROSFile Component allows you to import Trajectories from the [ROSA system](https://neurosurgery.wustl.edu/items/robotic-assisted-brain-surgery/). The component will also prefill the ElectrodeDefinitions, assuming 3.5mm spaced Depth electrodes. **Please make sure to adjust these settings, as they are estimated from the trajectory length only.**
+The ImportROSFile Component allows you to import Trajectories from the [ROSA system](https://neurosurgery.wustl.edu/items/robotic-assisted-brain-surgery/). Please select the *.ros file associated with the ROSA plan. The number of electrodes and inter-electrode spacing will need to be entered manually to ensure accuracy.
 
 All locations will be in the same coordinate system as the output volume.
 
