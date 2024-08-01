@@ -1,4 +1,4 @@
-The FileLoader Component allows to load Nifti and DICOM based images as well as gifti surfaces. On a more basic level, the FileLoader allows to load any type of data which implements the [IFileLoader](https://github.com/neurotechcenter/VERA/wiki/IFileLoader) interface.
+The FileLoader Component allows to load Nifti and DICOM based images as well as gifti surfaces. On a more basic level, the FileLoader allows to load any type of data which implements the [IFileLoader](https://github.com/neurotechcenter/VERA/wiki/IFileLoader) interface. Note that for loading dicom files, you should select one of the dicom slices as the input.
 
 
 
@@ -11,7 +11,6 @@ The FileLoader Component allows to load Nifti and DICOM based images as well as 
 
 # Settings
 
-
 ### Identifier
 Identifier for the data which should be loaded.
 
@@ -20,13 +19,17 @@ Default: Empty
 ### IdentifierType
 Data type of the data being loaded. This has to be an existing VERA data type.
 
-
 Default: Empty
 
 ### FileTypeWildcard
 A wildcard identifier limits what type of file can be loaded. 
 
 Default: *.*
+
+### InputFilepath
+An optional input specifying a path to a folder in which the input file(s) to be loaded can be found. If this is empty (default) a file load dialog will be used. 
+
+Default: empty
 
 ## XML Example
 
