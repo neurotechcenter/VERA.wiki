@@ -6,8 +6,12 @@ All locations will be in the same coordinate system as the output volume.
 
 # Inputs and Outputs
 
-* Inputs: None
+* Inputs: InputFilepath
 
+### InputFilepath
+An optional input specifying a path to a folder in which the input file(s) to be loaded can be found. If this is empty (default) a file load dialog will be used. 
+
+Default: empty
 
 * Outputs: ElectrodeDefinition, Trajectory, Volume which defines the Trajectory coordinate system
 
