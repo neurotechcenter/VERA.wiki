@@ -6,12 +6,7 @@ All locations will be in the same coordinate system as the output volume.
 
 # Inputs and Outputs
 
-* Inputs: InputFilepath
-
-### InputFilepath
-An optional input specifying a path to a folder in which the input file(s) to be loaded can be found. If this is empty (default) a file load dialog will be used. 
-
-Default: empty
+* Inputs: None
 
 * Outputs: ElectrodeDefinition, Trajectory, Volume which defines the Trajectory coordinate system
 
@@ -30,12 +25,14 @@ Default: ElectrodeDefinition
 ### VolumeIdentifier
 The Volume obtained from ROSA is necessary to identify the coordinate system of the trajectories
 
-
 Default: ROSAVolume
 
+### InputFilepath
+An optional input specifying a path to a folder in which the input file(s) to be loaded can be found. If this is empty (default) a file load dialog will be used. 
+
+Default: empty
+
 ## XML Example
-
-
 
 ```
 <Component Type="ImportROSFile">
