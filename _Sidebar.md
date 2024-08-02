@@ -78,10 +78,11 @@
 
 # Views
 * [Writing your own View](https://github.com/neurotechcenter/VERA/wiki/Views)
-* [SliceViewerView](https://github.com/neurotechcenter/VERA/wiki/SliceViewerView)
-* [Model3DView](https://github.com/neurotechcenter/VERA/wiki/Model3DView)
-* [ElectrodeLocationTableView](https://github.com/neurotechcenter/VERA/wiki/ElectrodeLocationTableView)
+* [EEGNamesView](https://github.com/neurotechcenter/VERA/wiki/EEGNamesView)
 * [ElectrodeDefinitionView](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinitionView)
+* [ElectrodeLocationTableView](https://github.com/neurotechcenter/VERA/wiki/ElectrodeLocationTableView)
+* [Model3DView](https://github.com/neurotechcenter/VERA/wiki/Model3DView)
+* [SliceViewerView](https://github.com/neurotechcenter/VERA/wiki/SliceViewerView)
 
 # Data Types
 * [ElectrodeDefinition](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/ElectrodeDefinition.m)
