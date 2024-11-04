@@ -20,6 +20,7 @@
 * [ElectrodeTransformation](https://github.com/neurotechcenter/VERA/wiki/ElectrodeTransformation)
 * [EstimatePositionFromTrajectory](https://github.com/neurotechcenter/VERA/wiki/EstimatePositionFromTrajectory)
 * [FileLoader](https://github.com/neurotechcenter/VERA/wiki/FileLoader)
+* [FlipVolume](https://github.com/neurotechcenter/VERA/wiki/FlipVolume)
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
