@@ -56,6 +56,7 @@
 * [LoadFreesurferSegmentationVolume](https://github.com/neurotechcenter/VERA/wiki/LoadFreesurferSegmentationVolume)
 * [LoadFreeviewPointFile](https://github.com/neurotechcenter/VERA/wiki/LoadFreeviewPointFile)
 * [LoadFSMNIProjection](https://github.com/neurotechcenter/VERA/wiki/LoadFSMNIProjection)
+* [YeoParcellation](https://github.com/neurotechcenter/VERA/wiki/YeoParcellation)
 
 ### NeuralAct 
 * [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
