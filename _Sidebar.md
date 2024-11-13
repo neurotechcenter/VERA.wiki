@@ -44,7 +44,7 @@
 * [LoadBIDSDataInformation](https://github.com/neurotechcenter/VERA/wiki/LoadBIDSDataInformation)
 
 ### Freesurfer
-* [DeFace](https://github.com/neurotechcenter/VERA/wiki/DeFace)
+* [FreesurferDeface](https://github.com/neurotechcenter/VERA/wiki/FreesurferDeface)
 * [FreesurferDatExport](https://github.com/neurotechcenter/VERA/wiki/FreesurferDatExport)
 * [FreesurferElectrodeLocalization](https://github.com/neurotechcenter/VERA/wiki/FreesurferElectrodeLocalization)
 * [FreesurferHemisphereLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferHemishereLoader)
