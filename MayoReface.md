@@ -9,7 +9,6 @@ This component has currently only been tested on intel chips and does not appear
 
 * mri_reface
 * Docker
-* C drive mounting path if used on Windows with WSL
 
 # Inputs and Outputs
 
