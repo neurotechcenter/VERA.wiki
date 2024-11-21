@@ -59,6 +59,9 @@
 * [LoadFSMNIProjection](https://github.com/neurotechcenter/VERA/wiki/LoadFSMNIProjection)
 * [YeoParcellation](https://github.com/neurotechcenter/VERA/wiki/YeoParcellation)
 
+### MRI_reface
+* [MayoReface](https://github.com/neurotechcenter/VERA/wiki/MayoReface)
+
 ### NeuralAct 
 * [ElectrodeProjection](https://github.com/neurotechcenter/VERA/wiki/ElectrodeProjection)
 
