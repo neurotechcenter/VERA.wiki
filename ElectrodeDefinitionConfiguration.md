@@ -1,4 +1,4 @@
-The ElectrodeDefinitionConfiguration Component opens a GUI to create ElectrodeDefinitions.
+The ElectrodeDefinitionConfiguration Component opens a GUI to create ElectrodeDefinitions. It is possible to load a pre-formatted Excel file containing the ElectrodeDefinition. A template file can be found in VERA/components/ElectrodeDefinition.
 
 
 
@@ -18,6 +18,7 @@ Default: ElectrodeDefinition
 
 ### InputFilePath
 Default: empty
+
 InputFilepath is relative to the project directory
 
 
