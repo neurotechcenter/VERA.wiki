@@ -18,6 +18,11 @@ Finally, a window will open allowing the user to manually edit the key if there 
 ### InputFilepath
 An optional input specifying a path to either a BCI2000 *.dat file or an Excel file containing EEG naming information. If this is empty (default) a file load dialog will be used. 
 
+### SkipGUI
+default: 0
+
+Skips opening a GUI to inspect/modify the EEGElectrodeNames. If you load an excel file that you are confident has an accurate pairing of the channel names, you can skip opening the GUI for easier running.
+
 
 ## XML Example
 Creates a new EEGNames and stores it as EEGNamesIdentifier.
@@ -26,5 +31,6 @@ Creates a new EEGNames and stores it as EEGNamesIdentifier.
 <Component Type="EEGElectrodeNames">
     <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
+    <SkipGUI>0</SkipGUI>
 </Component>
 ```
