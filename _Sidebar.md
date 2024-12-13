@@ -30,6 +30,7 @@
 * [MoveRASOrigin](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin)
 * [MoveRASOrigin2Volume](https://github.com/neurotechcenter/VERA/wiki/MoveRASOrigin2Volume)
 * [NiiOutput](https://github.com/neurotechcenter/VERA/wiki/NiiOutput)
+* [ObjOutput](https://github.com/neurotechcenter/VERA/wiki/ObjOutput)
 * [ReorderElectrodes](https://github.com/neurotechcenter/VERA/wiki/ReorderElectrodes)
 * [ReplaceLabels](https://github.com/neurotechcenter/VERA/wiki/ReplaceLabels)
 * [ReportGenerator](https://github.com/neurotechcenter/VERA/wiki/ReportGenerator)
