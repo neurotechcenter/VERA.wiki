@@ -23,6 +23,7 @@ Default: MRI
 
 ### ImType
 Default: T1
+
 Options: T1|T2|FLAIR|FDG|PIB|FBP|TAU|CT|AUTO
 
 
