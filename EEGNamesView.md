@@ -1,4 +1,4 @@
-The [EEGNamesView](https://github.com/neurotechcenter/VERA/Classes/GUI/Views/EEGNamesView.m) displays a table relating the VERA electrode names to the EEG electrode names.
+The [EEGNamesView](https://github.com/neurotechcenter/VERA/classes/GUI/Views/EEGNamesView.m) displays a table relating the VERA electrode names to the EEG electrode names.
 
 # Properties
 
