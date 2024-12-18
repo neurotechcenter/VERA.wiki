@@ -1,4 +1,4 @@
-The [SliceViewerView](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/SliceViewerView.m) allows you to visualize and overlap different Volumes. 
+The [SliceViewerView](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/Views/SliceViewerView.m) allows you to visualize and overlap different Volumes. 
 
 # Properties
 * ImageIdentifiers: A list of Volumes that should be displayed. If the list is empty, the View will display all available volumes. 
