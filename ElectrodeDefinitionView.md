@@ -5,4 +5,4 @@
 * ElectrodeDefinitionIdentifier: Identifier for the associated electrode definition.
 
 
-![elec_def_view](https://user-images.githubusercontent.com/16499794/159969073-cb4fea0b-00ab-45a0-b93e-895bcc959ad2.png)
+<img width="605" alt="elec_def_view" src="https://github.com/user-attachments/assets/0fe5cd6a-0c23-4217-b988-0109e65f9b82" />
