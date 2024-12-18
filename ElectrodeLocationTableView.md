@@ -1,4 +1,4 @@
-[ElectrodeLocationTableView](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/ElectrodeLocationTableView.m) creates a table of the electrode locations with the names, coordinates, and associated labels. 
+[ElectrodeLocationTableView](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/Views/ElectrodeLocationTableView.m) creates a table of the electrode locations with the names, coordinates, and associated labels. 
 
 # Properties
 
