@@ -1,4 +1,4 @@
-The [Model3DView](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/Model3DView.m) visualizes a surface as well as all annotations associated with it. 
+The [Model3DView](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/Views/Model3DView.m) visualizes a surface as well as all annotations associated with it. 
 
 # Properties
 
