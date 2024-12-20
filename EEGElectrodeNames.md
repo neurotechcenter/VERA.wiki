@@ -16,7 +16,7 @@ Finally, a window will open allowing the user to manually edit the key if there 
 # Settings
 
 ### InputFilepath
-An optional input specifying a path to either a BCI2000 *.dat file or an Excel file containing EEG naming information. If this is empty (default) a file load dialog will be used. 
+An optional input specifying a path to either a BCI2000 *.dat file or an Excel file containing EEG naming information. Path is relative to the current project folder. Absolute paths can also be used. If this is empty (default) a file load dialog will be used. 
 
 ### SkipGUI
 default: 0
