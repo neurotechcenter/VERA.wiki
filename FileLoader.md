@@ -40,5 +40,6 @@ Load an MRI Volume
   <Name>"Load MRI"</Name>
     <Identifier>"MRI"</Identifier>
     <IdentifierType>"Volume"</IdentifierType>
+    <InputFilepath>"../Subjects/SubjectName/imaging/DICOM/MRI/IM-0001-0001-0001.dcm"</InputFilepath>
 </Component>
 ```
