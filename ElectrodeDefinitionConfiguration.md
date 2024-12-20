@@ -19,7 +19,7 @@ Default: ElectrodeDefinition
 ### InputFilePath
 Default: empty
 
-InputFilepath is relative to the project directory
+InputFilePath is relative to the current project folder. Absolute paths can also be used.
 
 
 ### FileTypeWildcard
