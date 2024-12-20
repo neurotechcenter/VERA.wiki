@@ -29,6 +29,10 @@ Default: ElectrodeDefinition
 Datatype of ElectrodeDefinitionIdentifier
 Default: ElectrodeDefinition
 
+### InputFilePath
+
+Path to a folder containing Freesurfer pointsets. Path is relative to the current project folder. Absolute paths can also be used.
+
 ## XML Example
 
 
