@@ -28,7 +28,7 @@ The Volume obtained from ROSA is necessary to identify the coordinate system of 
 Default: ROSAVolume
 
 ### InputFilepath
-An optional input specifying a path to a folder in which the input file(s) to be loaded can be found. If this is empty (default) a file load dialog will be used. 
+An optional input specifying a path to a folder in which the input file(s) to be loaded can be found. Path is relative to the current project folder. Absolute paths can also be used. If this is empty (default) a file load dialog will be used. 
 
 Default: empty
 
