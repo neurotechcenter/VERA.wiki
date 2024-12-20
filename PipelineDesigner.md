@@ -2,4 +2,4 @@ The [pipeline designer](https://github.com/neurotechcenter/VERA/blob/master/Pipe
 
 The pipeline designer can be launched from the VERA file dropdown menu.
 
-<img width="1720" alt="PipelineDesigner" src="https://github.com/user-attachments/assets/0aa57fff-bc5d-407b-8f6c-c1e7cc3cdb76" />
+<img width="1512" alt="PipelineDesigner" src="https://github.com/user-attachments/assets/cd65791d-877a-48a4-82c7-cf2c413b9b76" />
