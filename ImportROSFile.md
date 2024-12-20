@@ -37,5 +37,6 @@ Default: empty
 ```
 <Component Type="ImportROSFile">
   <Name>"Import ROSA File"</Name>
+  <InputFilepath>"../Subjects/SubjectName/notes/executed/"</InputFilepath>
 </Component>
 ```
