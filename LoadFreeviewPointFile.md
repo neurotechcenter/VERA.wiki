@@ -41,5 +41,6 @@ Path to a folder containing Freesurfer pointsets. Path is relative to the curren
     <Name>"Load Electrodes"</Name>
     <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
+    <InputFilepath>"../Subjects/SubjectName/imaging/electrodes/"</InputFilepath>
 </Component>
 ```
