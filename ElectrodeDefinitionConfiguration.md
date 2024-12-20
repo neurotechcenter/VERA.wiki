@@ -33,5 +33,6 @@ Creates a new ElectrodeDefinition and stores it as ElectrodeDefinition.
 <Component Type="ElectrodeDefinitionConfiguration">
   <Name>"Define Electrodes"</Name>
   <Identifier>"ElectrodeDefinition"</Identifier>
+  <InputFilepath>"../Subjects/SubjectName/notes/ElectrodeDefinition.xlsx"</InputFilepath>
 </Component>
 ```
