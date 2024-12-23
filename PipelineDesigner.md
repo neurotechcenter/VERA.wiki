@@ -4,4 +4,4 @@ The pipeline designer can be launched from the VERA file dropdown menu.
 
 The most effective way to use this tool is to load an existing pipeline and modify it to suit your needs. 
 
-<img width="1512" alt="PipelineDesigner" src="https://github.com/user-attachments/assets/f4f99ddb-75f3-4fcb-9765-d7bc6e13a878" />
+<img width="1722" alt="PipelineDesigner" src="https://github.com/user-attachments/assets/d027f6f8-18b0-4108-aabf-e2a8e45ba098" />
