@@ -1,4 +1,4 @@
-The ElectrodeProjection Component uses NeuralAct to account for brainshift.
+The ElectrodeProjection Component uses [NeuralAct](https://www.nitrc.org/projects/neuralact/) to account for brainshift.
 
 
 
