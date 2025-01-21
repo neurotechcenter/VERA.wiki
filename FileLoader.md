@@ -24,7 +24,7 @@ Default: Empty
 ### FileTypeWildcard
 A wildcard identifier limits what type of file can be loaded. 
 
-Default: *.*
+Default: \*.\*
 
 ### InputFilepath
 An optional input specifying a file to be loaded. Path is relative to the current project folder. Absolute paths can also be used. If you want to load DICOM files, enter one slice file name. If this is empty (default) a file load dialog will be used. 
@@ -37,7 +37,7 @@ Load an MRI Volume
 
 ```
 <Component Type="FileLoader">
-  <Name>"Load MRI"</Name>
+    <Name>"Load MRI"</Name>
     <Identifier>"MRI"</Identifier>
     <IdentifierType>"Volume"</IdentifierType>
     <InputFilepath>"../Subjects/SubjectName/imaging/DICOM/MRI/IM-0001-0001-0001.dcm"</InputFilepath>
