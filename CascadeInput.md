@@ -26,8 +26,8 @@ In this example, the CT, MRI, Surface, as well as the ElectrodeDefinition and El
 
 ```
 <Component Type="CascadeInput">
-<Name>"Load VERA Project"</Name>
-  <OutputIdentifiers>["CT","MRI","Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifiers>
-  <OutputIdentifierTypes>["Volume","Volume","Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifierTypes>
+    <Name>"Load VERA Project"</Name>
+    <OutputIdentifiers>["CT","MRI","Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifiers>
+    <OutputIdentifierTypes>["Volume","Volume","Surface","ElectrodeDefinition","ElectrodeLocation"]</OutputIdentifierTypes>
 </Component>
 ````
