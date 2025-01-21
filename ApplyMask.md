@@ -1,4 +1,4 @@
-The ApplyMask Component multiplies a binary mask with another image to create a masked volume.
+The ApplyMask Component multiplies a binary mask with another image to create a masked volume. Often combined with the BuildSkullMask component.
 
 
 
@@ -29,8 +29,9 @@ This example masks the CT using a volume called Skullmask and creates an output 
 
 ```
 <Component Type="ApplyMask">
-  <Name>"Mask CT"</Name>
+    <Name>"Mask CT"</Name>
     <InputIdentifier>"CT"</InputIdentifier>
+    <MaskIdentifier>"Skullmask"</MaskIdentifier>
     <OutputIdentifier>"MaskedCT"</OutputIdentifier>
 </Component>
 ```
