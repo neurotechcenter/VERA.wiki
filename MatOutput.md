@@ -51,9 +51,9 @@ Default: default (saves the file in a "DataOutput" folder as "ProjectName_Compon
 
 * electrodes.DefinitionIdentifier - Number associating individual electrodes with their implant
 
-* electrodes.Annotation - Results of calculation determining distance from each electrode to each volume (voxel) label
+* electrodes.Annotation - Results of calculation determining the distance from each electrode to each volume (voxel) label. The nearest distance to each unique label found is stored.
 
-* electrodes.Label - Final label, accounting for ReplaceLabels component if used
+* electrodes.Label - Nearest voxel label to the electrode coordinates, accounting for ReplaceLabels component if used
 
 * electrodes.Name - name of each electrode based on their association with the ElectrodeDefinition
 
