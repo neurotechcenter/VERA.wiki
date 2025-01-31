@@ -1,6 +1,6 @@
 Below is a list of the currently distributed VERA pipelines and their external software dependencies
 
-0_pipelinenoROSA
+**0_pipelinenoROSA**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
