@@ -1,4 +1,6 @@
 # Tutorial 1 - Manual Electrode Localization using SPM12 and FreeSurfer
+This tutorial explains how to hand-write a pipeline file in HTML, which can be extremely useful/versatile. However, there is also a [PipelineDesigner](https://github.com/neurotechcenter/VERA/wiki/PipelineDesigner) tool, a GUI to help with designing and modifying pipelines. 
+
 In this tutorial, we will use SPM12 and FreeSurfers 3D reconstruction to localize the Electrodes in an ECoG patient manually.
 For this tutorial, we will require the following information.
 * Information about the implanted Grids (Grid Name, Number of Electrodes, Spacing and Electrode Volume)
