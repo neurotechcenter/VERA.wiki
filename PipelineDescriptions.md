@@ -9,32 +9,44 @@ Use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) 
 ### Pipelines
 
 **0_pipelinenoROSA**
+
+Tutorial pipeline. Pipelines 0-4 are used to introduce increasingly complex functions using VERA.
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
 **1_pipelinebasic**
+
+Introduces ROSA trajectories and semi-automated electrode localization.
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
 **2_pipelinelabeling**
+
+Introduces labeling electrodes based on a Freesurfer volume atlas.
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
 **3_pipelineSubsegmentation**
+
+Introduces Freesurfer subsegmentations of the hippocampus to get more refined anatomical labels.
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
 **4_pipelineFull**
+
+Adds EEG electrode names, a method for associating the names of the implanted electrodes with the electrode names recorded using the amplifier. Also applies an MNI transformation.
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 * [BCI2000 Mex](bci2000.org)
 
 **ComplexTutorialPipeline**
+
+Similar to 4_pipelineFull, this also generates surface models of the hippocampus and saves them.
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
