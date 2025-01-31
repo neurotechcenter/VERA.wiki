@@ -74,6 +74,7 @@ To help visualize the organization of your project folders, here’s a typical s
 	pipeline.pwf
   /VERA_Subject2
 	pipeline.pwf
+```
 
 - Each Subject folder contains a pipeline configuration file (pipeline.pwf) that points to the relevant imaging data paths for that subject.
 
