@@ -1,6 +1,6 @@
 ## Pipeline Descriptions
 
-Below is a list of the currently distributed VERA pipelines and their external software dependencies
+Below is a list of the currently distributed VERA pipelines and their external software dependencies.
 
 **Using VERA with Freesurfer on PC**
 
