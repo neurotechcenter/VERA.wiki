@@ -6,6 +6,7 @@
 * [Project Directory Specifications](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications)
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
+* [Run Multiple VERA Projects Sequentially](https://github.com/neurotechcenter/VERA/wiki/BatchRunVERA)
 
 # Components
 ### Native
