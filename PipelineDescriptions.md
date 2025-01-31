@@ -6,49 +6,49 @@ Below is a list of the currently distributed VERA pipelines and their external s
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
-1_pipelinebasic
+**1_pipelinebasic**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
-2_pipelinelabeling
+**2_pipelinelabeling**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
-3_pipelineSubsegmentation
+**3_pipelineSubsegmentation**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
-4_pipelineFull
+**4_pipelineFull**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 * [BCI2000 Mex](bci2000.org)
 
-ComplexTutorialPipeline
+**ComplexTutorialPipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
-CreateFreesurferModel_pipeline
+**CreateFreesurferModel_pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 
-DBS_pipeline
+**DBS_pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 * [PaCER](https://github.com/adhusch/PaCER)
 
-Full_ECoG_Pipeline
+**Full_ECoG_Pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
@@ -56,46 +56,46 @@ Full_ECoG_Pipeline
 * [NeuralAct](https://www.nitrc.org/projects/neuralact/)
 * [BCI2000 Mex](bci2000.org)
 
-Full_ROSA_Pipeline
+**Full_ROSA_Pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 * [BCI2000 Mex](bci2000.org)
 
-Full_SEEG_Pipeline
+**Full_SEEG_Pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 * [BCI2000 Mex](bci2000.org)
 
-Hippocampal_Surface_Pipeline
+**Hippocampal_Surface_Pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
-LoadElectrodesPipeline
+**LoadElectrodesPipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 * [BCI2000 Mex](bci2000.org)
 
-PaulkPipeline
+**PaulkPipeline**
 * [BIDS](https://github.com/bids-standard/bids-matlab)
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [ANT](https://github.com/ANTsX/ANTs)
 
-SimpleTutorialPipeline
+**SimpleTutorialPipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
 * [Neurotechcenter ReportGenerator](https://github.com/neurotechcenter/ReportGenerator)
 
-Thomas_Pipeline
+**Thomas_Pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
@@ -104,7 +104,7 @@ Thomas_Pipeline
 * [Docker](https://www.docker.com/)
 * [Thomas](https://github.com/thalamicseg/hipsthomasdocker)
 
-WashU_LoadElecs_Pipeline
+**WashU_LoadElecs_Pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
@@ -116,7 +116,7 @@ WashU_LoadElecs_Pipeline
 * [mri_reface](https://www.nitrc.org/projects/mri_reface)
 * [BCI2000 Mex](bci2000.org)
 
-WashU_Pipeline
+**WashU_Pipeline**
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 * UbuntuSubsystemPath (use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install this if using a Windows PC)
 * [SPM12](https://github.com/spm/spm12)
