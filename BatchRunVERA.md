@@ -54,25 +54,44 @@ Example Directory Structure
 To help visualize the organization of your project folders, here’s a typical structure:
 
 /Subject_Imaging
+
   /data
+
     BCI2000File.dat
+
   /imaging
+
     /dicom
+
       /ct
+
       /mri
+
     /electrodes
+
       .dat files
+
   /notes
+
     /ROSA_executed
+
       .ros file
+
       /dicom
+
       /RAS_data
 
+
 /VERA_Projects
+
   /VERA_Subject1
+
 	pipeline.pwf
+
   /VERA_Subject2
+
 	pipeline.pwf
+
 
 - Each Subject folder contains a pipeline configuration file (pipeline.pwf) that points to the relevant imaging data paths for that subject.
 
