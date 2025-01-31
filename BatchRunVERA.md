@@ -65,6 +65,7 @@ To help visualize the organization of your project folders, here’s a typical s
         /electrodes
             .dat files
         /notes
+            ElectrodeDefinition.xlsx
             /ROSA_executed
                 .ros file
                 /dicom
