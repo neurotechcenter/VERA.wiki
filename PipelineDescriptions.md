@@ -4,7 +4,7 @@ Below is a list of the currently distributed VERA pipelines and their external s
 
 **Using VERA with Freesurfer on PC**
 
-Use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install Freesurfer and the UbuntuSubsystemPath dependencies
+Use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install Freesurfer and the UbuntuSubsystemPath dependencies.
 
 ### Pipelines
 
