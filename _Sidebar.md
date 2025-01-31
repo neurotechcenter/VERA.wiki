@@ -3,6 +3,7 @@
 * [Getting Started](https://github.com/neurotechcenter/VERA/wiki/Getting-Started)
 * [Pipeline Tutorials](https://github.com/neurotechcenter/VERA/wiki/Tutorials)
 * [Pipeline Designer](https://github.com/neurotechcenter/VERA/wiki/PipelineDesigner)
+* [Pipeline Designer](https://github.com/neurotechcenter/VERA/wiki/PipelineDependencies)
 * [Project Directory Specifications](https://github.com/neurotechcenter/VERA/wiki/Project-Directory-Specifications)
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
