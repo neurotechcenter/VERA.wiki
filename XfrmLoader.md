@@ -13,6 +13,13 @@ Transformation matrix loaded from a text file.
 
 Default: T
 
+### FileTypeWildcard
+Default: *.*
+
+### InputFilepath
+Default: empty
+
+
 ## XML Example
 
 
