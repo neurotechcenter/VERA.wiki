@@ -26,6 +26,7 @@
 * [FlipVolume](https://github.com/neurotechcenter/VERA/wiki/FlipVolume)
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
+* [ManualVolumeAlignment](https://github.com/neurotechcenter/VERA/wiki/ManualVolumeAlignment)
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
 * [MatOutputLegacy](https://github.com/neurotechcenter/VERA/wiki/MatOutputLegacy)
