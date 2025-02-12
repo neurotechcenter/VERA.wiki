@@ -29,7 +29,7 @@ Default: TalairachSurface
 Default: ElectrodeLocation
 
 ### ElectrodeLocationOutIdentifier
-Name of the the projected electrode locations
+Name of the projected electrode locations
 
 Default: TalairachElectrodeLocation
 
@@ -40,6 +40,11 @@ The TalairachProjection Component allows different projection types:
 * mni: after talairach projection surface and electrodes will be multiplied with a standard transformation matrix to convert into MNI space.
 
 Default: Talairach
+
+### TIdentifier
+Transformation matrix produce by the TalairachProjection component
+
+Default: TalairachT
 
 
 ### AdditionalSurfaceIdentifiers
