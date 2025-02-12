@@ -61,6 +61,6 @@ Default: Empty
 
 ```
 <Component Type="TalairachProjection">
-  <Name>"Project Surface into Talairach Space"</Name>
+    <Name>"Project Surface into Talairach Space"</Name>
 </Component>
 ```
