@@ -42,7 +42,7 @@ The TalairachProjection Component allows different projection types:
 Default: Talairach
 
 ### TIdentifier
-Transformation matrix produce by the TalairachProjection component
+Transformation matrix produced by the TalairachProjection component
 
 Default: TalairachT
 
