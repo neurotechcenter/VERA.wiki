@@ -17,7 +17,7 @@ Default: CT
 ### TIdentifier
 Transformation matrix produced by the ManualVolumeAlignment component. If a transformation matrix is loaded, this input is passed through as an output
 
-Default: T
+Default: TManual
 
 ## XML Example
 
