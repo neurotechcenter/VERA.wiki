@@ -41,6 +41,7 @@
 * [SphericalTemplateProjection](https://github.com/neurotechcenter/VERA/wiki/SphericalTemplateProjection)
 * [SurfaceTransformation](https://github.com/neurotechcenter/VERA/wiki/SurfaceTransformation)
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
+* [XfrmLoader](https://github.com/neurotechcenter/VERA/wiki/XfrmLoader)
 
 ### ANT
 * [ANTCoregistration](https://github.com/neurotechcenter/VERA/wiki/ANTCoregistration)
