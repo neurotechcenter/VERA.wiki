@@ -12,7 +12,7 @@ The SurfaceOutput Component creates a .nii file containing the surface.
 # Settings
 
 
-### VolumeIdentifier
+### SurfaceIdentifier
 Default: Surface
 
 
