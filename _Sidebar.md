@@ -42,6 +42,7 @@
 * [SurfaceOutput](https://github.com/neurotechcenter/VERA/wiki/SurfaceOutput)
 * [SurfaceTransformation](https://github.com/neurotechcenter/VERA/wiki/SurfaceTransformation)
 * [TalairachProjection](https://github.com/neurotechcenter/VERA/wiki/TalairachProjection)
+* [TwoPointElectrodeDefinition](https://github.com/neurotechcenter/VERA/wiki/TwoPointElectrodeDefinition)
 * [XfrmLoader](https://github.com/neurotechcenter/VERA/wiki/XfrmLoader)
 
 ### ANT
