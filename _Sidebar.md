@@ -60,6 +60,7 @@
 * [FreesurferModelGeneration](https://github.com/neurotechcenter/VERA/wiki/FreesurferModelGeneration)
 * [FreesurferSurfaceLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferSurfaceLoader)
 * [FreesurferThalamusSegmentation](https://github.com/neurotechcenter/VERA/wiki/FreesurferThalamusSegmentation)
+* [FreesurferThicknessLoader](https://github.com/neurotechcenter/VERA/wiki/FreesurferThicknessLoader)
 * [FSDicomImport](https://github.com/neurotechcenter/VERA/wiki/FSDicomImport)
 * [ImportFreesurferSegmentation](https://github.com/neurotechcenter/VERA/wiki/ImportFreesurferSegmentation)
 * [LoadFreesurferSegmentationVolume](https://github.com/neurotechcenter/VERA/wiki/LoadFreesurferSegmentationVolume)
