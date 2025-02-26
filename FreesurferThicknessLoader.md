@@ -16,6 +16,10 @@ The FreesurferThicknessLoader Component imports the cortical thickness from the 
 ### SegmentationPathIdentifier
 Default: SegmentationPath
 
+### ThicknessRoundDecimal
+Number of decimal points to round the cortical thickness to (mm). Too many decimal places can make CalculateDistanceToSurfaceLabel take a long time.
+Default: 2
+
 ### SurfaceIdentifier
 Default: thickness
 
