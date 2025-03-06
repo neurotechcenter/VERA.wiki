@@ -116,7 +116,7 @@ This pipeline demonstrates loading BIDS data with the Paulk formatting.
 * [BIDS](https://github.com/bids-standard/bids-matlab)
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 
-**RefaceDicomPipeline
+**RefaceDicomPipeline**
 
 This pipeline takes dicom files as an input and loads the header information for those dicom files, then refaces the volume using the MayoReface component and saves the refaced volume as dicom files.
 * [ANT](https://github.com/ANTsX/ANTs)
