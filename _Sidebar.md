@@ -100,8 +100,12 @@
 * [SliceViewerView](https://github.com/neurotechcenter/VERA/wiki/SliceViewerView)
 
 # Data Types
+* [DicomHeader](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/DicomHeader.m)
 * [ElectrodeDefinition](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/ElectrodeDefinition.m)
 * [ElectrodeLocation](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/ElectrodeLocation.m)
+* [PathInformation](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/PathInformation.m)
+* [PointSet](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/PointSet.m)
 * [Surface](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/Surface.m)
+* [TransformationMatrix](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/TransformationMatrix.m)
 * [Volume](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/Volume.m)
 
