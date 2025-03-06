@@ -6,6 +6,11 @@ Below is a list of the currently distributed VERA pipelines and their external s
 
 Use [Freesurfer4Windows](https://github.com/neurotechcenter/Freesurfer4Windows) to install Freesurfer and the UbuntuSubsystemPath dependencies.
 
+**Using mri_reface**
+
+If you are using the mri_reface tool from the Mayo Clinic on Windows or an Intel Mac, the only required dependencies are Docker and mri_reface. If you are using mri_reface on an ARM mac, you will need to install the dependencies (ANT, MCRv912, nifty_reg, and mri_reface) separately.
+
+
 ### Pipelines
 
 **0_pipelinenoROSA**
@@ -110,6 +115,15 @@ This pipeline demonstrates loading BIDS data with the Paulk formatting.
 * [ANT](https://github.com/ANTsX/ANTs)
 * [BIDS](https://github.com/bids-standard/bids-matlab)
 * [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
+
+**RefaceDicomPipeline
+
+This pipeline takes dicom files as an input and loads the header information for those dicom files, then refaces the volume using the MayoReface component and saves the refaced volume as dicom files.
+* [ANT](https://github.com/ANTsX/ANTs)
+* [Docker](https://www.docker.com/)
+* [MATLAB R2022A Runtime MCRv912](https://www.mathworks.com/products/compiler/matlab-runtime.html)
+* [mri_reface](https://www.nitrc.org/projects/mri_reface)
+* [nifty_reg](https://github.com/KCL-BMEIS/niftyreg)
 
 **SimpleTutorialPipeline**
 
