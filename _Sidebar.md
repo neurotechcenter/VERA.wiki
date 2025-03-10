@@ -18,6 +18,7 @@
 * [CascadeInput](https://github.com/neurotechcenter/VERA/wiki/CascadeInput)
 * [CombineLocations](https://github.com/neurotechcenter/VERA/wiki/CombineLocations)
 * [Copy](https://github.com/neurotechcenter/VERA/wiki/Copy)
+* [CreateDicomHeader](https://github.com/neurotechcenter/VERA/wiki/CreateDicomHeader)
 * [DicomOutput](https://github.com/neurotechcenter/VERA/wiki/DicomOutput)
 * [EEGElectrodeNames](https://github.com/neurotechcenter/VERA/wiki/EEGElectrodeNames)
 * [ElectrodeDefinitionConfiguration](https://github.com/neurotechcenter/VERA/wiki/ElectrodeDefinitionConfiguration)
