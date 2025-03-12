@@ -16,4 +16,4 @@ You can launch the Pipeline Designer from the **VERA file dropdown menu**.
 The most efficient way to use the Pipeline Designer is to **load an existing pipeline** and modify it according to your needs. This approach saves time and ensures you're working with a tested structure, which you can tweak as necessary.
 
 
-<img width="1512" alt="PipelineDesigner" src="https://github.com/user-attachments/assets/50144b70-cdfc-4651-b103-c8f62718825d" />
+<img width="1512" alt="PipelineDesigner" src="https://github.com/user-attachments/assets/d2863ff0-7a93-4404-90b7-9aa881e514b1" />
