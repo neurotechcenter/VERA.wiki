@@ -1,4 +1,5 @@
-SplitLocations allows the selection of a subset of electrodes to create a new ElectrodeLocation.
+SplitLocations allows the selection of a subset of electrodes to create a new ElectrodeLocation. Multi-select implant names from a dialog listbox.
+
 # Inputs and Outputs
 
 * Inputs: ElectrodeDefinition and ElectrodeLocation to extract from
@@ -18,10 +19,11 @@ Default: Empty
 
 
 ## XML Example
+```
 <Component Type="SplitLocations">
     <DefinitionIn>"ElectrodeDefinition"</DefinitionIn>
     <LocationIn>"ElectrodeLocation"</LocationIn>
     <LocationOut>"HippocampalLocations"</LocationOut>
     <Name>"SplitLocations"</Name>
 </Component>
-
+```
