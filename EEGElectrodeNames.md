@@ -6,6 +6,8 @@ If a generic rule is not applicable, a template Excel file has also been include
 
 Finally, a window will open allowing the user to manually edit the key if there are any mistakes. Be sure to double-check the results in this window!
 
+Note: As of April 30, 2025, this component was updated to also store the channel numbers. If you would like to retain the old functionality, an EEGElectrodeNames_legacy component can be used.
+
 
 # Inputs and Outputs
 
