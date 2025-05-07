@@ -28,7 +28,7 @@ Box Smoothing applied based on Matlabs [smooth3](https://www.mathworks.com/help/
 Default: Empty
 
 ### IsoValue
-Isovalue at which to compute the surface. If the selected value cannot successfully generate the surface model, an alternative value is used.
+Isovalue at which to compute the surface. If the selected value cannot successfully generate the surface model, an alternative value calculated using the histogram of the data is used.
 
 Default: 0.1
 
