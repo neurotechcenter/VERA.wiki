@@ -29,6 +29,11 @@ The Prefix will be added in front of every label (useful if you want to add hemi
 
 Default: Empty
 
+### IsoValue
+Isovalue at which to compute the surface. If the selected value cannot successfully generate the surface model, an alternative value calculated using the histogram of the data is used.
+
+Default: 0.1
+
 ### LabelIds
 A list of Ids associated with the volume. If it is empty, all values within the volume will be treated as labels
 
@@ -51,6 +56,7 @@ In this example, we will use a Skullmask to annotate the distance of each electr
 <Component Type="CalculateDistanceToVolumeLabel">
     <Name>"Calculate Distance to Skull"</Name>
     <VolumeIdentifier>"Skullmask"</VolumeIdentifier>
+    <IsoValue>0.1</IsoValue>
     <LabelIds>[0]</LabelIds>
     <LabelNames>["Skull"]</LabelNames>
     <LoadLUTFile>"FreeSurferColorLUT"</LoadLUTFile>
