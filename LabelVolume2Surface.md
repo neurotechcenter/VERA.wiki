@@ -27,6 +27,11 @@ Box Smoothing applied based on Matlabs [smooth3](https://www.mathworks.com/help/
 
 Default: Empty
 
+### IsoValue
+Isovalue at which to compute the surface. If the selected value cannot successfully generate the surface model, an alternative value is used.
+
+Default: 0.1
+
 ### LabelIds 
 Labels which should be considered for generation of the Surface model. If none is specified VERA defaults to the Freesurfer label map.
 
@@ -54,6 +59,7 @@ Generate a 3D model of the left Hippocampus based on Freesurfer
     <LabelNames>["ctx-lh-caudalanteriorcingulate","ctx-lh-isthmuscingulate","ctx-lh-posteriorcingulate","ctx-lh-rostralanteriorcingulate","ctx-rh-caudalanteriorcingulate","ctx-rh-isthmuscingulate","ctx-rh-posteriorcingulate","ctx-rh-rostralanteriorcingulate"]</LabelNames>
     <LabelIds>[1002,1010,1023,1026,2002,2010,2023,2026]</LabelIds>
     <Smoothing>3</Smoothing>
+    <IsoValue>0.1</IsoValue>
     <LoadLUTFile>"FreeSurferColorLUT"</LoadLUTFile>
 </Component>
 ```
