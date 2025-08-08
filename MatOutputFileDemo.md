@@ -1,6 +1,8 @@
 In many cases, the primary goal when generating a VERA project is to produce an output file that contains information on the subject's surface model, electrode locations, electrode labels (from a given atlas), and a key relating the electrode numbering found in VERA to the electrode numbering found in a recording scheme. Most of the example Pipeline files distributed with VERA include a MatOutput component to produce such an output file. In our lab, we colloquially refer to this as the "brain.mat" file.
 
-Below is a breakdown of a simple MATLAB script that demonstrates the use of a brain.mat file. This script can be found in [VERA/Tools/OutputDemo/VERAPlotElectrodesDemo.m](https://github.com/neurotechcenter/VERA/blob/master/Tools/OutputDemo/VERAPlotElectrodesDemo.m).
+Below is a breakdown of a simple MATLAB script that demonstrates the use of a brain.mat file. This script can be found in [VERA/Tools/OutputDemo/VERAPlotElectrodesDemo.m](https://github.com/neurotechcenter/VERA/blob/master/Tools/OutputDemo/VERAPlotElectrodesDemo.m). This script can also optionally create a rotating .gif of the brain model, if that is useful.
+
+Note that the first figure generated will be saved to a *.fig file with the same name and location as the loaded brain.mat file.
 
 # Brain.mat Structure
 Below is a description of the various fields saved in a brain.mat file. This information can also be found in the [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput) component description.
@@ -120,6 +122,93 @@ clim([surfName_id(1) surfName_id(end)+length(uniqueElectrodeLabels)+1])
 
 % Save full color figure
 saveas(fullcolorFig,[filepath,filename(1:end-4),'.fig'])
+````
+
+### Create Rotating Figure
+
+Create a rotating .gif of the brain model and electrode locations. This can be useful to view the electrode locations, but takes some time to run, so it is disabled by default. Use the GenerateRotatingGif flag to run.
+
+```
+if GenerateRotatingGif
+    set(gcf,'color','w');
+    set(gca,'CameraViewAngleMode','Manual')
+    axis equal
+    zoom(1.3)
+    numFrames = 180;
+    for i = 1:numFrames
+        view(i/numFrames*360-114,25)
+        drawnow
+        frame = getframe(fullcolorFig);
+        im{i} = frame2im(frame);
+    end
+    
+    for i = 1:numFrames
+        [A,map] = rgb2ind(im{i},256);
+        if i == 1
+            imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","LoopCount",Inf,"DelayTime",0.1);
+        else
+            imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","WriteMode","append","DelayTime",0.1);
+        end
+    end
+    clear numFrames frame im A map
+end
+````
+
+### Plot implanted electrodes on brain model
+Simplified version of the above example, which does not require electrode labels.
+
+```
+% Plot brain model using VERA function. This example ignores the electrode
+% labels (for the case where no labels exist)
+figure;
+plot3DModel(gca,brainmat.surfaceModel.Model,surfRemap);
+colormap(surfcmap); % colorize with annotation for Surface
+alpha(modelOpacity);
+hold on;
+% Plot electrodes in one color
+plotBallsOnVolume(gca,brainmat.electrodes.Location,[],electrodeRadius);
+view(-114,25)
+
+% Colorbar with only surface labels
+cb                      = colorbar;
+cb.Ticks                = [surfName_id; surfName_id(end)+1]+0.5;
+cb.TickLabels           = [surfNames; {'electrodes'}];
+cb.TickLabelInterpreter = 'none';
+clim([1 surfName_id(end)+2]) % add 2, one for unknown, 1 for 'electrodes'
+````
+
+### Plot brain model with trajectories
+
+Plots the electrodes on a grayscale brain model with trajectories instead of individual points.
+
+```
+% Plot grayscale brain model with sticks identifying implant trajectories
+NumImplants = size(brainmat.electrodes.Definition,1);
+NumElecs    = [brainmat.electrodes.Definition.NElectrodes];
+implantcmap = jet(NumImplants);
+
+figure;
+plot3DModel(gca,brainmat.surfaceModel.Model,[]);
+alpha(modelOpacity);
+hold on;
+elecCtr = 1;
+for i = 1:NumImplants
+    plot3([brainmat.electrodes.Location(elecCtr,1), brainmat.electrodes.Location(elecCtr + NumElecs(i)-1,1)],...
+          [brainmat.electrodes.Location(elecCtr,2), brainmat.electrodes.Location(elecCtr + NumElecs(i)-1,2)],...
+          [brainmat.electrodes.Location(elecCtr,3), brainmat.electrodes.Location(elecCtr + NumElecs(i)-1,3)],...
+          'Color',implantcmap(i,:),'LineWidth',6)
+
+    elecCtr = elecCtr + NumElecs(i);
+end
+colormap([0.5 0.5 0.5; implantcmap]); 
+view(-114,25)
+
+% Colorbar with grayscale brain model and implant trajectories in jet
+cb                      = colorbar;
+cb.Ticks                = [0:NumImplants]+1.5;
+cb.TickLabels           = {'cortex',brainmat.electrodes.Definition.Name};
+cb.TickLabelInterpreter = 'none';
+clim([1 NumImplants+2])
 ````
 
 
