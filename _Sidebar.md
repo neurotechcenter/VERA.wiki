@@ -8,6 +8,7 @@
 * [Understanding the Pipeline Workflow File](https://github.com/neurotechcenter/VERA/wiki/Understanding-the-Pipeline-Workflow-File)
 * [Components](https://github.com/neurotechcenter/VERA/wiki/Components)
 * [Run Multiple VERA Projects Sequentially](https://github.com/neurotechcenter/VERA/wiki/BatchRunVERA)
+* [VERA Mat Output File Demo](https://github.com/neurotechcenter/VERA/wiki/MatOutputFileDemo)
 
 # Components
 ### Native
