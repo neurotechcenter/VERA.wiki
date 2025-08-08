@@ -164,7 +164,6 @@ Simplified version of the above example, which does not require electrode labels
 
 <img width="800" height="800" alt="LabeledBrainNoElecLabelsFig" src="https://github.com/user-attachments/assets/83c1a7a6-fa43-488d-9aad-c624fecf39a7" />
 
-
 ```
 % Plot brain model using VERA function. This example ignores the electrode
 % labels (for the case where no labels exist)
@@ -221,6 +220,8 @@ clim([1 NumImplants+2])
 ### Plot implanted electrodes on gray brain model, using electrode labels
 Plots the electrodes with anatomical labels applied on a grayscale brain model.
 
+<img width="800" height="800" alt="GrayscaleBrainElecLabelsFig" src="https://github.com/user-attachments/assets/3aa408cb-0596-405b-b6d1-ef63c8f942a6" />
+
 ```
 % Plot brain model using VERA function (uses trisurf)
 
@@ -249,6 +250,8 @@ clim([1 length(uniqueElectrodeLabels) + 2])
 
 ### Plot implanted electrodes using custom electrode names from the recording amplifier
 This final figure takes into account all of the available information, including a key that correlates the names and number of electrodes from a recording montage to the names and numbers from the implantation montage.
+
+<img width="800" height="800" alt="ElecNamingKeyFig" src="https://github.com/user-attachments/assets/227fdf98-4874-43f3-b628-bc393356730c" />
 
 ```
 if ~isempty(brainmat.electrodeNamesKey)
