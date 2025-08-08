@@ -95,7 +95,7 @@ electrodeColors       = distinguishable_colors(length(uniqueElectrodeLabels));
 ### Plot implanted electrodes on brain model, using electrode labels
 Generate a figure with a labeled brain surface model and labeled electrode locations. Name the electrodes by number based on the order of the electrodes found in the electrodes.Name structure.
 
-<img width="1000" height="1000" alt="Picture1" src="https://github.com/user-attachments/assets/7d4b8806-1c0d-48da-8ae5-71d6f25bb8fb" />
+<img width="800" height="800" alt="Picture1" src="https://github.com/user-attachments/assets/7d4b8806-1c0d-48da-8ae5-71d6f25bb8fb" />
 
 ```
 % Plot brain model using VERA function (uses trisurf)
