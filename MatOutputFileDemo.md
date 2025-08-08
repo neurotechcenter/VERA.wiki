@@ -1,8 +1,9 @@
 In many cases, the primary goal when generating a VERA project is to produce an output file that contains information on the subject's surface model, electrode locations, electrode labels (from a given atlas), and a key relating the electrode numbering found in VERA to the electrode numbering found in a recording scheme. Most of the example Pipeline files distributed with VERA include a MatOutput component to produce such an output file. In our lab, we colloquially refer to this as the "brain.mat" file.
 
-Below is a breakdown of a simple script that demonstrates the use of a brain.mat file. This script can be found in [VERA/Tools/OutputDemo/VERAPlotElectrodesDemo.m](https://github.com/neurotechcenter/VERA/blob/master/Tools/OutputDemo/VERAPlotElectrodesDemo.m).
+Below is a breakdown of a simple MATLAB script that demonstrates the use of a brain.mat file. This script can be found in [VERA/Tools/OutputDemo/VERAPlotElectrodesDemo.m](https://github.com/neurotechcenter/VERA/blob/master/Tools/OutputDemo/VERAPlotElectrodesDemo.m).
 
-# Brain.mat structure
+# Brain.mat Structure
+Below is a description of the various fields saved in a brain.mat file. This information can also be found in the [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput) component description.
 
 ### surfaceModel.Model 
 Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between the left (1) and right (2) hemisphere if your data comes from a freesurfer Surface.
@@ -34,3 +35,14 @@ Electrode locations (x,y,z)
 ### electrodeNamesKey
 Key relating EEG recorded electrode names (from amplifier) to VERA electrode names (from VERA Electrode Definition/ROSA)
 
+# VERAPlotElectrodesDemo
+This section will describe the various demonstrations shown in the demo script and their expected output figures.
+
+### Startup, load brain.mat and add VERA to MATLAB path
+Relevant VERA folders must be added to the MATLAB path, and the brain.mat file must be loaded
+
+
+### Create surface annotation colors
+The VERA function [createColormapFromAnnotations()](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/functions/createColormapFromAnnotations.m) generates a color map which can be used to label the brain surface model.
+
+### Create electrode annotation colors
