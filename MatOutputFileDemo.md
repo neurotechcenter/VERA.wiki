@@ -2,7 +2,8 @@ In many cases, the primary goal when generating a VERA project is to produce an 
 
 Below is a breakdown of a simple script that demonstrates the use of a brain.mat file. This script can be found in VERA/Tools/OutputDemo/VERAPlotElectrodesDemo.m.
 
-## Brain.mat structure
+# Brain.mat structure
+
 ### surfaceModel.Model 
 Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between the left (1) and right (2) hemisphere if your data comes from a freesurfer Surface.
 
