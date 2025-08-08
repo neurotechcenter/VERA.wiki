@@ -187,10 +187,16 @@ clim([1 surfName_id(end)+2]) % add 2, one for unknown, 1 for 'electrodes'
 ### Plot brain model with trajectories
 Plots the electrodes on a grayscale brain model with trajectories instead of individual points.
 
+<img width="800" height="800" alt="GrayscaleBrainElecTrajectoriesFig" src="https://github.com/user-attachments/assets/e532365b-ad21-4319-91b0-373cef415574" />
+
 ```
 % Plot grayscale brain model with sticks identifying implant trajectories
+
+% DefinitionIdentifier relates electrodes in the Definition to the order
+% found in other structures, like Name, Label, and Location
+fixedOrder  = unique(brainmat.electrodes.DefinitionIdentifier,'stable');
 NumImplants = size(brainmat.electrodes.Definition,1);
-NumElecs    = [brainmat.electrodes.Definition.NElectrodes];
+NumElecs    = [brainmat.electrodes.Definition(fixedOrder).NElectrodes];
 implantcmap = jet(NumImplants);
 
 GrayscaleBrainElecTrajectoriesFig = figure('Position',[50 50 1200 900]);
@@ -212,7 +218,7 @@ view(-114,25)
 % Colorbar with grayscale brain model and implant trajectories in jet
 cb                      = colorbar;
 cb.Ticks                = [0:NumImplants]+1.5;
-cb.TickLabels           = {'cortex',brainmat.electrodes.Definition.Name};
+cb.TickLabels           = {'cortex',brainmat.electrodes.Definition(fixedOrder).Name};
 cb.TickLabelInterpreter = 'none';
 clim([1 NumImplants+2])
 ````
