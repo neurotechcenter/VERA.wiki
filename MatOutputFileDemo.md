@@ -64,6 +64,7 @@ end
 brainmat = load(fullfile(filepath,filename));
 
 GenerateRotatingGif = 0;
+numGifFrames        = 180;
 modelOpacity        = 0.1; % Range from 0 to 1
 electrodeRadius     = 0.75;
 ````
@@ -95,7 +96,7 @@ electrodeColors       = distinguishable_colors(length(uniqueElectrodeLabels));
 ### Plot implanted electrodes on brain model, using electrode labels
 Generate a figure with a labeled brain surface model and labeled electrode locations. Name the electrodes by number based on the order of the electrodes found in the electrodes.Name structure.
 
-<img width="800" height="800" alt="Picture1" src="https://github.com/user-attachments/assets/7d4b8806-1c0d-48da-8ae5-71d6f25bb8fb" />
+<img width="800" height="800" alt="LabeledBrainLabeledElectrodesFig" src="https://github.com/user-attachments/assets/7d4b8806-1c0d-48da-8ae5-71d6f25bb8fb" />
 
 ```
 % Plot brain model using VERA function (uses trisurf)
@@ -129,21 +130,22 @@ saveas(LabeledBrainLabeledElectrodesFig,[filepath,filename(1:end-4),'.fig'])
 ### Create Rotating Figure
 Create a rotating .gif of the brain model and electrode locations. This can be useful to view the electrode locations, but takes some time to run, so it is disabled by default. Use the GenerateRotatingGif flag to run.
 
+
+
 ```
 if GenerateRotatingGif
     set(gcf,'color','w');
     set(gca,'CameraViewAngleMode','Manual')
     axis equal
     zoom(1.3)
-    numFrames = 180;
-    for i = 1:numFrames
-        view(i/numFrames*360-114,25)
+    for i = 1:numGifFrames
+        view(i/numGifFrames*360-114,25)
         drawnow
         frame = getframe(LabeledBrainLabeledElectrodesFig);
         im{i} = frame2im(frame);
     end
     
-    for i = 1:numFrames
+    for i = 1:numGifFrames
         [A,map] = rgb2ind(im{i},256);
         if i == 1
             imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","LoopCount",Inf,"DelayTime",0.1);
@@ -151,7 +153,7 @@ if GenerateRotatingGif
             imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","WriteMode","append","DelayTime",0.1);
         end
     end
-    clear numFrames frame im A map
+    clear numGifFrames frame im A map
 end
 ````
 
