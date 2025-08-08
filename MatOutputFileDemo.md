@@ -249,7 +249,7 @@ clim([1 length(uniqueElectrodeLabels) + 2])
 ````
 
 ### Plot implanted electrodes using custom electrode names from the recording amplifier
-This final figure takes into account all of the available information, including a key that correlates the names and number of electrodes from a recording montage to the names and numbers from the implantation montage.
+This final figure takes into account all of the available information, including a key that correlates the names and number of electrodes from a recording montage to the names and numbers from the implantation montage. In particular, note that while electrodes UL5 and UL6 were implanted, they were not recorded from, so their labels are not shown.
 
 <img width="800" height="800" alt="ElecNamingKeyFig" src="https://github.com/user-attachments/assets/227fdf98-4874-43f3-b628-bc393356730c" />
 
