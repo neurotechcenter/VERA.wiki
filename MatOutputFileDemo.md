@@ -12,7 +12,7 @@ Identifier number associating each vertice of a surface with a given annotation
 ### surfaceModel.AnnotationLabel
 Surface annotation map connecting identifier values with annotation
 
-###electrodes.Definition
+### electrodes.Definition
 Implanted grid/shank type, name, NElectrodes, spacing, and volume
 
 ### electrodes.DefinitionIdentifier
