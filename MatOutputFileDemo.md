@@ -312,11 +312,15 @@ end
 # Other Brain Structures
 This script should also work for plotting other brain structures from output models created using VERA
 
+Cingulate
 <img width="425" height="425" alt="Cingulate" src="https://github.com/user-attachments/assets/b3ba2923-5ff1-40f0-a77b-2277fbeca252" />
 
+Thalamus
 <img width="425" height="425" alt="Thalamus" src="https://github.com/user-attachments/assets/abfafb34-646d-4e66-99d1-990302cac3fe" />
 
+Left Hippocampus
 <img width="425" height="425" alt="LeftHippocampus" src="https://github.com/user-attachments/assets/0b444383-c26b-4b15-8c25-e19993a646d5" />
 
+Right Hippocampus
 <img width="425" height="425" alt="RightHippocampus" src="https://github.com/user-attachments/assets/4e6c1eef-545e-4e6b-b98d-3041a0e55857" />
 
