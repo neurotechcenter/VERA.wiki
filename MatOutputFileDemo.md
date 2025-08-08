@@ -310,7 +310,7 @@ end
 ````
 
 # Other Brain Structures
-This script should also work for plotting other brain structures from output models created using VERA
+This script should also work for plotting other brain structures from output models created using VERA.
 
 ### Cingulate
 <img width="600" height="600" alt="Cingulate" src="https://github.com/user-attachments/assets/b3ba2923-5ff1-40f0-a77b-2277fbeca252" />
