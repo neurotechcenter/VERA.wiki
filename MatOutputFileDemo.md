@@ -38,6 +38,8 @@ Key relating EEG recorded electrode names (from amplifier) to VERA electrode nam
 # VERAPlotElectrodesDemo
 This section will describe the various demonstrations shown in the demo script and their expected output figures.
 
+## Initialization Steps
+
 ### Startup, load brain.mat and add VERA to MATLAB path
 Relevant VERA folders must be added to the MATLAB path, and the brain.mat file must be loaded
 
@@ -46,3 +48,13 @@ Relevant VERA folders must be added to the MATLAB path, and the brain.mat file m
 The VERA function [createColormapFromAnnotations()](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/functions/createColormapFromAnnotations.m) generates a color map which can be used to label the brain surface model.
 
 ### Create electrode annotation colors
+Converts electrode labels into an easier-to-use cell array and assigns a color to each electrode label.
+
+## Example Figures
+
+### Plot implanted electrodes on brain model, using electrode labels
+Generate a figure with a labeled brain surface model and labeled electrode locations. Name the electrodes by number based on the order of the electrodes found in the electrodes.Name structure
+
+
+
+
