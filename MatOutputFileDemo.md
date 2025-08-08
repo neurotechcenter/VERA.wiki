@@ -43,6 +43,30 @@ This section will describe the various demonstrations shown in the demo script a
 ### Startup, load brain.mat and add VERA to MATLAB path
 Relevant VERA folders must be added to the MATLAB path, and the brain.mat file must be loaded
 
+```
+clear;
+clc;
+
+% Add VERA to path
+p = mfilename('fullpath');
+FILEPATH = fileparts(p);
+addpath(genpath(fullfile(FILEPATH,'..','..','classes')));
+addpath(genpath(fullfile(FILEPATH,'..','..','Components')));
+addpath(genpath(fullfile(FILEPATH,'..','..','dependencies')));
+clear p FILEPATH
+
+% Load output from VERA MatOutput component
+[filename,filepath] = uigetfile('*.mat','Select brain.mat file to load','MultiSelect','off');
+if filepath == 0
+    fprintf('\nError: Please select at least one file.\n')
+    return;
+end
+
+brainmat = load(fullfile(filepath,filename));
+
+GenerateRotatingGif = 0;
+modelOpacity        = 0.1; % Range from 0 to 1
+````
 
 ### Create surface annotation colors
 The VERA function [createColormapFromAnnotations()](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/functions/createColormapFromAnnotations.m) generates a color map which can be used to label the brain surface model.
