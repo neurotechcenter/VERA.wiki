@@ -30,6 +30,6 @@ Name of each electrode based on their association with the ElectrodeDefinition
 ### electrodes.Location
 Electrode locations (x,y,z)
 
-###electrodeNamesKey
+### electrodeNamesKey
 Key relating EEG recorded electrode names (from amplifier) to VERA electrode names (from VERA Electrode Definition/ROSA)
 
