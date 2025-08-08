@@ -162,6 +162,9 @@ end
 ### Plot implanted electrodes on brain model
 Simplified version of the above example, which does not require electrode labels.
 
+<img width="800" height="800" alt="LabeledBrainNoElecLabelsFig" src="https://github.com/user-attachments/assets/83c1a7a6-fa43-488d-9aad-c624fecf39a7" />
+
+
 ```
 % Plot brain model using VERA function. This example ignores the electrode
 % labels (for the case where no labels exist)
