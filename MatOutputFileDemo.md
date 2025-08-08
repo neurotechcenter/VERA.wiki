@@ -63,10 +63,11 @@ end
 
 brainmat = load(fullfile(filepath,filename));
 
-GenerateRotatingGif = 0;
-numGifFrames        = 180;
 modelOpacity        = 0.1; % Range from 0 to 1
 electrodeRadius     = 0.75;
+GenerateRotatingGif = 0;
+numGifFrames        = 180;
+GifDelayTime        = 0.1; % seconds
 ````
 
 ### Create surface annotation colors
@@ -130,7 +131,7 @@ saveas(LabeledBrainLabeledElectrodesFig,[filepath,filename(1:end-4),'.fig'])
 ### Create Rotating Figure
 Create a rotating .gif of the brain model and electrode locations. This can be useful to view the electrode locations, but takes some time to run, so it is disabled by default. Use the GenerateRotatingGif flag to run.
 
-![LabeledBrainLabeledElectrodesFig](https://github.com/user-attachments/assets/7302b398-5c8d-482c-8f6d-9c5c8f888fec)
+![LabeledBrainLabeledElectrodesFig](https://github.com/user-attachments/assets/b8b43fb4-c888-414f-a5ad-fae87e582eb8)
 
 
 ```
