@@ -11,7 +11,7 @@ Below is a description of the various fields saved in a brain.mat file. This inf
 Contains vert (x,y,z points) and tri (triangle triangulation vector) to create the 3D model specified through SurfaceIdentifier in VERA. Additionally, it also contains triId and vertId, which allows you to distinguish between the left (1) and right (2) hemisphere if your data comes from a freesurfer Surface.
 
 ### surfaceModel.Annotation
-Identifier number associating each vertice of a surface with a given annotation
+Identifier number associating each vertex of a surface with a given annotation
 
 ### surfaceModel.AnnotationLabel
 Surface annotation map connecting identifier values with annotation
@@ -63,9 +63,11 @@ end
 
 brainmat = load(fullfile(filepath,filename));
 
-modelOpacity        = 0.1; % Range from 0 to 1
+modelOpacity        = 1; % Range from 0 to 1
 electrodeRadius     = 0.75;
-GenerateRotatingGif = 1;
+viewX               = -114; 
+viewY               = 25;   
+GenerateRotatingGif = 0;
 numGifFrames        = 180;
 numGifColors        = 256;
 GifDelayTime        = 0.1; % seconds
@@ -116,7 +118,7 @@ for i = 1:length(uniqueElectrodeLabels)
 end
 % Plot electrode numbering
 plotElNums(brainmat.electrodes.Location*1.075, 1:size(brainmat.electrodes.Location,1), 12);
-view(-114,25)
+view(viewX,viewY)
 
 % Modify colorbar to include more detailed labeling (surface labels on bottom, electrode labels on top)
 cb                      = colorbar;
@@ -141,7 +143,7 @@ if GenerateRotatingGif
     axis equal
     zoom(1.3)
     for i = 1:numGifFrames
-        view(i/numGifFrames*360-114,25)
+        view(i/numGifFrames*360+viewX,viewY)
         drawnow
         frame = getframe(LabeledBrainLabeledElectrodesFig);
         im{i} = frame2im(frame);
@@ -174,7 +176,7 @@ alpha(modelOpacity);
 hold on;
 % Plot electrodes in one color
 plotBallsOnVolume(gca,brainmat.electrodes.Location,[],electrodeRadius);
-view(-114,25)
+view(viewX,viewY)
 
 % Colorbar with only surface labels
 cb                      = colorbar;
@@ -213,7 +215,7 @@ for i = 1:NumImplants
     elecCtr = elecCtr + NumElecs(i);
 end
 colormap([0.5 0.5 0.5; implantcmap]); 
-view(-114,25)
+view(viewX,viewY)
 
 % Colorbar with grayscale brain model and implant trajectories in jet
 cb                      = colorbar;
@@ -244,7 +246,7 @@ for i=1:length(uniqueElectrodeLabels)
 end
 % Plot electrode numbering
 plotElNums(brainmat.electrodes.Location*1.075, 1:size(brainmat.electrodes.Location,1), 12);
-view(-114,25)
+view(viewX,viewY)
 
 % Modify colorbar to include electrode labeling
 cb                      = colorbar;
@@ -298,7 +300,7 @@ if ~isempty(brainmat.electrodeNamesKey)
              brainmat.electrodes.Location(i,3)*1.075,...
              eeg_elNames{i},'FontSize',12,'FontWeight','bold','color','b');
     end
-    view(-114,25)
+    view(viewX,viewY)
     
     % Modify colorbar to include electrode labeling
     cb                      = colorbar;
