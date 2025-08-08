@@ -43,7 +43,7 @@ This section will describe the various demonstrations shown in the demo script a
 ## Initialization Steps
 
 ### Startup, load brain.mat and add VERA to MATLAB path
-Relevant VERA folders must be added to the MATLAB path, and the brain.mat file must be loaded
+Relevant VERA folders must be added to the MATLAB path, and the brain.mat file must be loaded. This section also includes some settings about the model, electrodes, and figure rotation.
 
 ```
 % Add VERA to path
@@ -98,7 +98,7 @@ Generate a figure with a labeled brain surface model and labeled electrode locat
 ```
 % Plot brain model using VERA function (uses trisurf)
 
-fullcolorFig = figure('Position',[50 50 1200 900]);
+LabeledBrainLabeledElectrodesFig = figure('Position',[50 50 1200 900]);
 modelPlot = plot3DModel(gca,brainmat.surfaceModel.Model,surfRemap);
 colormap(surfcmap); % colorize with annotation for Surface
 alpha(modelOpacity);
@@ -121,11 +121,10 @@ cb.TickLabelInterpreter = 'none';
 clim([surfName_id(1) surfName_id(end)+length(uniqueElectrodeLabels)+1])
 
 % Save full color figure
-saveas(fullcolorFig,[filepath,filename(1:end-4),'.fig'])
+saveas(LabeledBrainLabeledElectrodesFig,[filepath,filename(1:end-4),'.fig'])
 ````
 
 ### Create Rotating Figure
-
 Create a rotating .gif of the brain model and electrode locations. This can be useful to view the electrode locations, but takes some time to run, so it is disabled by default. Use the GenerateRotatingGif flag to run.
 
 ```
@@ -138,7 +137,7 @@ if GenerateRotatingGif
     for i = 1:numFrames
         view(i/numFrames*360-114,25)
         drawnow
-        frame = getframe(fullcolorFig);
+        frame = getframe(LabeledBrainLabeledElectrodesFig);
         im{i} = frame2im(frame);
     end
     
@@ -160,7 +159,7 @@ Simplified version of the above example, which does not require electrode labels
 ```
 % Plot brain model using VERA function. This example ignores the electrode
 % labels (for the case where no labels exist)
-figure;
+LabeledBrainNoElecLabelsFig = figure('Position',[50 50 1200 900]);
 plot3DModel(gca,brainmat.surfaceModel.Model,surfRemap);
 colormap(surfcmap); % colorize with annotation for Surface
 alpha(modelOpacity);
@@ -178,7 +177,6 @@ clim([1 surfName_id(end)+2]) % add 2, one for unknown, 1 for 'electrodes'
 ````
 
 ### Plot brain model with trajectories
-
 Plots the electrodes on a grayscale brain model with trajectories instead of individual points.
 
 ```
@@ -187,7 +185,7 @@ NumImplants = size(brainmat.electrodes.Definition,1);
 NumElecs    = [brainmat.electrodes.Definition.NElectrodes];
 implantcmap = jet(NumImplants);
 
-figure;
+GrayscaleBrainElecTrajectoriesFig = figure('Position',[50 50 1200 900]);
 plot3DModel(gca,brainmat.surfaceModel.Model,[]);
 alpha(modelOpacity);
 hold on;
@@ -211,6 +209,87 @@ cb.TickLabelInterpreter = 'none';
 clim([1 NumImplants+2])
 ````
 
+### Plot implanted electrodes on gray brain model, using electrode labels
+Plots the electrodes with anatomical labels applied on a grayscale brain model.
 
+```
+% Plot brain model using VERA function (uses trisurf)
 
+GrayscaleBrainElecLabelsFig = figure('Position',[50 50 1200 900]);
+plot3DModel(gca,brainmat.surfaceModel.Model);
+colormap([0.5 0.5 0.5]); % colorize grayscale
+alpha(modelOpacity);
+hold on;
+% Plot electrodes colorized by brain area
+for i=1:length(uniqueElectrodeLabels)
+    % Find the electrodes that belong to each unique label and color them appropriately
+    elecsToPlot = strcmp(uniqueElectrodeLabels{i},electrodeLabels);
+    plotBallsOnVolume(gca,brainmat.electrodes.Location(elecsToPlot,:),electrodeColors(i,:),electrodeRadius);
+end
+% Plot electrode numbering
+plotElNums(brainmat.electrodes.Location*1.075, 1:size(brainmat.electrodes.Location,1), 12);
+view(-114,25)
 
+% Modify colorbar to include electrode labeling
+cb                      = colorbar;
+cb.Ticks                = [0:length(uniqueElectrodeLabels)]+1.5;
+cb.TickLabels           = [{'cortex'}; uniqueElectrodeLabels(:)];
+cb.TickLabelInterpreter = 'none';
+clim([1 length(uniqueElectrodeLabels) + 2])
+````
+
+### Plot implanted electrodes using custom electrode names from the recording amplifier
+This final figure takes into account all of the available information, including a key that correlates the names and number of electrodes from a recording montage to the names and numbers from the implantation montage.
+
+```
+if ~isempty(brainmat.electrodeNamesKey)
+    elNamesKey = struct2cell(brainmat.electrodeNamesKey);
+    
+    eeg_idx     = zeros(size(brainmat.electrodes.Name,1),1);
+    eeg_elNames = cell(size(brainmat.electrodes.Name,1),1);
+    
+    for i = 1:size(brainmat.electrodes.Name,1)
+        % find indices of recorded electrodes
+        if any(strcmp(elNamesKey(2,:),brainmat.electrodes.Name{i}))
+            eeg_idx(i) = find(strcmp(elNamesKey(2,:),brainmat.electrodes.Name{i}));
+        end
+        % create cell of recorded electrode names with the correct indices
+        if eeg_idx(i) ~= 0
+            eeg_elNames{i} = elNamesKey(1,eeg_idx(i))';
+        else
+            eeg_elNames{i} = '';
+        end
+    end
+    
+    ElecNamingKeyFig = figure('Position',[50 50 1200 900]);
+    plot3DModel(gca,brainmat.surfaceModel.Model);
+    colormap([0.5 0.5 0.5]); % colorize grayscale
+    alpha(modelOpacity);
+    hold on;
+    % Plot electrodes colorized by brain area
+    for i=1:length(uniqueElectrodeLabels)
+        % Find the electrodes that belong to each unique label and color them appropriately
+        elecsToPlot = strcmp(uniqueElectrodeLabels{i},electrodeLabels);
+        plotBallsOnVolume(gca,brainmat.electrodes.Location(elecsToPlot,:),electrodeColors(i,:),electrodeRadius);
+        
+    end
+    for i = 1:size(brainmat.electrodes.Location,1)
+        % Plot electrode names
+        text(brainmat.electrodes.Location(i,1)*1.075,...
+             brainmat.electrodes.Location(i,2)*1.075,...
+             brainmat.electrodes.Location(i,3)*1.075,...
+             eeg_elNames{i},'FontSize',12,'FontWeight','bold','color','b');
+    end
+    view(-114,25)
+    
+    % Modify colorbar to include electrode labeling
+    cb                      = colorbar;
+    cb.Ticks                = [0:length(uniqueElectrodeLabels)]+1.5;
+    cb.TickLabels           = [{'cortex'}; uniqueElectrodeLabels(:)];
+    cb.TickLabelInterpreter = 'none';
+    clim([1 length(uniqueElectrodeLabels) + 2])
+end
+````
+
+# Other Brain Structures
+This script should also work for plotting other brain structures from output models created using VERA
