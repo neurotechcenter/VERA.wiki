@@ -44,9 +44,6 @@ This section will describe the various demonstrations shown in the demo script a
 Relevant VERA folders must be added to the MATLAB path, and the brain.mat file must be loaded
 
 ```
-clear;
-clc;
-
 % Add VERA to path
 p = mfilename('fullpath');
 FILEPATH = fileparts(p);
@@ -66,18 +63,64 @@ brainmat = load(fullfile(filepath,filename));
 
 GenerateRotatingGif = 0;
 modelOpacity        = 0.1; % Range from 0 to 1
+electrodeRadius     = 0.75;
 ````
 
 ### Create surface annotation colors
 The VERA function [createColormapFromAnnotations()](https://github.com/neurotechcenter/VERA/blob/master/classes/GUI/functions/createColormapFromAnnotations.m) generates a color map which can be used to label the brain surface model.
 
+```
+[surfRemap,surfcmap,surfNames,surfName_id] = createColormapFromAnnotations(brainmat.surfaceModel);
+````
+
 ### Create electrode annotation colors
 Converts electrode labels into an easier-to-use cell array and assigns a color to each electrode label.
+
+```
+for i = 1:length(brainmat.electrodes.Label)
+    if isempty(brainmat.electrodes.Label{i})
+        brainmat.electrodes.Label(i) = {{'no-label'}};
+    end
+end
+
+electrodeLabels       = cellfun(@(x)x{1},brainmat.electrodes.Label,'UniformOutput',false); % convert to easier to use cell array
+uniqueElectrodeLabels = unique(electrodeLabels);
+electrodeColors       = distinguishable_colors(length(uniqueElectrodeLabels));
+````
 
 ## Example Figures
 
 ### Plot implanted electrodes on brain model, using electrode labels
 Generate a figure with a labeled brain surface model and labeled electrode locations. Name the electrodes by number based on the order of the electrodes found in the electrodes.Name structure
+
+```
+% Plot brain model using VERA function (uses trisurf)
+
+fullcolorFig = figure('Position',[50 50 1200 900]);
+modelPlot = plot3DModel(gca,brainmat.surfaceModel.Model,surfRemap);
+colormap(surfcmap); % colorize with annotation for Surface
+alpha(modelOpacity);
+hold on;
+% Plot electrodes colorized by brain area (annotation)
+for i = 1:length(uniqueElectrodeLabels)
+    % Find the electrodes that belong to each unique label and color them appropriately
+    elecsToPlot = strcmp(uniqueElectrodeLabels{i},electrodeLabels);
+    elecPlot = plotBallsOnVolume(gca,brainmat.electrodes.Location(elecsToPlot,:),electrodeColors(i,:),electrodeRadius);
+end
+% Plot electrode numbering
+plotElNums(brainmat.electrodes.Location*1.075, 1:size(brainmat.electrodes.Location,1), 12);
+view(-114,25)
+
+% Modify colorbar to include more detailed labeling (surface labels on bottom, electrode labels on top)
+cb                      = colorbar;
+cb.Ticks                = [surfName_id; (surfName_id(end)+1:1:surfName_id(end)+length(uniqueElectrodeLabels))']+0.5;
+cb.TickLabels           = [surfNames(:); uniqueElectrodeLabels(:)];
+cb.TickLabelInterpreter = 'none';
+clim([surfName_id(1) surfName_id(end)+length(uniqueElectrodeLabels)+1])
+
+% Save full color figure
+saveas(fullcolorFig,[filepath,filename(1:end-4),'.fig'])
+````
 
 
 
