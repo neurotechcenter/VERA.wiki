@@ -63,11 +63,11 @@ end
 
 brainmat = load(fullfile(filepath,filename));
 
-modelOpacity        = 1; % Range from 0 to 1
+modelOpacity        = 0.1; % Range from 0 to 1
 electrodeRadius     = 0.75;
 viewX               = -114; 
 viewY               = 25;   
-GenerateRotatingGif = 0;
+GenerateRotatingGif = 1;
 numGifFrames        = 180;
 numGifColors        = 256;
 GifDelayTime        = 0.1; % seconds
