@@ -65,7 +65,7 @@ brainmat = load(fullfile(filepath,filename));
 
 modelOpacity        = 0.1; % Range from 0 to 1
 electrodeRadius     = 0.75;
-GenerateRotatingGif = 0;
+GenerateRotatingGif = 1;
 numGifFrames        = 180;
 numGifColors        = 256;
 GifDelayTime        = 0.1; % seconds
@@ -96,7 +96,7 @@ electrodeColors       = distinguishable_colors(length(uniqueElectrodeLabels));
 ## Example Figures
 
 ### Plot implanted electrodes on brain model, using electrode labels
-Generate a figure with a labeled brain surface model and labeled electrode locations. Name the electrodes by number based on the order of the electrodes found in the electrodes.Name structure.
+Generate a figure with a labeled brain surface model and labeled electrode locations. Name the electrodes by number based on the order of the electrodes found in the electrodes.Name structure. In the key, electrode labels are on top and surface model labels are on the bottom. They are separated by a gray bar.
 
 <img width="800" height="800" alt="LabeledBrainLabeledElectrodesFig" src="https://github.com/user-attachments/assets/7d4b8806-1c0d-48da-8ae5-71d6f25bb8fb" />
 
