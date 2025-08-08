@@ -67,6 +67,7 @@ modelOpacity        = 0.1; % Range from 0 to 1
 electrodeRadius     = 0.75;
 GenerateRotatingGif = 0;
 numGifFrames        = 180;
+numGifColors        = 256;
 GifDelayTime        = 0.1; % seconds
 ````
 
@@ -133,7 +134,6 @@ Create a rotating .gif of the brain model and electrode locations. This can be u
 
 ![LabeledBrainLabeledElectrodesFig](https://github.com/user-attachments/assets/b8b43fb4-c888-414f-a5ad-fae87e582eb8)
 
-
 ```
 if GenerateRotatingGif
     set(gcf,'color','w');
@@ -148,14 +148,14 @@ if GenerateRotatingGif
     end
     
     for i = 1:numGifFrames
-        [A,map] = rgb2ind(im{i},256);
+        [A,map] = rgb2ind(im{i},numGifColors);
         if i == 1
-            imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","LoopCount",Inf,"DelayTime",0.1);
+            imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","LoopCount",Inf,"DelayTime",GifDelayTime);
         else
-            imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","WriteMode","append","DelayTime",0.1);
+            imwrite(A,map,[filepath,filename(1:end-4),'.gif'],"gif","WriteMode","append","DelayTime",GifDelayTime);
         end
     end
-    clear numGifFrames frame im A map
+    clear frame im A map
 end
 ````
 
