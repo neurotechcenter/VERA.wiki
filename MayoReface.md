@@ -1,6 +1,9 @@
 The MayoReface component makes use of the [Mayo Clinic re-facing algorithm](https://www.nitrc.org/projects/mri_reface/). There are currently both Docker and non-Docker implementations available. In VERA, plan to use the [Docker Desktop](https://www.docker.com/products/docker-desktop/) implementation if you are using a PC or a Mac with an Intel chip. There is currently no Docker implementation available for ARM (m-series) Macs, so if you use an ARM Mac, download the non-Docker for Mac version. 
 
-# Windows PC 
+Importantly, note that this component will also overwrite the data from all other locations where the same volume name can be found (e.g., if you re-face the loaded MRI, the MayoReface project folder AND the MRILoader folder will both contain the re-faced MRI).
+
+# Installation
+## Windows PC 
 ### Dependencies
 * Windows Subsystem for Linux 2 (WSL2)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
@@ -10,14 +13,25 @@ If using this component on Windows, you will need to set up WSL2 for Docker. You
 
 Once WSL2 is set up, install Docker Desktop and download the Mayo Refacing Algorithm. This should be all that is needed to run the refacing tool in VERA.
 
-# Intel Mac
+### VERA Settings
+
+mri_reface: 
+Docker: 
+WSL: 
+
+## Intel Mac
 ### Dependencies
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 * [Mayo Clinic Re-Facing Algorithm for Docker](https://www.nitrc.org/frs/?group_id=1525)
 
-On MacOS, check your processor architecture type by going to the Apple icon and selecting "About This Mac." The "chip" field is your processor type. If you have an Intel processor, you should only need to install Docker Desktop and download the Mayo Refacing Algorithm to run the refacing tool in VERA.
+On macOS, check your processor architecture type by going to the Apple icon and selecting "About This Mac." The "chip" field is your processor type. If you have an Intel processor, you should only need to install Docker Desktop and download the Mayo Refacing Algorithm to run the refacing tool in VERA.
 
-# ARM Mac (M-series)
+### VERA Settings
+
+mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
+Docker: /Applications/Docker.app
+
+## ARM Mac (M-series)
 ### Dependencies
 * [Xcode 16.2 or older](https://xcodereleases.com/)
 * [CMake](https://cmake.org/download/)
@@ -27,13 +41,28 @@ On MacOS, check your processor architecture type by going to the Apple icon and 
 * [Doxygen](https://doxygen.nl/download.html)
 * [Mayo Clinic Re-Facing Algorithm Executable for Mac](https://www.nitrc.org/frs/?group_id=1525)
 
-On MacOS, check your processor architecture type by going to the Apple icon and selecting "About This Mac." The "chip" field is your processor type. If you have an M-series (ARM) Mac, you will need to set up the various dependencies yourself, as there is no Docker version of the Refacing tool that is compatible with ARM Macs.
+On macOS, check your processor architecture type by going to the Apple icon and selecting "About This Mac." The "chip" field is your processor type. If you have an M-series (ARM) Mac, you will need to set up the various dependencies yourself, as there is no Docker version of the Refacing tool that is compatible with ARM Macs.
 
 ### Core Dependency Downloads
 Download Xcode 16.2, CMake, Doxygen, and the MATLAB R2022a Runtime (v912). The MATLAB Runtime is distributed for Intel architecture, but it will work on ARM architecture.
 
+You will also need to download the Mac version of the refacing tool.
+
 ### Setting up ANTs for ARM Macs
-You will need to download the ANTs source code from GitHub and compile it manually. Make sure you first download CMake and Xcode, as both of these will be used to compile ANTs. The compilation instructions on their GitHub main page (Installation > Building from source) work well. Note that the install and build folders will be created in the same parent directory as the ANTs source code, so they may be hard to find if you do not make a subdirectory to contain everything.
+You will need to download the ANTs source code from GitHub and compile it manually. Make sure you first download CMake and Xcode, as both of these will be used to compile ANTs. The compilation instructions on their GitHub main page (Installation > Building from source) work well. Note that the install and build folders will be created in the same parent directory as the ANTs source code, so they may be hard to find if you do not make a subdirectory to contain everything. They provided the following code block. I created a new folder 'ANTs' and ran this from my new folder in the command line:
+
+```
+workingDir=${PWD}
+git clone https://github.com/ANTsX/ANTs.git
+mkdir build install
+cd build
+cmake \
+    -DCMAKE_INSTALL_PREFIX=${workingDir}/install \
+    ../ANTs 2>&1 | tee cmake.log
+make -j 4 2>&1 | tee build.log
+cd ANTS-build
+make install 2>&1 | tee install.log
+```
 
 ### Setting up NiftyReg for ARM Macs
 You will also need to download the NiftyReg source code from GitHub and compile it manually. This is more difficult. Make sure you first download CMake, Xcode, and Doxygen. You may need to restart your computer.
@@ -62,11 +91,12 @@ make
 make install
 ```
 
+### VERA Settings
 
-
-If you are using an ARM Mac, you will also need to download [ANTs](http://stnava.github.io/ANTs/), [nifty_reg](https://github.com/KCL-BMEIS/niftyreg), and the [MATLAB R2022a runtime (v912)](https://www.mathworks.com/products/compiler/matlab-runtime.html). You will need to follow the instructions on their respective GitHub pages to compile ANTs and nifty_reg. For nifty_reg, be sure to install doxygen and disable OPEN_SSE in CMake. It is also possible that you will need to use [Xcode 16.2](https://xcodereleases.com/) or below on macOS.
-
-Set the path in the VERA settings for ANTs and nifty_reg to the install/bin folder for each respectively. Importantly, note that this component will also overwrite the data from all other locations where the same volume name can be found (e.g. if you re-face the loaded MRI, the MayoReface project folder AND the MRILoader folder will both contain the re-faced MRI).
+ANTs: /Users/jamesswift/Documents/git/ANTs/ANTs/install/bin
+nifty_reg: /Users/{USERNAME}/Documents/git/niftyreg/niftyreg_install/bin
+MATLAB: /Applications/MATLAB/MATLAB_Runtime/v912
+mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
 
 
 
