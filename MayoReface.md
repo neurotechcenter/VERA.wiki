@@ -20,16 +20,48 @@ On MacOS, check your processor architecture type by going to the Apple icon and 
 # ARM Mac (M-series)
 ### Dependencies
 * [Xcode 16.2 or older](https://xcodereleases.com/)
+* [CMake](https://cmake.org/download/)
 * [ANTs](https://github.com/ANTsX/ANTs)
-* [nifty_reg](https://github.com/KCL-BMEIS/niftyreg)
+* [NiftyReg](https://github.com/KCL-BMEIS/niftyreg)
 * [MATLAB R2022a runtime (v912)](https://www.mathworks.com/products/compiler/matlab-runtime.html)
 * [Doxygen](https://doxygen.nl/download.html)
 * [Mayo Clinic Re-Facing Algorithm Executable for Mac](https://www.nitrc.org/frs/?group_id=1525)
 
 On MacOS, check your processor architecture type by going to the Apple icon and selecting "About This Mac." The "chip" field is your processor type. If you have an M-series (ARM) Mac, you will need to set up the various dependencies yourself, as there is no Docker version of the Refacing tool that is compatible with ARM Macs.
 
-# Setting up ANTS for ARM Macs
-You will need to download and compile ANTs.
+### Core Dependency Downloads
+Download Xcode 16.2, CMake, Doxygen, and the MATLAB R2022a Runtime (v912). The MATLAB Runtime is distributed for Intel architecture, but it will work on ARM architecture.
+
+### Setting up ANTs for ARM Macs
+You will need to download the ANTs source code from GitHub and compile it manually. Make sure you first download CMake and Xcode, as both of these will be used to compile ANTs. The compilation instructions on their GitHub main page (Installation > Building from source) work well. Note that the install and build folders will be created in the same parent directory as the ANTs source code, so they may be hard to find if you do not make a subdirectory to contain everything.
+
+### Setting up NiftyReg for ARM Macs
+You will also need to download the NiftyReg source code from GitHub and compile it manually. This is more difficult. Make sure you first download CMake, Xcode, and Doxygen. You may need to restart your computer.
+
+Critically, NiftyReg does not compile with Xcode 16.4. I was able to compile NiftyReg with Xcode 16.2.
+
+Follow the instructions on the [NiftyReg GitHub Wiki](https://github.com/KCL-BMEIS/niftyreg/wiki/install) to compile NiftyReg. After downloading the GitHub project, first change into the niftyreg directory, then create the niftyreg_build and niftyreg_install folders. If you run CMake from the build folder, you will need to point CMake to the 'above' directory. These steps look like this:
+
+```
+cd niftyreg
+mkdir niftyreg_{build,install}
+cd niftyreg_build
+ccmake ../
+```
+
+When CMake is open, you will need to set CMAKE_INSTALL_PREFIX to ../niftyreg_install. This is because niftyreg_install is in the parent directory, relative to niftyreg_build.
+
+You will also need to disable OPEN_SSE in CMake.
+
+Next, in CMake, press 'c' to configure, 'e' to exit, and 'g' to generate the Makefile. This will be used to compile NiftyReg.
+
+Once the Makefile is generated, you can compile with the following commands:
+
+```
+make
+make install
+```
+
 
 
 If you are using an ARM Mac, you will also need to download [ANTs](http://stnava.github.io/ANTs/), [nifty_reg](https://github.com/KCL-BMEIS/niftyreg), and the [MATLAB R2022a runtime (v912)](https://www.mathworks.com/products/compiler/matlab-runtime.html). You will need to follow the instructions on their respective GitHub pages to compile ANTs and nifty_reg. For nifty_reg, be sure to install doxygen and disable OPEN_SSE in CMake. It is also possible that you will need to use [Xcode 16.2](https://xcodereleases.com/) or below on macOS.
