@@ -15,8 +15,8 @@ Once WSL2 is set up, install Docker Desktop and download the Mayo Refacing Algor
 
 ### VERA Settings
 
-* mri_reface: 
 * Docker: 
+* mri_reface: 
 * WSL: 
 
 ## Intel Mac
@@ -28,8 +28,8 @@ On macOS, check your processor architecture type by going to the Apple icon and 
 
 ### VERA Settings
 
-* mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
 * Docker: /Applications/Docker.app
+* mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
 
 ## ARM Mac (M-series)
 ### Dependencies
