@@ -93,11 +93,10 @@ make install
 
 ### VERA Settings
 
-* ANTs: /Users/jamesswift/Documents/git/ANTs/ANTs/install/bin
-* nifty_reg: /Users/{USERNAME}/Documents/git/niftyreg/niftyreg_install/bin
+* ANTs: /Users/{USERNAME}/Documents/git/ANTs/ANTs/install/bin
 * MATLAB: /Applications/MATLAB/MATLAB_Runtime/v912
 * mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
-
+* nifty_reg: /Users/{USERNAME}/Documents/git/niftyreg/niftyreg_install/bin
 
 
 # Inputs and Outputs
