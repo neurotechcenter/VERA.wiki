@@ -15,9 +15,9 @@ Once WSL2 is set up, install Docker Desktop and download the Mayo Refacing Algor
 
 ### VERA Settings
 
-* Docker: 
-* mri_reface: 
-* WSL: 
+* Docker: C:\Program Files\Docker\Docker\Docker Desktop.exe
+* mri_reface: C:\Users\{USERNAME}\Documents\VERA_Dependencies\mri_reface_0.3.3_docker
+* UbuntuSubsystemPath (WSL): \mnt\ 
 
 ## Intel Mac
 ### Dependencies
