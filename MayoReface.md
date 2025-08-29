@@ -15,9 +15,9 @@ Once WSL2 is set up, install Docker Desktop and download the Mayo Refacing Algor
 
 ### VERA Settings
 
-mri_reface: 
-Docker: 
-WSL: 
+* mri_reface: 
+* Docker: 
+* WSL: 
 
 ## Intel Mac
 ### Dependencies
@@ -28,8 +28,8 @@ On macOS, check your processor architecture type by going to the Apple icon and 
 
 ### VERA Settings
 
-mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
-Docker: /Applications/Docker.app
+* mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
+* Docker: /Applications/Docker.app
 
 ## ARM Mac (M-series)
 ### Dependencies
@@ -93,10 +93,10 @@ make install
 
 ### VERA Settings
 
-ANTs: /Users/jamesswift/Documents/git/ANTs/ANTs/install/bin
-nifty_reg: /Users/{USERNAME}/Documents/git/niftyreg/niftyreg_install/bin
-MATLAB: /Applications/MATLAB/MATLAB_Runtime/v912
-mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
+* ANTs: /Users/jamesswift/Documents/git/ANTs/ANTs/install/bin
+* nifty_reg: /Users/{USERNAME}/Documents/git/niftyreg/niftyreg_install/bin
+* MATLAB: /Applications/MATLAB/MATLAB_Runtime/v912
+* mri_reface: /Users/{USERNAME}/Documents/VERA_dependencies/mri_reface
 
 
 
