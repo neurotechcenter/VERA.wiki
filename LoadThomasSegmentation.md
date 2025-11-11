@@ -1,3 +1,8 @@
+This component loads the segmentation folder for a THOMAS segmentation.
+
+# Dependencies
+* none
+
 # Inputs and Outputs
 
 * Outputs: Left Thalamus Identifier, Right Thalamus Identifier, Segmentation Path 
@@ -6,7 +11,7 @@
 # Settings
 
 ### InputFilepath
-An optional input specifying a file to be loaded. Path is relative to the current project folder. Absolute paths can also be used. If you want to load DICOM files, enter one slice file name. If this is empty (default) a file load dialog will be used. 
+An optional input specifying a file to be loaded. Path is relative to the current project folder. Absolute paths can also be used. If this is empty (default), a file load dialog will be used. 
 
 Default: empty
 
@@ -27,7 +32,7 @@ Default: SegmentationPath
 
 
 ## XML Example
-Loads the segmentation from THOMAS. For more information about the THOMAS atlas check out the THOMAS documentation [here](https://github.com/thalamicseg/hipsthomasdocker).
+Loads the segmentation from THOMAS. For more information about the THOMAS atlas, check out the THOMAS documentation [here](https://github.com/thalamicseg/hipsthomasdocker).
 
 
 ```
