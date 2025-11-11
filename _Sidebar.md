@@ -94,7 +94,8 @@
 * [FindBrodmanLabels](https://github.com/neurotechcenter/VERA/wiki/FindBrodmanLabels)
 
 ### THOMAS
-* [ThomasSegmentation](https://github.com/neurotechcenter/VERA/wiki/ThomasSegmentation)
+* [GenerateThomasSegmentation](https://github.com/neurotechcenter/VERA/wiki/GenerateThomasSegmentation)
+* [LoadThomasSegmentation](https://github.com/neurotechcenter/VERA/wiki/LoadThomasSegmentation)
 
 # Views
 * [Writing your own View](https://github.com/neurotechcenter/VERA/wiki/Views)
