@@ -20,18 +20,23 @@ If you are using this component in conjunction with CalculateDistanceToVolumeLab
 # Settings
 
 ### MRIIdentifier
+Data Identifier for Volume
+
 Default: MRI
 
 ### LeftVolumeIdentifier
 Data Identifier for Left Thalamus
+
 Default: LThomasVolume
 
 ### RightVolumeIdentifier
 Data Identifier for Right Thalamus
+
 Default: RThomasVolume
 
 ### SegmentationPathIdentifier
 Name for the PathInformation data output.
+
 Default: SegmentationPath
 
 
