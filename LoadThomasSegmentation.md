@@ -5,6 +5,11 @@
 
 # Settings
 
+### InputFilepath
+An optional input specifying a file to be loaded. Path is relative to the current project folder. Absolute paths can also be used. If you want to load DICOM files, enter one slice file name. If this is empty (default) a file load dialog will be used. 
+
+Default: empty
+
 ### LeftVolumeIdentifier
 Data Identifier for Left Thalamus
 Default: LThomasVolume
