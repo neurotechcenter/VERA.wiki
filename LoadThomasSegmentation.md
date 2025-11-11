@@ -1,4 +1,4 @@
-This component loads the segmentation folder for a THOMAS segmentation.
+This component loads the segmentation folder for a THOMAS segmentation. Note that this requires the current version of the [THOMAS algorithm](https://github.com/thalamicseg/hipsthomasdocker) as of Nov. 11, 2025.
 
 # Dependencies
 * none
