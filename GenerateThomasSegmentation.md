@@ -40,7 +40,7 @@ Generates the segmentation for the MRI using the THOMAS atlas. For more informat
 
 
 ```
-<Component Type="ThomasSegmentation">
+<Component Type="GenerateThomasSegmentation">
     <Name>"Thomas Segmentation FGATIR"</Name>
     <MRIIdentifier>"FGATIR"</MRIIdentifier>
     <LeftVolumeIdentifier>"LThomasVolumeFGATIR"</LeftVolumeIdentifier>
