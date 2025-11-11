@@ -12,14 +12,17 @@ Default: empty
 
 ### LeftVolumeIdentifier
 Data Identifier for Left Thalamus
+
 Default: LThomasVolume
 
 ### RightVolumeIdentifier
 Data Identifier for Right Thalamus
+
 Default: RThomasVolume
 
 ### SegmentationPathIdentifier
 Name for the PathInformation data output.
+
 Default: SegmentationPath
 
 
@@ -30,6 +33,7 @@ Loads the segmentation from THOMAS. For more information about the THOMAS atlas 
 ```
 <Component Type="LoadThomasSegmentation">
     <Name>"Load Thomas Segmentation FGATIR"</Name>
+    <InputFilepath>"../SubjectID/Thomas_Segmentation/Segmentation"</InputFilepath>
     <LeftVolumeIdentifier>"LThomasVolumeFGATIR"</LeftVolumeIdentifier>
     <RightVolumeIdentifier>"RThomasVolumeFGATIR"</RightVolumeIdentifier>
 </Component>
