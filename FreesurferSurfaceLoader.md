@@ -30,7 +30,7 @@ Loads an existing3D Model loads the Destrieux Atlas annotation. For more informa
 
 ```
 <Component Type="FreesurferSurfaceLoader">
-  <Name>"Generate Freesurfer Model"</Name>
+  <Name>"Load Freesurfer Surface"</Name>
   <AnnotationType>"aparc.a2009s"</AnnotationType>
 </Component>
 ```
