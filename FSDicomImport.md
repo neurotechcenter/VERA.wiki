@@ -14,17 +14,17 @@ The FSDicomImport Component uses Freesurfers mri_convert function to convert DIC
 
 ### Identifier
 An identifier for the loaded image
-Default: Empty
+Default: MRI
 
 
 
 ## XML Example
 
-Loading a Volume as ASEG.
+Loading a DICOM.
 
 ```
 <Component Type="FSDicomImport">
-  <Name>"Load ASEG"</Name>
-    <Identifier>"ASEG"</Identifier>
+    <Name>"Load DICOM MRI"</Name>
+    <Identifier>"MRI"</Identifier>
 </Component>
 ```
