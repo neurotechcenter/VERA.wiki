@@ -73,6 +73,10 @@
 * [LoadFSMNIProjection](https://github.com/neurotechcenter/VERA/wiki/LoadFSMNIProjection)
 * [YeoParcellation](https://github.com/neurotechcenter/VERA/wiki/YeoParcellation)
 
+### Intracranial Electrode Localization
+* [IntracranialContactLocalization](https://github.com/neurotechcenter/VERA/wiki/IntracranialContactLocalization)
+* [IntracranialContactLocalizationOutput](https://github.com/neurotechcenter/VERA/wiki/IntracranialContactLocalizationOutput)
+
 ### MRI_reface
 * [MayoReface](https://github.com/neurotechcenter/VERA/wiki/MayoReface)
 
