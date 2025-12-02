@@ -8,7 +8,7 @@ The IntracranialContactLocalization component utilizes the [automated SEEG elect
 
 * Inputs: Post-OP CT, Electrode Definition, ROSA trajectories, path to segmentation
 
-* Outputs: Electrode contact locations, electrode model parameters, path to results
+* Outputs: Electrode contact locations, path to results
 
 # Settings
 
