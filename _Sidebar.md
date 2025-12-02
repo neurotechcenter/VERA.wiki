@@ -75,7 +75,6 @@
 
 ### Intracranial Contact Localization
 * [IntracranialContactLocalization](https://github.com/neurotechcenter/VERA/wiki/IntracranialContactLocalization)
-* [IntracranialContactLocalizationOutput](https://github.com/neurotechcenter/VERA/wiki/IntracranialContactLocalizationOutput)
 
 ### MRI_reface
 * [MayoReface](https://github.com/neurotechcenter/VERA/wiki/MayoReface)
