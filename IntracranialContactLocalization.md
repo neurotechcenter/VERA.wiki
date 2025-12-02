@@ -30,8 +30,8 @@ Default: SegmentationPath
 ### ElectrodeLocationIdentifier
 Default: ElectrodeLocation
 
-### ICLocalizationResultsPathIdentifier
-Default: IntracranialContactLocalizationResultsPath
+### ICLocalizationResultsIdentifier
+Default: IntracranialContactLocalizationResults
 
 ## XML Example
 
