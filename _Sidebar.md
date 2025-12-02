@@ -112,6 +112,7 @@
 * [DicomHeader](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/DicomHeader.m)
 * [ElectrodeDefinition](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/ElectrodeDefinition.m)
 * [ElectrodeLocation](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/ElectrodeLocation.m)
+* [GenericDataStruct](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/GenericDataStruct.m)
 * [PathInformation](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/PathInformation.m)
 * [PointSet](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/PointSet.m)
 * [Surface](https://github.com/neurotechcenter/VERA/blob/master/classes/engine/Data/Surface.m)
