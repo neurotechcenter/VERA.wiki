@@ -1,4 +1,4 @@
-The IntracranialContactLocalization component utilizes the [automated SEEG electrode localization method](https://github.com/GanshengT/intracranial_contact_loc) developed by Gansheng Tan. 
+The IntracranialContactLocalization component utilizes the [automated SEEG electrode localization method](https://github.com/GanshengT/intracranial_contact_loc) developed by [Gansheng Tan](https://github.com/GanshengT). 
 
 
 # Dependencies
@@ -8,7 +8,7 @@ The IntracranialContactLocalization component utilizes the [automated SEEG elect
 
 * Inputs: Post-OP CT, Electrode Definition, ROSA trajectories, path to segmentation
 
-* Outputs: Electrode locations, path to results
+* Outputs: Electrode contact locations, electrode model parameters, path to results
 
 # Settings
 
