@@ -3,6 +3,7 @@ The IntracranialContactLocalization component utilizes the [automated SEEG elect
 
 # Dependencies
 * [Intracranial Contact Localization Method](https://github.com/GanshengT/intracranial_contact_loc)
+To make VERA recognize dependencies, click Configuration at the top, then click settings, add path to IntracranialContactLocalization. The path is where this component outputs electrode contacts.
 
 # Inputs and Outputs
 
