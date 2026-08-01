@@ -33,7 +33,7 @@ Creates a new EEGNames and stores it as EEGNamesIdentifier.
 <Component Type="EEGElectrodeNames">
     <ElectrodeDefinitionIdentifier>"ElectrodeDefinition"</ElectrodeDefinitionIdentifier>
     <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
-        <InputFilepath>"../Subjects/SubjectName/data/baseline/ECOGS001R01.dat"</InputFilepath>
+    <InputFilepath>"../Subjects/SubjectName/data/baseline/ECOGS001R01.dat"</InputFilepath>
     <SkipGUI>0</SkipGUI>
 </Component>
 ```
