@@ -22,7 +22,7 @@ Note: for the optional input to be resolved, the Component producing ElectrodeDe
 Default: ElectrodeDefinition
 
 ## XML Example
-
+```
 <Component Type="ManuallySetLabels">
   <Name>"ManuallySetLabels"</Name>
   <ElectrodeLocationIdentifier>"ElectrodeLocation"</ElectrodeLocationIdentifier>
