@@ -1,5 +1,7 @@
 The ManuallySetLabels Component opens a window allowing the user to manually review and edit electrode labels in a table. Each row shows the channel number, the Channel Name, and the X/Y/Z location - only the Label column can be edited. Multiple labels for a single electrode can be entered as a comma-separated list (e.g. "Hippocampus, Deep"). Edits are applied live as you type; simply close the window when you are done.
 
+Note that using this component will change the final labels in the electrodes.Labels structure, but will not affect electrodes.annotations.
+
 
 # Inputs and Outputs
 
