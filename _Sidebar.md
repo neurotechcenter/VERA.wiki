@@ -30,6 +30,7 @@
 * [ImportROSFile](https://github.com/neurotechcenter/VERA/wiki/ImportROSFile)
 * [LabelVolume2Surface](https://github.com/neurotechcenter/VERA/wiki/LabelVolume2Surface)
 * [LoadDicomHeader](https://github.com/neurotechcenter/VERA/wiki/LoadDicomHeader)
+* [ManuallySetLabels](https://github.com/neurotechcenter/VERA/wiki/ManuallySetLabels)
 * [ManualVolumeAlignment](https://github.com/neurotechcenter/VERA/wiki/ManualVolumeAlignment)
 * [MatlabElectrodeSelection](https://github.com/neurotechcenter/VERA/wiki/MatlabElectrodeSelection)
 * [MatOutput](https://github.com/neurotechcenter/VERA/wiki/MatOutput)
